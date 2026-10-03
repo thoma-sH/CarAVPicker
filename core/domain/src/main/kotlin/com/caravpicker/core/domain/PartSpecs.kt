@@ -113,6 +113,18 @@ data class WiringKitSpecs(
 }
 
 @Serializable
+@SerialName("big3Kit")
+data class Big3KitSpecs(
+    /** AWG. 0 means 1/0. */
+    val gauge: Int,
+    val material: WireMaterial,
+    val powerCableFeet: Int,
+    val groundCableFeet: Int,
+) : PartSpecs {
+    override val category get() = PartCategory.Electrical
+}
+
+@Serializable
 enum class WireMaterial {
     @SerialName("OFC") Ofc,
     @SerialName("CCA") Cca,

@@ -1,9 +1,14 @@
 package com.caravpicker.feature.parts.categories
 
+import androidx.annotation.DrawableRes
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -24,6 +29,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.caravpicker.core.domain.PartCategory
+import com.caravpicker.core.ui.iconRes
 import com.caravpicker.core.ui.theme.CarAVTheme
 import com.caravpicker.core.ui.title
 import com.caravpicker.feature.parts.R
@@ -50,6 +56,7 @@ fun CategoriesScreen(
             LazyColumn(contentPadding = padding) {
                 items(PartCategory.entries) { category ->
                     CategoryRow(
+                        icon = category.iconRes(),
                         title = category.title(),
                         partCount = uiState.partCounts[category] ?: 0,
                         onClick = { onCategoryClick(category) },
@@ -70,14 +77,16 @@ fun CategoriesScreen(
 }
 
 @Composable
-private fun CategoryRow(title: String, partCount: Int, onClick: () -> Unit) {
+private fun CategoryRow(@DrawableRes icon: Int, title: String, partCount: Int, onClick: () -> Unit) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .clickable(onClick = onClick)
-            .padding(start = 16.dp, end = 8.dp, top = 16.dp, bottom = 16.dp),
+            .padding(start = 16.dp, end = 8.dp, top = 12.dp, bottom = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
+        Image(painter = painterResource(icon), contentDescription = null, modifier = Modifier.size(36.dp))
+        Spacer(Modifier.width(16.dp))
         Text(
             text = title.uppercase(),
             modifier = Modifier.weight(1f),

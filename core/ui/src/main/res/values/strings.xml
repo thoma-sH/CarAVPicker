@@ -6,4 +6,10 @@
     <string name="category_amplifier">Amplifiers</string>
     <string name="category_enclosure">Enclosures</string>
     <string name="category_wiring_kit">Wiring kits</string>
+    <string name="category_electrical">Electrical</string>
+
+    <string name="fit_great">Great match</string>
+    <string name="fit_okay">OK</string>
+    <string name="fit_poor">Poor fit</string>
+    <string name="fit_no_fit">Not a fit</string>
 </resources>

@@ -17,6 +17,7 @@ data class Product(
     val priceCents: Int,
     /** Manufacturer or store page the specs were copied from. */
     val sourceUrl: String,
+    val imageUrl: String? = null,
     val specs: PartSpecs,
 ) {
     val category: PartCategory get() = specs.category

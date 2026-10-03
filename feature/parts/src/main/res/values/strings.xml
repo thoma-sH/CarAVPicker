@@ -34,4 +34,7 @@
     <string name="spec_power_wire">Power wire</string>
     <string name="spec_material">Material</string>
     <string name="spec_power_wire_length">Power wire length</string>
+    <string name="spec_wire">Wire</string>
+    <string name="spec_power_cable">Power cable</string>
+    <string name="spec_ground_cable">Ground cable</string>
 </resources>

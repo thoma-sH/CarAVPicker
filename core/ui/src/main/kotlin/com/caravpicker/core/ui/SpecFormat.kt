@@ -2,6 +2,7 @@ package com.caravpicker.core.ui
 
 import com.caravpicker.core.domain.AmpClass
 import com.caravpicker.core.domain.AmplifierSpecs
+import com.caravpicker.core.domain.Big3KitSpecs
 import com.caravpicker.core.domain.DinSize
 import com.caravpicker.core.domain.EnclosureSpecs
 import com.caravpicker.core.domain.HeadUnitFeature
@@ -37,7 +38,10 @@ fun PartSpecs.summary(): String = when (this) {
         "${netCuFt.trimmed()} ft³",
     ).joinToString(SEPARATOR)
 
-    is WiringKitSpecs -> "${gaugeLabel()} AWG ${material.label()}$SEPARATOR$fuseAmps A fuse"
+    is WiringKitSpecs -> "${awgLabel(powerGauge)} AWG ${material.label()}$SEPARATOR$fuseAmps A fuse"
+
+    is Big3KitSpecs ->
+        "${awgLabel(gauge)} AWG ${material.label()}$SEPARATOR$powerCableFeet ft power, $groundCableFeet ft ground"
 }
 
 fun Double.trimmed(): String = if (this % 1.0 == 0.0) toLong().toString() else toString()
@@ -50,7 +54,7 @@ fun AmplifierSpecs.channelLabel(): String = if (channels == 1) "Mono" else "$cha
 
 fun AmplifierSpecs.perChannelSuffix(): String = if (channels > 1) " × $channels" else ""
 
-fun WiringKitSpecs.gaugeLabel(): String = if (powerGauge == 0) "1/0" else powerGauge.toString()
+fun awgLabel(gauge: Int): String = if (gauge == 0) "1/0" else gauge.toString()
 
 fun AmpClass.label(): String = when (this) {
     AmpClass.AB -> "A/B"

@@ -7,6 +7,7 @@
       "model": "DMH-W2770NEX",
       "priceCents": 43000,
       "sourceUrl": "https://usa.pioneer/products/dmh-w2770nex",
+      "imageUrl": "https://usa.pioneer/cdn/shop/files/c258c1c3c88147c2076ee416dc4852e2d542d3c3_1cda1984-0a7b-41d8-b860-e515f40633d2.jpg?v=1778110353&width=600",
       "specs": {
         "type": "headUnit",
         "dinSize": "DoubleDin",
@@ -22,6 +23,7 @@
       "model": "Excelon DMX958XR",
       "priceCents": 109900,
       "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_88351_Kenwood_DMX958XR.aspx",
+      "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Kenwood_DMX958XR.jpg",
       "specs": {
         "type": "headUnit",
         "dinSize": "DoubleDin",
@@ -37,6 +39,7 @@
       "model": "XAV-AX4000",
       "priceCents": 59800,
       "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_85262_Sony_XAV-AX4000.aspx",
+      "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Sony_XAV-AX4000_7.jpg",
       "specs": {
         "type": "headUnit",
         "dinSize": "DoubleDin",
@@ -52,6 +55,7 @@
       "model": "MVH-S322BT",
       "priceCents": 12999,
       "sourceUrl": "https://onlinecarstereo.com/CarAudio/p_77253_Pioneer_MVH-S322BT.aspx",
+      "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Pioneer_MVH-S322BT-1.jpg",
       "specs": {
         "type": "headUnit",
         "dinSize": "SingleDin",
@@ -67,6 +71,7 @@
       "model": "E-6.5CX",
       "priceCents": 7999,
       "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-6-5cx",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/e-65cx-65-6-12-coaxial-car-audio-speakersbuilt-in-tweeters-258515.png?v=1689636886&width=600",
       "specs": {
         "type": "speaker",
         "size": "6.5",
@@ -83,6 +88,7 @@
       "model": "E-69CX",
       "priceCents": 14999,
       "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e69cx",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/e-69cx-6-x-9-6x9-coaxial-car-audio-speakersbuilt-in-tweeters-413581.png?v=1689636904&width=600",
       "specs": {
         "type": "speaker",
         "size": "6x9",
@@ -99,6 +105,7 @@
       "model": "E-6.5CS",
       "priceCents": 14999,
       "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-6-5cs",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/e-65cs-65-6-12-component-car-audio-speakerstweeters-121745.png?v=1689636890&width=600",
       "specs": {
         "type": "speaker",
         "size": "6.5",
@@ -113,6 +120,7 @@
       "model": "ZXI-654",
       "priceCents": 9495,
       "sourceUrl": "https://www.ds18.com/products/zxi-elite-6-5-2-way-coaxial-speakers-with-glass-fiber-cone-180-watts-4-ohm",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/ZXI-654-2000x2000.jpg?v=1742316890&width=600",
       "specs": {
         "type": "speaker",
         "size": "6.5",
@@ -128,6 +136,7 @@
       "model": "RPX65",
       "priceCents": 4759,
       "sourceUrl": "https://www.skaraudio.com/products/rpx65-6-5-inch-coaxial-car-speakers",
+      "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/RPX65/webp/RPX65-1.webp",
       "specs": {
         "type": "speaker",
         "size": "6.5",
@@ -144,6 +153,7 @@
       "model": "SA-12 v.3 D2",
       "priceCents": 42999,
       "sourceUrl": "https://sundownaudio.com/products/sa-series-v-3-12-subwoofer",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SAv31215_cebd6c5f-0ffe-4b1f-946d-736d99192053.png?v=1739370203&width=600",
       "specs": {
         "type": "subwoofer",
         "sizeInches": 12,
@@ -161,6 +171,7 @@
       "model": "U-12 v.1 D2",
       "priceCents": 34999,
       "sourceUrl": "https://sundownaudio.com/products/sundown-audio-u-v-1-series-12",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/U-12-000.png?v=1695062061&width=600",
       "specs": {
         "type": "subwoofer",
         "sizeInches": 12,
@@ -178,6 +189,7 @@
       "model": "E-12 v.4 D4",
       "priceCents": 24499,
       "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-series-v-4-12-500w-car-audio-subwoofer-sub",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/e-series-v4-12-500w-subwoofer-314912.png?v=1689636893&width=600",
       "specs": {
         "type": "subwoofer",
         "sizeInches": 12,
@@ -194,6 +206,7 @@
       "model": "LCS-12 v.2 D4",
       "priceCents": 17499,
       "sourceUrl": "https://sundownaudio.com/products/sundown-audio-lcs-v-2-12-300w-dual-4-ohm-car-audio-subwoofer-sub",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/lcs-v2-12-300w-dual-4-ohm-subwoofer-521257.png?v=1689636897&width=600",
       "specs": {
         "type": "subwoofer",
         "sizeInches": 12,
@@ -211,6 +224,7 @@
       "model": "EVL-12 D2",
       "priceCents": 22099,
       "sourceUrl": "https://www.skaraudio.com/products/evl-12-inch-car-subwoofer",
+      "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/EVL-12%20D2/webp/EVL-12%20D2-1.webp",
       "specs": {
         "type": "subwoofer",
         "sizeInches": 12,
@@ -228,6 +242,7 @@
       "model": "SFB-1000D v.2",
       "priceCents": 23999,
       "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sfb-1000d-1000w-full-range-car-audio-amplifier-amp",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sundown-audio-sfb-1000d-1000w-full-range-car-audio-amplifieramp-237087.png?v=1689636953&width=600",
       "specs": {
         "type": "amplifier",
         "channels": 1,
@@ -246,6 +261,7 @@
       "model": "SAEv4-2000.1D",
       "priceCents": 47999,
       "sourceUrl": "https://sundownaudio.com/products/saev4-2000-1d-2000w-class-d-amplifier",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SAEv4-2000D-000.png?v=1707164695&width=600",
       "specs": {
         "type": "amplifier",
         "channels": 1,
@@ -264,6 +280,7 @@
       "model": "RP-1200.1D",
       "priceCents": 17254,
       "sourceUrl": "https://www.skaraudio.com/products/rp-1200-1d-car-amplifier",
+      "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/RP-1200.1D/webp/RP-1200.1D-1.webp",
       "specs": {
         "type": "amplifier",
         "channels": 1,
@@ -282,6 +299,7 @@
       "model": "MM1500KFD Mini Maxx",
       "priceCents": 22999,
       "sourceUrl": "https://www.down4soundshop.com/down4sound-mm1500kfd-mini-maxx-white-gloss-1500w-rms-mini-full-bridge-amplifier/",
+      "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/21624/66945/down4sound-down4sound-mm1500kfd-mini-maxx-gloss-white-or-1500w-rms-mini-full-bridge-amplifier__80300.1732196353.jpg?c=2",
       "specs": {
         "type": "amplifier",
         "channels": 1,
@@ -299,6 +317,7 @@
       "model": "SK-M4004D",
       "priceCents": 17849,
       "sourceUrl": "https://www.skaraudio.com/products/sk-m4004d-car-amplifier",
+      "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/SK-M4004D/webp/SK-M4004D-1.webp",
       "specs": {
         "type": "amplifier",
         "channels": 4,
@@ -316,6 +335,7 @@
       "model": "SXE-1200.4",
       "priceCents": 15495,
       "sourceUrl": "https://www.ds18.com/products/sxe-1200-4-rd",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/SXE-1200.4-RD-2000x2000_1.jpg?v=1742316196&width=600",
       "specs": {
         "type": "amplifier",
         "channels": 4,
@@ -332,6 +352,7 @@
       "model": "SK1X12V",
       "priceCents": 11049,
       "sourceUrl": "https://www.skaraudio.com/products/sk1x12v-single-12-ported-subwoofer-enclosure-box",
+      "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/SK1X12V/webp/SK1X12V-1.webp",
       "specs": {
         "type": "enclosure",
         "subSizeInches": 12,
@@ -347,6 +368,7 @@
       "model": "SK2X12V",
       "priceCents": 16999,
       "sourceUrl": "https://www.skaraudio.com/products/sk2x12v-dual-12-inch-ported-subwoofer-enclosure-box",
+      "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/SK2X12V/webp/SK2X12V-1.webp",
       "specs": {
         "type": "enclosure",
         "subSizeInches": 12,
@@ -362,6 +384,7 @@
       "model": "VS-1X12HONCIV Civic sedan",
       "priceCents": 13599,
       "sourceUrl": "https://www.skaraudio.com/products/2016-2021-honda-civic-sedan-single-12-inch-sealed-subwoofer-enclosure-VS-1X12HONCIV-2016-2021-SDN",
+      "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/VS-1X12HONCIV-2016-2021-SDN/webp/VS-1X12HONCIV-2016-2021-SDN-1.webp",
       "specs": {
         "type": "enclosure",
         "subSizeInches": 12,
@@ -376,6 +399,7 @@
       "model": "VS-1X12TOYCAM Camry",
       "priceCents": 16149,
       "sourceUrl": "https://www.skaraudio.com/products/2018-up-toyota-camry-single-12-inch-sealed-subwoofer-enclosure-VS-1X12TOYCAM-2018-UP",
+      "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/VS-1X12TOYCAM-2018-UP/webp/VS-1X12TOYCAM-2018-UP-8.webp",
       "specs": {
         "type": "enclosure",
         "subSizeInches": 12,
@@ -390,6 +414,7 @@
       "model": "OFCKIT0",
       "priceCents": 28995,
       "sourceUrl": "https://www.ds18.com/products/oxygen-free-copper-0ga-wiring-kit",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/OFCKIT0-2000x2000_a23637bf-d24b-47f2-86f3-127bfb0ffb23.jpg?v=1742317493&width=600",
       "specs": {
         "type": "wiringKit",
         "powerGauge": 0,
@@ -404,6 +429,7 @@
       "model": "AMPKIT0",
       "priceCents": 9995,
       "sourceUrl": "https://www.ds18.com/products/ds18-ampkit0-0-gauge-complete-amplifier-installation-kit-up-to-3000",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/AMPKIT0-2000x2000.jpg?v=1742318036&width=600",
       "specs": {
         "type": "wiringKit",
         "powerGauge": 0,
@@ -418,6 +444,7 @@
       "model": "AMPKIT4",
       "priceCents": 5495,
       "sourceUrl": "https://www.ds18.com/products/amplifier-installation-kit-4ga",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/AMPKIT4-2000x2000.jpg?v=1742318043&width=600",
       "specs": {
         "type": "wiringKit",
         "powerGauge": 4,
@@ -432,12 +459,73 @@
       "model": "SKAR4ANL-OFC",
       "priceCents": 7224,
       "sourceUrl": "https://www.skaraudio.com/products/skar4anl-ofc-4-gauge-amplifier-wiring-kit",
+      "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifier-wiring-kits/SKAR4ANL-OFC/webp/SKAR4ANL-OFC-1.webp",
       "specs": {
         "type": "wiringKit",
         "powerGauge": 4,
         "material": "OFC",
         "fuseAmps": 120,
         "powerLengthFeet": 17
+      }
+    },
+    {
+      "id": "down4sound-big3-0ga-ofc",
+      "brand": "Down4Sound",
+      "model": "Big 3 Kit 1/0 OFC",
+      "priceCents": 9999,
+      "sourceUrl": "https://www.down4soundshop.com/down4sound-big-3-0-gauge-silver-tinned-ofc-red-black/",
+      "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/15739/54508/down4sound-down4sound-big-3-0-gauge-silver-tinned-ofc-red-black__72902.1659039703.jpg?c=2",
+      "specs": {
+        "type": "big3Kit",
+        "gauge": 0,
+        "material": "OFC",
+        "powerCableFeet": 6,
+        "groundCableFeet": 8
+      }
+    },
+    {
+      "id": "down4sound-big3-0ga-cca",
+      "brand": "Down4Sound",
+      "model": "Big 3 Kit 1/0 CCA",
+      "priceCents": 5999,
+      "sourceUrl": "https://www.down4soundshop.com/down4sound-big-3-0-gauge-cca-red-black/",
+      "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/15732/50765/down4sound-down4sound-big-3-0-gauge-cca-red-black__68973.1659033697.jpg?c=2",
+      "specs": {
+        "type": "big3Kit",
+        "gauge": 0,
+        "material": "CCA",
+        "powerCableFeet": 6,
+        "groundCableFeet": 8
+      }
+    },
+    {
+      "id": "skar-skbig3-0ga",
+      "brand": "Skar Audio",
+      "model": "SKBIG3-0GA",
+      "priceCents": 8924,
+      "sourceUrl": "https://www.skaraudio.com/products/skbig3-0ga-1-0-gauge-big-3-upgrade-wiring-kit",
+      "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifier-wiring-kits/SKBIG3-0GA/webp/SKBIG3-0GA-1.webp",
+      "specs": {
+        "type": "big3Kit",
+        "gauge": 0,
+        "material": "OFC",
+        "powerCableFeet": 6,
+        "groundCableFeet": 4
+      }
+    },
+    {
+      "id": "skar-skbig3-4ga",
+      "brand": "Skar Audio",
+      "model": "SKBIG3-4GA",
+      "priceCents": 4504,
+      "sourceUrl": "https://www.skaraudio.com/products/skbig3-4ga-4-gauge-big-3-upgrade-wiring-kit",
+      "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifier-wiring-kits/SKBIG3-4GA/webp/SKBIG3-4GA-1.webp",
+      "specs": {
+        "type": "big3Kit",
+        "gauge": 4,
+        "material": "OFC",
+        "powerCableFeet": 6,
+        "groundCableFeet": 4
       }
     }
   ]

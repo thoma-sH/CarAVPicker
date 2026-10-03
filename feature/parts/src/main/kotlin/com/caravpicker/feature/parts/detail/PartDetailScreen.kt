@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -27,6 +28,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.caravpicker.core.domain.AmplifierSpecs
+import com.caravpicker.core.domain.Big3KitSpecs
 import com.caravpicker.core.domain.EnclosureSpecs
 import com.caravpicker.core.domain.HeadUnitSpecs
 import com.caravpicker.core.domain.PartSpecs
@@ -36,11 +38,12 @@ import com.caravpicker.core.domain.SpeakerSpecs
 import com.caravpicker.core.domain.SubwooferSpecs
 import com.caravpicker.core.domain.WiringKitSpecs
 import com.caravpicker.core.ui.BackButton
+import com.caravpicker.core.ui.PartImage
 import com.caravpicker.core.ui.PriceText
 import com.caravpicker.core.ui.SectionHeader
+import com.caravpicker.core.ui.awgLabel
 import com.caravpicker.core.ui.channelLabel
 import com.caravpicker.core.ui.coilLabel
-import com.caravpicker.core.ui.gaugeLabel
 import com.caravpicker.core.ui.label
 import com.caravpicker.core.ui.ohmsLabel
 import com.caravpicker.core.ui.perChannelSuffix
@@ -79,6 +82,13 @@ fun PartDetailScreen(
 private fun PartDetail(product: Product, modifier: Modifier = Modifier) {
     val uriHandler = LocalUriHandler.current
     Column(modifier.verticalScroll(rememberScrollState())) {
+        PartImage(
+            product = product,
+            modifier = Modifier
+                .padding(start = 16.dp, end = 16.dp, bottom = 16.dp)
+                .fillMaxWidth()
+                .height(220.dp),
+        )
         Column(Modifier.padding(horizontal = 16.dp)) {
             Text(
                 text = product.brand.uppercase(),
@@ -206,10 +216,17 @@ private fun specRows(specs: PartSpecs): List<Pair<String, String>> = when (specs
     )
 
     is WiringKitSpecs -> listOfNotNull(
-        stringResource(R.string.spec_power_wire) to "${specs.gaugeLabel()} AWG",
+        stringResource(R.string.spec_power_wire) to "${awgLabel(specs.powerGauge)} AWG",
         stringResource(R.string.spec_material) to specs.material.label(),
         stringResource(R.string.spec_fuse) to "${specs.fuseAmps} A",
         specs.powerLengthFeet?.let { stringResource(R.string.spec_power_wire_length) to "$it ft" },
+    )
+
+    is Big3KitSpecs -> listOf(
+        stringResource(R.string.spec_wire) to "${awgLabel(specs.gauge)} AWG",
+        stringResource(R.string.spec_material) to specs.material.label(),
+        stringResource(R.string.spec_power_cable) to "${specs.powerCableFeet} ft",
+        stringResource(R.string.spec_ground_cable) to "${specs.groundCableFeet} ft",
     )
 }
 

@@ -2,6 +2,7 @@ package com.caravpicker.core.ui
 
 import com.caravpicker.core.domain.AmpClass
 import com.caravpicker.core.domain.AmplifierSpecs
+import com.caravpicker.core.domain.Big3KitSpecs
 import com.caravpicker.core.domain.BoxType
 import com.caravpicker.core.domain.DinSize
 import com.caravpicker.core.domain.EnclosureSpecs
@@ -70,6 +71,12 @@ class SpecSummaryTest {
     fun zeroGaugeReadsAsOneAught() {
         val kit = WiringKitSpecs(powerGauge = 0, material = WireMaterial.Ofc, fuseAmps = 250)
         assertEquals("1/0 AWG OFC · 250 A fuse", kit.summary())
+    }
+
+    @Test
+    fun big3KitShowsGaugeAndCableLengths() {
+        val kit = Big3KitSpecs(gauge = 0, material = WireMaterial.Ofc, powerCableFeet = 6, groundCableFeet = 8)
+        assertEquals("1/0 AWG OFC · 6 ft power, 8 ft ground", kit.summary())
     }
 
     @Test

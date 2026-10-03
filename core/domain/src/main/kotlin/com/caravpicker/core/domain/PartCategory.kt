@@ -7,4 +7,5 @@ enum class PartCategory {
     Amplifier,
     Enclosure,
     WiringKit,
+    Electrical,
 }

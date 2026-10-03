@@ -38,6 +38,11 @@ class CatalogFileTest {
     }
 
     @Test
+    fun everyPartHasAnHttpsPhoto() {
+        catalog.products.forEach { assertTrue(it.id, it.imageUrl?.startsWith("https://") == true) }
+    }
+
+    @Test
     fun amplifiersHaveRatings() {
         catalog.products.map { it.specs }.filterIsInstance<AmplifierSpecs>().forEach {
             assertTrue(it.ratings.isNotEmpty())
