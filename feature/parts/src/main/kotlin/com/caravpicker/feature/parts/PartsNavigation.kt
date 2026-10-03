@@ -42,6 +42,7 @@ fun NavGraphBuilder.partsScreens(repository: CatalogRepository, navController: N
         PartListScreen(
             category = category,
             uiState = uiState,
+            onFilterChange = viewModel::setFilter,
             onPartClick = { navController.navigate(PartDetailRoute(it.id)) },
             onBack = { navController.navigateUp() },
         )

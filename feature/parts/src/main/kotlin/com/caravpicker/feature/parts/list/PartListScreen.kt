@@ -1,8 +1,13 @@
 package com.caravpicker.feature.parts.list
 
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.calculateEndPadding
+import androidx.compose.foundation.layout.calculateStartPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
@@ -10,13 +15,19 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.caravpicker.core.domain.PartCategory
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.ui.BackButton
+import com.caravpicker.core.ui.FilterBar
+import com.caravpicker.core.ui.NoMatches
+import com.caravpicker.core.ui.PartFilter
 import com.caravpicker.core.ui.PartRow
+import com.caravpicker.core.ui.filterOptions
 import com.caravpicker.core.ui.theme.CarAVTheme
 import com.caravpicker.core.ui.title
 import com.caravpicker.feature.parts.PreviewParts
@@ -26,6 +37,7 @@ import com.caravpicker.feature.parts.PreviewParts
 fun PartListScreen(
     category: PartCategory,
     uiState: PartListUiState,
+    onFilterChange: (PartFilter) -> Unit,
     onPartClick: (Product) -> Unit,
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
@@ -50,10 +62,26 @@ fun PartListScreen(
         },
     ) { padding ->
         if (uiState is PartListUiState.Loaded) {
-            LazyColumn(contentPadding = padding) {
-                items(uiState.products, key = { it.id }) { product ->
-                    PartRow(product = product, onClick = { onPartClick(product) })
-                    HorizontalDivider()
+            val listState = rememberLazyListState()
+            // A new filter means a new list, so show it from the top.
+            LaunchedEffect(uiState.filter) { listState.scrollToItem(0) }
+            val layoutDirection = LocalLayoutDirection.current
+            // The filters stay put while the list scrolls under them.
+            Column(
+                Modifier.padding(
+                    start = padding.calculateStartPadding(layoutDirection),
+                    top = padding.calculateTopPadding(),
+                    end = padding.calculateEndPadding(layoutDirection),
+                ),
+            ) {
+                FilterBar(uiState.filter, uiState.filterOptions, onFilterChange)
+                HorizontalDivider()
+                LazyColumn(state = listState, contentPadding = PaddingValues(bottom = padding.calculateBottomPadding())) {
+                    if (uiState.products.isEmpty()) item { NoMatches() }
+                    items(uiState.products, key = { it.id }) { product ->
+                        PartRow(product = product, onClick = { onPartClick(product) })
+                        HorizontalDivider()
+                    }
                 }
             }
         }
@@ -63,10 +91,12 @@ fun PartListScreen(
 @Preview
 @Composable
 private fun PartListScreenPreview() {
+    val products = listOf(PreviewParts.subwoofer, PreviewParts.subwoofer.copy(id = "copy"))
     CarAVTheme {
         PartListScreen(
             category = PartCategory.Subwoofer,
-            uiState = PartListUiState.Loaded(listOf(PreviewParts.subwoofer, PreviewParts.subwoofer.copy(id = "copy"))),
+            uiState = PartListUiState.Loaded(products, PartFilter(), filterOptions(products)),
+            onFilterChange = {},
             onPartClick = {},
             onBack = {},
         )

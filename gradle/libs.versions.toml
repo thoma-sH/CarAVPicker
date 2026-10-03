@@ -8,6 +8,7 @@ navigation = "2.10.2"
 kotlinxCoroutines = "1.11.0"
 kotlinxSerialization = "1.11.0"
 coil = "3.6.3"
+jsoup = "1.23.2"
 junit = "4.13.2"
 
 [libraries]
@@ -24,6 +25,7 @@ kotlinx-serialization-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-
 kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinxSerialization" }
 coil-compose = { group = "io.coil-kt.coil3", name = "coil-compose", version.ref = "coil" }
 coil-network-okhttp = { group = "io.coil-kt.coil3", name = "coil-network-okhttp", version.ref = "coil" }
+jsoup = { group = "org.jsoup", name = "jsoup", version.ref = "jsoup" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 
 [plugins]

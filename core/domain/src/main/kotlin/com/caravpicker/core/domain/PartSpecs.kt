@@ -41,14 +41,18 @@ data class SpeakerSpecs(
 enum class SpeakerSize(val label: String) {
     @SerialName("3.5") ThreeHalf("3.5\""),
     @SerialName("4") Four("4\""),
+    @SerialName("4x6") FourBySix("4x6\""),
     @SerialName("5.25") FiveQuarter("5.25\""),
+    @SerialName("5x7") FiveBySeven("5x7\""),
     @SerialName("6.5") SixHalf("6.5\""),
     @SerialName("6x8") SixByEight("6x8\""),
     @SerialName("6x9") SixByNine("6x9\""),
     @SerialName("8") Eight("8\""),
+    @SerialName("10") Ten("10\""),
 }
 
-enum class SpeakerKind { Coaxial, Component }
+/** [Midrange] covers the pro-audio mids that are sold one driver at a time, with no tweeter. */
+enum class SpeakerKind { Coaxial, Component, Midrange }
 
 @Serializable
 @SerialName("subwoofer")

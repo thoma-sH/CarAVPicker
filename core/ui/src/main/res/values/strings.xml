@@ -8,6 +8,10 @@
     <string name="category_wiring_kit">Wiring kits</string>
     <string name="category_electrical">Electrical</string>
 
+    <string name="search_parts">Search by brand or model</string>
+    <string name="clear_search">Clear search</string>
+    <string name="no_matches">No parts match. Try another size or brand, or clear the search.</string>
+
     <string name="fit_great">Great match</string>
     <string name="fit_okay">OK</string>
     <string name="fit_poor">Poor fit</string>

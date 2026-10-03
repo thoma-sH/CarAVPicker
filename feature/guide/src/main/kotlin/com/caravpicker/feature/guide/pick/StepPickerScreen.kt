@@ -34,7 +34,10 @@ import com.caravpicker.core.domain.BuildStep
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.ui.AssistantBubble
 import com.caravpicker.core.ui.BackButton
+import com.caravpicker.core.ui.FilterBar
 import com.caravpicker.core.ui.FitBadge
+import com.caravpicker.core.ui.NoMatches
+import com.caravpicker.core.ui.PartFilter
 import com.caravpicker.core.ui.PartImage
 import com.caravpicker.core.ui.PriceText
 import com.caravpicker.core.ui.summary
@@ -52,6 +55,7 @@ fun StepPickerScreen(
     onSkip: () -> Unit,
     onSubCount: (Int) -> Unit,
     onSpeakerPairs: (Int) -> Unit,
+    onFilterChange: (PartFilter) -> Unit,
     onOpenPart: (String) -> Unit,
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
@@ -84,6 +88,11 @@ fun StepPickerScreen(
                         }
                     }
                 }
+                item(key = "filters") {
+                    FilterBar(uiState.filter, uiState.filterOptions, onFilterChange)
+                    HorizontalDivider()
+                }
+                if (uiState.options.isEmpty()) item { NoMatches() }
                 items(uiState.options, key = { it.product.id }) { option ->
                     PickRow(
                         option = option,

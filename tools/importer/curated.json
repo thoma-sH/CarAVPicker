@@ -1,0 +1,91 @@
+{
+  "keepIds": [
+    "pioneer-dmh-w2770nex",
+    "kenwood-dmx958xr",
+    "sony-xav-ax4000",
+    "pioneer-mvh-s322bt",
+    "sundown-e-6-5cx",
+    "sundown-e-69cx",
+    "sundown-e-6-5cs",
+    "ds18-zxi-654",
+    "skar-rpx65",
+    "sundown-sa-12-v3-d2",
+    "sundown-u-12-v1-d2",
+    "sundown-e-12-v4-d4",
+    "sundown-lcs-12-v2-d4",
+    "skar-evl-12-d2",
+    "sundown-sfb-1000d-v2",
+    "sundown-saev4-2000-1d",
+    "skar-rp-1200-1d",
+    "down4sound-mm1500kfd",
+    "skar-sk-m4004d",
+    "ds18-sxe-1200-4",
+    "skar-sk1x12v",
+    "skar-sk2x12v",
+    "skar-vs-1x12honciv",
+    "skar-vs-1x12toycam",
+    "ds18-ofckit0",
+    "ds18-ampkit0",
+    "ds18-ampkit4",
+    "skar-skar4anl-ofc",
+    "down4sound-big3-0ga-ofc",
+    "down4sound-big3-0ga-cca",
+    "skar-skbig3-0ga",
+    "skar-skbig3-4ga"
+  ],
+  "renamedIds": {
+    "sundown-sa-series-v3-12-d2": "sundown-sa-12-v3-d2",
+    "sundown-u-series-v1-12-d2": "sundown-u-12-v1-d2",
+    "sundown-e-series-v4-12-d4": "sundown-e-12-v4-d4",
+    "sundown-lcs-v2-12-d4": "sundown-lcs-12-v2-d4",
+    "sundown-sfb-1000d": "sundown-sfb-1000d-v2",
+    "skar-vs-1x12honciv-2016-2021-sdn": "skar-vs-1x12honciv",
+    "down4sound-big3ofc": "down4sound-big3-0ga-ofc",
+    "down4sound-big3cca": "down4sound-big3-0ga-cca"
+  },
+  "products": [
+    {
+      "id": "kenwood-dmx958xr",
+      "brand": "Kenwood",
+      "model": "Excelon DMX958XR",
+      "priceCents": 109900,
+      "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_88351_Kenwood_DMX958XR.aspx",
+      "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Kenwood_DMX958XR.jpg",
+      "specs": {
+        "type": "headUnit",
+        "dinSize": "DoubleDin",
+        "preoutPairs": 3,
+        "preoutVolts": 5.0,
+        "rmsWattsPerChannel": 22,
+        "features": [
+          "CarPlay",
+          "WirelessCarPlay",
+          "AndroidAuto",
+          "WirelessAndroidAuto",
+          "Bluetooth"
+        ]
+      }
+    },
+    {
+      "id": "sony-xav-ax4000",
+      "brand": "Sony",
+      "model": "XAV-AX4000",
+      "priceCents": 59800,
+      "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_85262_Sony_XAV-AX4000.aspx",
+      "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Sony_XAV-AX4000_7.jpg",
+      "specs": {
+        "type": "headUnit",
+        "dinSize": "DoubleDin",
+        "preoutPairs": 3,
+        "preoutVolts": 2.0,
+        "rmsWattsPerChannel": 20,
+        "features": [
+          "WirelessCarPlay",
+          "AndroidAuto",
+          "WirelessAndroidAuto",
+          "Bluetooth"
+        ]
+      }
+    }
+  ]
+}

@@ -82,6 +82,7 @@ fun NavGraphBuilder.guideScreens(
             },
             onSubCount = viewModel::setSubCount,
             onSpeakerPairs = viewModel::setSpeakerPairs,
+            onFilterChange = viewModel::setFilter,
             onOpenPart = onOpenPart,
             onBack = { navController.navigateUp() },
         )

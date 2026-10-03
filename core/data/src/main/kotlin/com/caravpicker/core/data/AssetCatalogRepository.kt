@@ -24,5 +24,5 @@ class AssetCatalogRepository(private val assets: AssetManager) : CatalogReposito
     }
 }
 
-// Default Json is strict on purpose: a typo in the hand-written catalog should fail loudly.
+// Default Json is strict on purpose: a catalog that doesn't match the app's types should fail loudly.
 internal fun decodeCatalog(text: String): Catalog = Json.decodeFromString(text)

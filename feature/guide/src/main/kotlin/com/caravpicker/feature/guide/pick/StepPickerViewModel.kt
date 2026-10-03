@@ -12,9 +12,13 @@ import com.caravpicker.core.domain.Product
 import com.caravpicker.core.domain.matchForStep
 import com.caravpicker.core.domain.pickedProducts
 import com.caravpicker.core.domain.powerBudget
+import com.caravpicker.core.ui.FilterOptions
+import com.caravpicker.core.ui.PartFilter
+import com.caravpicker.core.ui.filterOptions
+import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 
 class StepPickerViewModel(
@@ -22,9 +26,15 @@ class StepPickerViewModel(
     private val builds: BuildRepository,
     private val step: BuildStep,
 ) : ViewModel() {
-    val uiState: StateFlow<StepPickerUiState> = builds.build
-        .map { build -> if (build == null) StepPickerUiState.Loading else pickerState(step, build, catalog.catalog()) }
-        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), StepPickerUiState.Loading)
+    private val filter = MutableStateFlow(PartFilter())
+
+    val uiState: StateFlow<StepPickerUiState> = combine(builds.build, filter) { build, filter ->
+        if (build == null) StepPickerUiState.Loading else pickerState(step, build, catalog.catalog(), filter)
+    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), StepPickerUiState.Loading)
+
+    fun setFilter(filter: PartFilter) {
+        this.filter.value = filter
+    }
 
     fun pick(product: Product) = builds.update { it.withPick(step, product.id) }
 
@@ -45,18 +55,22 @@ sealed interface StepPickerUiState {
         /** The part the options are matched against, e.g. the sub when picking a box. */
         val rankedFor: Product?,
         val drawAmps: Int?,
+        /** Best fit first, then cheapest, after the shopper's [filter]. */
         val options: List<PickOption>,
         val pickedId: String?,
+        val filter: PartFilter,
+        val filterOptions: FilterOptions,
     ) : StepPickerUiState
 }
 
 data class PickOption(val product: Product, val match: Match?)
 
-private fun pickerState(step: BuildStep, build: Build, catalog: Catalog): StepPickerUiState.Ready {
+private fun pickerState(step: BuildStep, build: Build, catalog: Catalog, filter: PartFilter): StepPickerUiState.Ready {
     val picked = build.pickedProducts(catalog)
     val pickedSpecs = picked.mapValues { (_, product) -> product.specs }
-    val options = catalog.products
-        .filter { it.category == step.category }
+    val candidates = catalog.products.filter { it.category == step.category }
+    val options = candidates
+        .filter(filter::matches)
         .map { PickOption(it, matchForStep(step, it.specs, build, pickedSpecs)) }
         .sortedWith(compareBy<PickOption> { it.match?.fit?.ordinal ?: 0 }.thenBy { it.product.priceCents })
     val rankedFor = when (step) {
@@ -72,5 +86,7 @@ private fun pickerState(step: BuildStep, build: Build, catalog: Catalog): StepPi
         drawAmps = powerBudget(build, pickedSpecs).drawAmps.takeIf { step == BuildStep.WiringKit && it > 0 },
         options = options,
         pickedId = build.picks[step],
+        filter = filter,
+        filterOptions = filterOptions(candidates),
     )
 }
