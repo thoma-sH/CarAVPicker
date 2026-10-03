@@ -1,0 +1,74 @@
+package com.caravpicker.feature.parts.list
+
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import com.caravpicker.core.domain.PartCategory
+import com.caravpicker.core.domain.Product
+import com.caravpicker.core.ui.BackButton
+import com.caravpicker.core.ui.PartRow
+import com.caravpicker.core.ui.theme.CarAVTheme
+import com.caravpicker.core.ui.title
+import com.caravpicker.feature.parts.PreviewParts
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun PartListScreen(
+    category: PartCategory,
+    uiState: PartListUiState,
+    onPartClick: (Product) -> Unit,
+    onBack: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Scaffold(
+        modifier = modifier,
+        topBar = {
+            TopAppBar(
+                title = { Text(category.title().uppercase()) },
+                navigationIcon = { BackButton(onClick = onBack) },
+                actions = {
+                    if (uiState is PartListUiState.Loaded) {
+                        Text(
+                            text = uiState.products.size.toString(),
+                            modifier = Modifier.padding(end = 16.dp),
+                            style = MaterialTheme.typography.titleLarge,
+                            color = MaterialTheme.colorScheme.primary,
+                        )
+                    }
+                },
+            )
+        },
+    ) { padding ->
+        if (uiState is PartListUiState.Loaded) {
+            LazyColumn(contentPadding = padding) {
+                items(uiState.products, key = { it.id }) { product ->
+                    PartRow(product = product, onClick = { onPartClick(product) })
+                    HorizontalDivider()
+                }
+            }
+        }
+    }
+}
+
+@Preview
+@Composable
+private fun PartListScreenPreview() {
+    CarAVTheme {
+        PartListScreen(
+            category = PartCategory.Subwoofer,
+            uiState = PartListUiState.Loaded(listOf(PreviewParts.subwoofer, PreviewParts.subwoofer.copy(id = "copy"))),
+            onPartClick = {},
+            onBack = {},
+        )
+    }
+}

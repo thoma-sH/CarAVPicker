@@ -1,0 +1,444 @@
+{
+  "updatedOn": "2026-10-02",
+  "products": [
+    {
+      "id": "pioneer-dmh-w2770nex",
+      "brand": "Pioneer",
+      "model": "DMH-W2770NEX",
+      "priceCents": 43000,
+      "sourceUrl": "https://usa.pioneer/products/dmh-w2770nex",
+      "specs": {
+        "type": "headUnit",
+        "dinSize": "DoubleDin",
+        "preoutPairs": 3,
+        "preoutVolts": 2.0,
+        "rmsWattsPerChannel": 14,
+        "features": ["CarPlay", "WirelessCarPlay", "AndroidAuto", "WirelessAndroidAuto", "Bluetooth"]
+      }
+    },
+    {
+      "id": "kenwood-dmx958xr",
+      "brand": "Kenwood",
+      "model": "Excelon DMX958XR",
+      "priceCents": 109900,
+      "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_88351_Kenwood_DMX958XR.aspx",
+      "specs": {
+        "type": "headUnit",
+        "dinSize": "DoubleDin",
+        "preoutPairs": 3,
+        "preoutVolts": 5.0,
+        "rmsWattsPerChannel": 22,
+        "features": ["CarPlay", "WirelessCarPlay", "AndroidAuto", "WirelessAndroidAuto", "Bluetooth"]
+      }
+    },
+    {
+      "id": "sony-xav-ax4000",
+      "brand": "Sony",
+      "model": "XAV-AX4000",
+      "priceCents": 59800,
+      "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_85262_Sony_XAV-AX4000.aspx",
+      "specs": {
+        "type": "headUnit",
+        "dinSize": "DoubleDin",
+        "preoutPairs": 3,
+        "preoutVolts": 2.0,
+        "rmsWattsPerChannel": 20,
+        "features": ["WirelessCarPlay", "AndroidAuto", "WirelessAndroidAuto", "Bluetooth"]
+      }
+    },
+    {
+      "id": "pioneer-mvh-s322bt",
+      "brand": "Pioneer",
+      "model": "MVH-S322BT",
+      "priceCents": 12999,
+      "sourceUrl": "https://onlinecarstereo.com/CarAudio/p_77253_Pioneer_MVH-S322BT.aspx",
+      "specs": {
+        "type": "headUnit",
+        "dinSize": "SingleDin",
+        "preoutPairs": 2,
+        "preoutVolts": 4.0,
+        "rmsWattsPerChannel": 14,
+        "features": ["Bluetooth"]
+      }
+    },
+    {
+      "id": "sundown-e-6-5cx",
+      "brand": "Sundown Audio",
+      "model": "E-6.5CX",
+      "priceCents": 7999,
+      "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-6-5cx",
+      "specs": {
+        "type": "speaker",
+        "size": "6.5",
+        "kind": "Coaxial",
+        "rmsWatts": 60,
+        "ohms": 4.0,
+        "sensitivityDb": 88.7,
+        "mountingDepthInches": 2.5
+      }
+    },
+    {
+      "id": "sundown-e-69cx",
+      "brand": "Sundown Audio",
+      "model": "E-69CX",
+      "priceCents": 14999,
+      "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e69cx",
+      "specs": {
+        "type": "speaker",
+        "size": "6x9",
+        "kind": "Coaxial",
+        "rmsWatts": 100,
+        "ohms": 4.0,
+        "sensitivityDb": 89.6,
+        "mountingDepthInches": 3.46
+      }
+    },
+    {
+      "id": "sundown-e-6-5cs",
+      "brand": "Sundown Audio",
+      "model": "E-6.5CS",
+      "priceCents": 14999,
+      "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-6-5cs",
+      "specs": {
+        "type": "speaker",
+        "size": "6.5",
+        "kind": "Component",
+        "rmsWatts": 100,
+        "ohms": 4.0
+      }
+    },
+    {
+      "id": "ds18-zxi-654",
+      "brand": "DS18",
+      "model": "ZXI-654",
+      "priceCents": 9495,
+      "sourceUrl": "https://www.ds18.com/products/zxi-elite-6-5-2-way-coaxial-speakers-with-glass-fiber-cone-180-watts-4-ohm",
+      "specs": {
+        "type": "speaker",
+        "size": "6.5",
+        "kind": "Coaxial",
+        "rmsWatts": 80,
+        "ohms": 4.0,
+        "sensitivityDb": 89.0
+      }
+    },
+    {
+      "id": "skar-rpx65",
+      "brand": "Skar Audio",
+      "model": "RPX65",
+      "priceCents": 4759,
+      "sourceUrl": "https://www.skaraudio.com/products/rpx65-6-5-inch-coaxial-car-speakers",
+      "specs": {
+        "type": "speaker",
+        "size": "6.5",
+        "kind": "Coaxial",
+        "rmsWatts": 30,
+        "ohms": 4.0,
+        "sensitivityDb": 89.0,
+        "mountingDepthInches": 2.21
+      }
+    },
+    {
+      "id": "sundown-sa-12-v3-d2",
+      "brand": "Sundown Audio",
+      "model": "SA-12 v.3 D2",
+      "priceCents": 42999,
+      "sourceUrl": "https://sundownaudio.com/products/sa-series-v-3-12-subwoofer",
+      "specs": {
+        "type": "subwoofer",
+        "sizeInches": 12,
+        "rmsWatts": 1500,
+        "voiceCoils": 2,
+        "ohmsPerCoil": 2.0,
+        "mountingDepthInches": 8.4,
+        "sealedCuFt": 1.0,
+        "portedCuFt": 1.75
+      }
+    },
+    {
+      "id": "sundown-u-12-v1-d2",
+      "brand": "Sundown Audio",
+      "model": "U-12 v.1 D2",
+      "priceCents": 34999,
+      "sourceUrl": "https://sundownaudio.com/products/sundown-audio-u-v-1-series-12",
+      "specs": {
+        "type": "subwoofer",
+        "sizeInches": 12,
+        "rmsWatts": 1500,
+        "voiceCoils": 2,
+        "ohmsPerCoil": 2.0,
+        "mountingDepthInches": 7.75,
+        "sealedCuFt": 1.0,
+        "portedCuFt": 2.0
+      }
+    },
+    {
+      "id": "sundown-e-12-v4-d4",
+      "brand": "Sundown Audio",
+      "model": "E-12 v.4 D4",
+      "priceCents": 24499,
+      "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-series-v-4-12-500w-car-audio-subwoofer-sub",
+      "specs": {
+        "type": "subwoofer",
+        "sizeInches": 12,
+        "rmsWatts": 750,
+        "voiceCoils": 2,
+        "ohmsPerCoil": 4.0,
+        "mountingDepthInches": 6.5,
+        "portedCuFt": 1.75
+      }
+    },
+    {
+      "id": "sundown-lcs-12-v2-d4",
+      "brand": "Sundown Audio",
+      "model": "LCS-12 v.2 D4",
+      "priceCents": 17499,
+      "sourceUrl": "https://sundownaudio.com/products/sundown-audio-lcs-v-2-12-300w-dual-4-ohm-car-audio-subwoofer-sub",
+      "specs": {
+        "type": "subwoofer",
+        "sizeInches": 12,
+        "rmsWatts": 500,
+        "voiceCoils": 2,
+        "ohmsPerCoil": 4.0,
+        "mountingDepthInches": 5.5,
+        "sealedCuFt": 1.0,
+        "portedCuFt": 1.75
+      }
+    },
+    {
+      "id": "skar-evl-12-d2",
+      "brand": "Skar Audio",
+      "model": "EVL-12 D2",
+      "priceCents": 22099,
+      "sourceUrl": "https://www.skaraudio.com/products/evl-12-inch-car-subwoofer",
+      "specs": {
+        "type": "subwoofer",
+        "sizeInches": 12,
+        "rmsWatts": 1250,
+        "voiceCoils": 2,
+        "ohmsPerCoil": 2.0,
+        "mountingDepthInches": 7.61,
+        "sealedCuFt": 1.75,
+        "portedCuFt": 2.0
+      }
+    },
+    {
+      "id": "sundown-sfb-1000d-v2",
+      "brand": "Sundown Audio",
+      "model": "SFB-1000D v.2",
+      "priceCents": 23999,
+      "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sfb-1000d-1000w-full-range-car-audio-amplifier-amp",
+      "specs": {
+        "type": "amplifier",
+        "channels": 1,
+        "ampClass": "D",
+        "ratings": [
+          { "ohms": 4.0, "rmsWatts": 500 },
+          { "ohms": 2.0, "rmsWatts": 850 },
+          { "ohms": 1.0, "rmsWatts": 1000 }
+        ],
+        "fuseAmps": 100
+      }
+    },
+    {
+      "id": "sundown-saev4-2000-1d",
+      "brand": "Sundown Audio",
+      "model": "SAEv4-2000.1D",
+      "priceCents": 47999,
+      "sourceUrl": "https://sundownaudio.com/products/saev4-2000-1d-2000w-class-d-amplifier",
+      "specs": {
+        "type": "amplifier",
+        "channels": 1,
+        "ampClass": "D",
+        "ratings": [
+          { "ohms": 4.0, "rmsWatts": 875 },
+          { "ohms": 2.0, "rmsWatts": 1300 },
+          { "ohms": 1.0, "rmsWatts": 2000 }
+        ],
+        "fuseAmps": 200
+      }
+    },
+    {
+      "id": "skar-rp-1200-1d",
+      "brand": "Skar Audio",
+      "model": "RP-1200.1D",
+      "priceCents": 17254,
+      "sourceUrl": "https://www.skaraudio.com/products/rp-1200-1d-car-amplifier",
+      "specs": {
+        "type": "amplifier",
+        "channels": 1,
+        "ampClass": "D",
+        "ratings": [
+          { "ohms": 4.0, "rmsWatts": 500 },
+          { "ohms": 2.0, "rmsWatts": 800 },
+          { "ohms": 1.0, "rmsWatts": 1200 }
+        ],
+        "fuseAmps": 100
+      }
+    },
+    {
+      "id": "down4sound-mm1500kfd",
+      "brand": "Down4Sound",
+      "model": "MM1500KFD Mini Maxx",
+      "priceCents": 22999,
+      "sourceUrl": "https://www.down4soundshop.com/down4sound-mm1500kfd-mini-maxx-white-gloss-1500w-rms-mini-full-bridge-amplifier/",
+      "specs": {
+        "type": "amplifier",
+        "channels": 1,
+        "ampClass": "D",
+        "ratings": [
+          { "ohms": 4.0, "rmsWatts": 500 },
+          { "ohms": 2.0, "rmsWatts": 1000 },
+          { "ohms": 1.0, "rmsWatts": 1500 }
+        ]
+      }
+    },
+    {
+      "id": "skar-sk-m4004d",
+      "brand": "Skar Audio",
+      "model": "SK-M4004D",
+      "priceCents": 17849,
+      "sourceUrl": "https://www.skaraudio.com/products/sk-m4004d-car-amplifier",
+      "specs": {
+        "type": "amplifier",
+        "channels": 4,
+        "ampClass": "D",
+        "ratings": [
+          { "ohms": 4.0, "rmsWatts": 100 },
+          { "ohms": 2.0, "rmsWatts": 140 }
+        ],
+        "fuseAmps": 40
+      }
+    },
+    {
+      "id": "ds18-sxe-1200-4",
+      "brand": "DS18",
+      "model": "SXE-1200.4",
+      "priceCents": 15495,
+      "sourceUrl": "https://www.ds18.com/products/sxe-1200-4-rd",
+      "specs": {
+        "type": "amplifier",
+        "channels": 4,
+        "ampClass": "AB",
+        "ratings": [
+          { "ohms": 4.0, "rmsWatts": 60 },
+          { "ohms": 2.0, "rmsWatts": 100 }
+        ]
+      }
+    },
+    {
+      "id": "skar-sk1x12v",
+      "brand": "Skar Audio",
+      "model": "SK1X12V",
+      "priceCents": 11049,
+      "sourceUrl": "https://www.skaraudio.com/products/sk1x12v-single-12-ported-subwoofer-enclosure-box",
+      "specs": {
+        "type": "enclosure",
+        "subSizeInches": 12,
+        "subCount": 1,
+        "boxType": "Ported",
+        "netCuFt": 2.0,
+        "tuningHz": 36.0
+      }
+    },
+    {
+      "id": "skar-sk2x12v",
+      "brand": "Skar Audio",
+      "model": "SK2X12V",
+      "priceCents": 16999,
+      "sourceUrl": "https://www.skaraudio.com/products/sk2x12v-dual-12-inch-ported-subwoofer-enclosure-box",
+      "specs": {
+        "type": "enclosure",
+        "subSizeInches": 12,
+        "subCount": 2,
+        "boxType": "Ported",
+        "netCuFt": 4.0,
+        "tuningHz": 32.0
+      }
+    },
+    {
+      "id": "skar-vs-1x12honciv",
+      "brand": "Skar Audio",
+      "model": "VS-1X12HONCIV Civic sedan",
+      "priceCents": 13599,
+      "sourceUrl": "https://www.skaraudio.com/products/2016-2021-honda-civic-sedan-single-12-inch-sealed-subwoofer-enclosure-VS-1X12HONCIV-2016-2021-SDN",
+      "specs": {
+        "type": "enclosure",
+        "subSizeInches": 12,
+        "subCount": 1,
+        "boxType": "Sealed",
+        "netCuFt": 1.0
+      }
+    },
+    {
+      "id": "skar-vs-1x12toycam",
+      "brand": "Skar Audio",
+      "model": "VS-1X12TOYCAM Camry",
+      "priceCents": 16149,
+      "sourceUrl": "https://www.skaraudio.com/products/2018-up-toyota-camry-single-12-inch-sealed-subwoofer-enclosure-VS-1X12TOYCAM-2018-UP",
+      "specs": {
+        "type": "enclosure",
+        "subSizeInches": 12,
+        "subCount": 1,
+        "boxType": "Sealed",
+        "netCuFt": 0.66
+      }
+    },
+    {
+      "id": "ds18-ofckit0",
+      "brand": "DS18",
+      "model": "OFCKIT0",
+      "priceCents": 28995,
+      "sourceUrl": "https://www.ds18.com/products/oxygen-free-copper-0ga-wiring-kit",
+      "specs": {
+        "type": "wiringKit",
+        "powerGauge": 0,
+        "material": "OFC",
+        "fuseAmps": 250,
+        "powerLengthFeet": 17
+      }
+    },
+    {
+      "id": "ds18-ampkit0",
+      "brand": "DS18",
+      "model": "AMPKIT0",
+      "priceCents": 9995,
+      "sourceUrl": "https://www.ds18.com/products/ds18-ampkit0-0-gauge-complete-amplifier-installation-kit-up-to-3000",
+      "specs": {
+        "type": "wiringKit",
+        "powerGauge": 0,
+        "material": "CCA",
+        "fuseAmps": 250,
+        "powerLengthFeet": 17
+      }
+    },
+    {
+      "id": "ds18-ampkit4",
+      "brand": "DS18",
+      "model": "AMPKIT4",
+      "priceCents": 5495,
+      "sourceUrl": "https://www.ds18.com/products/amplifier-installation-kit-4ga",
+      "specs": {
+        "type": "wiringKit",
+        "powerGauge": 4,
+        "material": "CCA",
+        "fuseAmps": 120,
+        "powerLengthFeet": 17
+      }
+    },
+    {
+      "id": "skar-skar4anl-ofc",
+      "brand": "Skar Audio",
+      "model": "SKAR4ANL-OFC",
+      "priceCents": 7224,
+      "sourceUrl": "https://www.skaraudio.com/products/skar4anl-ofc-4-gauge-amplifier-wiring-kit",
+      "specs": {
+        "type": "wiringKit",
+        "powerGauge": 4,
+        "material": "OFC",
+        "fuseAmps": 120,
+        "powerLengthFeet": 17
+      }
+    }
+  ]
+}

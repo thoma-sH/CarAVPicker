@@ -1,0 +1,9 @@
+<resources>
+    <string name="back">Back</string>
+    <string name="category_head_unit">Head units</string>
+    <string name="category_speaker">Speakers</string>
+    <string name="category_subwoofer">Subwoofers</string>
+    <string name="category_amplifier">Amplifiers</string>
+    <string name="category_enclosure">Enclosures</string>
+    <string name="category_wiring_kit">Wiring kits</string>
+</resources>

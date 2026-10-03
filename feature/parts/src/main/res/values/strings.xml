@@ -1,0 +1,37 @@
+<resources>
+    <string name="parts_title">Parts</string>
+    <plurals name="part_count">
+        <item quantity="one">%d part</item>
+        <item quantity="other">%d parts</item>
+    </plurals>
+    <string name="prices_as_of">Prices as of %1$s</string>
+    <string name="part_not_found">This part is no longer in the catalog.</string>
+
+    <string name="section_specs">Specs</string>
+    <string name="section_find_it_at">Find it at</string>
+    <string name="specs_from">Specs from %1$s</string>
+
+    <string name="spec_chassis">Chassis</string>
+    <string name="spec_preouts">Preout pairs</string>
+    <string name="spec_built_in_power">Built-in power (RMS)</string>
+    <string name="spec_features">Features</string>
+    <string name="spec_size">Size</string>
+    <string name="spec_type">Type</string>
+    <string name="spec_rms_power">RMS power</string>
+    <string name="spec_impedance">Impedance</string>
+    <string name="spec_sensitivity">Sensitivity</string>
+    <string name="spec_mounting_depth">Mounting depth</string>
+    <string name="spec_voice_coil">Voice coil</string>
+    <string name="spec_sealed_box">Sealed box</string>
+    <string name="spec_ported_box">Ported box</string>
+    <string name="spec_channels">Channels</string>
+    <string name="spec_class">Class</string>
+    <string name="spec_rms_at">RMS @ %1$s</string>
+    <string name="spec_fuse">Fuse</string>
+    <string name="spec_fits">Fits</string>
+    <string name="spec_net_volume">Net volume</string>
+    <string name="spec_tuning">Tuning</string>
+    <string name="spec_power_wire">Power wire</string>
+    <string name="spec_material">Material</string>
+    <string name="spec_power_wire_length">Power wire length</string>
+</resources>
