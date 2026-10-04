@@ -13,9 +13,9 @@ import com.caravpicker.core.domain.WiringKitSpecs
 /** How many parts of each kind the catalog aims for. */
 val TARGETS = mapOf(
     PartCategory.HeadUnit to 30,
-    PartCategory.Speaker to 70,
+    PartCategory.Speaker to 100,
     PartCategory.Subwoofer to 70,
-    PartCategory.Amplifier to 50,
+    PartCategory.Amplifier to 55,
     PartCategory.Enclosure to 30,
     PartCategory.WiringKit to 15,
     PartCategory.Electrical to 6,

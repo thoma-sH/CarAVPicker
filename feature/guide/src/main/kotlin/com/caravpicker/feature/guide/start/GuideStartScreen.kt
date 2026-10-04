@@ -55,6 +55,7 @@ import com.caravpicker.feature.guide.title
 fun GuideStartScreen(
     onStart: (SystemGoal, BassLevel?) -> Unit,
     onBrowse: () -> Unit,
+    onLearn: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     var goal by rememberSaveable { mutableStateOf<SystemGoal?>(null) }
@@ -100,8 +101,11 @@ fun GuideStartScreen(
             ) {
                 Text(stringResource(R.string.start_button).uppercase(), style = MaterialTheme.typography.titleMedium)
             }
-            TextButton(onClick = onBrowse, modifier = Modifier.padding(8.dp)) {
+            TextButton(onClick = onBrowse, modifier = Modifier.padding(start = 8.dp, top = 8.dp)) {
                 Text(stringResource(R.string.just_browsing))
+            }
+            TextButton(onClick = onLearn, modifier = Modifier.padding(horizontal = 8.dp)) {
+                Text(stringResource(R.string.read_the_basics))
             }
         }
     }
@@ -193,6 +197,6 @@ private fun Modifier.selectionBorder(selected: Boolean, shape: Shape, colors: Co
 @Composable
 private fun GuideStartScreenPreview() {
     CarAVTheme {
-        GuideStartScreen(onStart = { _, _ -> }, onBrowse = {})
+        GuideStartScreen(onStart = { _, _ -> }, onBrowse = {}, onLearn = {})
     }
 }

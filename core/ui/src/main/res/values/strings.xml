@@ -12,8 +12,47 @@
     <string name="clear_search">Clear search</string>
     <string name="no_matches">No parts match. Try another size or brand, or clear the search.</string>
 
+    <string name="good_for">Good for</string>
+    <string name="the_catch">The catch</string>
+    <string name="the_short_version">The short version</string>
+
+    <string name="topic_soundstage">Where the music comes from</string>
+    <string name="topic_power">Do you need an amp?</string>
+    <string name="topic_sensitivity">How loud from one watt</string>
+    <string name="topic_rms_vs_peak">RMS vs peak watts</string>
+    <string name="topic_big3">The Big 3 and your alternator</string>
+    <string name="topic_boxes">Sealed or ported?</string>
+
     <string name="fit_great">Great match</string>
     <string name="fit_okay">OK</string>
     <string name="fit_poor">Poor fit</string>
     <string name="fit_no_fit">Not a fit</string>
+
+    <string name="diagram_alternator">ALTERNATOR</string>
+    <string name="diagram_battery">BATTERY</string>
+    <string name="diagram_engine">ENGINE BLOCK</string>
+    <string name="diagram_chassis">CHASSIS GROUND</string>
+
+    <!-- Labels drawn inside the illustrations, and one line each for screen readers. -->
+    <string name="art_stage">WHERE THE MUSIC SITS</string>
+    <string name="art_soundstage_component">Component speakers put the tweeter up on the dash, so the music seems to play in front of you at ear height.</string>
+    <string name="art_soundstage_coaxial">Coaxial speakers keep the tweeter down in the door, so the music seems to come from around your knees.</string>
+    <string name="art_amp">AMP</string>
+    <string name="art_head_unit">HEAD UNIT</string>
+    <string name="art_clipping">CLIPPING</string>
+    <string name="art_headroom_clipping">The music asks for more power than the head unit can make, so the peaks get cut flat. That is clipping, and it sounds harsh.</string>
+    <string name="art_headroom_clean">The music stays under the power limit, so every peak comes through clean.</string>
+    <string name="art_same_watt">SAME 1 WATT</string>
+    <string name="art_sensitivity">Two speakers on the same 1 watt. The 91 dB speaker plays clearly louder than the 85 dB one.</string>
+    <string name="art_rms">RMS</string>
+    <string name="art_peak">PEAK</string>
+    <string name="art_power_bars">RMS is the steady power a speaker handles all day. Peak is a burst it survives for a split second.</string>
+    <string name="art_sealed">SEALED</string>
+    <string name="art_ported">PORTED</string>
+    <string name="art_boxes">A sealed box next to a ported box. Air pushes in and out of the port, which adds output down low.</string>
+    <string name="art_from_amp">FROM AMP</string>
+    <string name="art_crossover">CROSSOVER</string>
+    <string name="art_tweeter">TWEETER</string>
+    <string name="art_woofer">WOOFER</string>
+    <string name="art_component_kit">A component set. The crossover splits the signal, highs to the tweeter and lows to the woofer, and each piece mounts and wires on its own.</string>
 </resources>

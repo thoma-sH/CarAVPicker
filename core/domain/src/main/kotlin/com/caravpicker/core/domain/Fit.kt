@@ -4,6 +4,15 @@ import kotlin.math.abs
 
 enum class Fit { Great, Okay, Poor, NoFit }
 
+/** A head unit drives speakers this sensitive with ease. */
+const val EASY_TO_DRIVE_DB = 90.0
+
+/** Below this sensitivity a speaker really wants an amp. */
+const val WANTS_AN_AMP_DB = 87.0
+
+/** Built-in power at or above this is strong for a head unit. */
+const val STRONG_HEAD_UNIT_WATTS = 20
+
 data class Match(val fit: Fit, val note: Note)
 
 sealed interface Note {
@@ -20,6 +29,11 @@ sealed interface Note {
     data class TooFewChannels(val channels: Int, val needed: Int) : Note
     data class Preouts(val pairs: Int, val amps: Int) : Note
     data class KitCapacity(val fuseAmps: Int, val drawAmps: Int, val material: WireMaterial) : Note
+    data class OtherKind(val kind: SpeakerKind, val planned: SpeakerKind) : Note
+    data class Sensitivity(val db: Double) : Note
+    data object NoSensitivity : Note
+    data class OnAmpPower(val rmsWatts: Int) : Note
+    data class BuiltInPower(val watts: Int?) : Note
 }
 
 /**
@@ -30,7 +44,8 @@ fun matchForStep(step: BuildStep, candidate: PartSpecs, build: Build, picked: Ma
     val sub = picked[BuildStep.Subwoofer] as? SubwooferSpecs
     val speaker = picked[BuildStep.Speakers] as? SpeakerSpecs
     return when (step) {
-        BuildStep.HeadUnit -> (candidate as? HeadUnitSpecs)?.let { matchHeadUnit(it, build.plannedAmpCount) }
+        BuildStep.HeadUnit -> (candidate as? HeadUnitSpecs)?.let { matchHeadUnit(it, build.plannedAmpCount, build.powerSource) }
+        BuildStep.Speakers -> (candidate as? SpeakerSpecs)?.let { matchSpeaker(it, build) }
         BuildStep.Subwoofer -> build.bassLevel?.let { level ->
             (candidate as? SubwooferSpecs)?.let { matchSubToLevel(it, build.subCount, level) }
         }
@@ -42,7 +57,7 @@ fun matchForStep(step: BuildStep, candidate: PartSpecs, build: Build, picked: Ma
         BuildStep.WiringKit -> powerBudget(build, picked).drawAmps.takeIf { it > 0 }?.let { draw ->
             (candidate as? WiringKitSpecs)?.let { matchWiringKit(it, draw) }
         }
-        BuildStep.Speakers, BuildStep.PowerCheck -> null
+        BuildStep.PowerCheck -> null
     }
 }
 
@@ -105,13 +120,45 @@ fun matchSpeakerAmp(amp: AmplifierSpecs, speaker: SpeakerSpecs, pairs: Int): Mat
     )
 }
 
-fun matchHeadUnit(headUnit: HeadUnitSpecs, ampCount: Int): Match {
+/**
+ * Enough preouts for every planned amp comes first. When the speakers run on the head unit,
+ * its built-in power decides the rest: 20 W RMS or more is strong for a head unit.
+ */
+fun matchHeadUnit(headUnit: HeadUnitSpecs, ampCount: Int, powerSource: PowerSource? = null): Match {
     val fit = when {
         headUnit.preoutPairs >= ampCount -> Fit.Great
         headUnit.preoutPairs > 0 -> Fit.Okay
         else -> Fit.Poor
     }
-    return Match(fit, Note.Preouts(headUnit.preoutPairs, ampCount))
+    if (powerSource != PowerSource.HeadUnit || fit != Fit.Great) return Match(fit, Note.Preouts(headUnit.preoutPairs, ampCount))
+    val watts = headUnit.rmsWattsPerChannel
+    return Match(if (watts != null && watts >= STRONG_HEAD_UNIT_WATTS) Fit.Great else Fit.Okay, Note.BuiltInPower(watts))
+}
+
+/**
+ * Ranks speakers against the walkthrough's plan. On head-unit power sensitivity is what counts.
+ * Null when there's no plan.
+ */
+fun matchSpeaker(speaker: SpeakerSpecs, build: Build): Match? {
+    val planned = build.speakerKind
+    if (planned != null && speaker.kind != planned) {
+        // A lone midrange has no tweeter, so it can't stand in for either kind.
+        val fit = if (speaker.kind == SpeakerKind.Midrange) Fit.Poor else Fit.Okay
+        return Match(fit, Note.OtherKind(speaker.kind, planned))
+    }
+    return when (build.powerSource) {
+        PowerSource.Amplifier -> Match(Fit.Great, Note.OnAmpPower(speaker.rmsWatts))
+        PowerSource.HeadUnit -> {
+            val db = speaker.sensitivityPerWatt ?: return Match(Fit.Okay, Note.NoSensitivity)
+            val fit = when {
+                db >= EASY_TO_DRIVE_DB -> Fit.Great
+                db >= WANTS_AN_AMP_DB -> Fit.Okay
+                else -> Fit.Poor
+            }
+            Match(fit, Note.Sensitivity(db))
+        }
+        null -> null
+    }
 }
 
 fun matchWiringKit(kit: WiringKitSpecs, drawAmps: Int): Match {

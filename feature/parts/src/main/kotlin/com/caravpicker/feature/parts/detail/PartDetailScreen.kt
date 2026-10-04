@@ -166,6 +166,11 @@ private fun LinkRow(text: String, onClick: () -> Unit, modifier: Modifier = Modi
     }
 }
 
+/** As the spec sheet states it, with the voltage when it wasn't measured at 1 W. */
+@Composable
+private fun sensitivityLabel(db: Double, volts: Double?): String =
+    if (volts == null) "${db.trimmed()} dB" else stringResource(R.string.spec_sensitivity_at_volts, db.trimmed(), volts.trimmed())
+
 @Composable
 private fun specRows(specs: PartSpecs): List<Pair<String, String>> = when (specs) {
     is HeadUnitSpecs -> listOfNotNull(
@@ -183,7 +188,7 @@ private fun specRows(specs: PartSpecs): List<Pair<String, String>> = when (specs
         stringResource(R.string.spec_type) to specs.kind.name,
         stringResource(R.string.spec_rms_power) to "${specs.rmsWatts} W",
         stringResource(R.string.spec_impedance) to specs.ohms.ohmsLabel(),
-        specs.sensitivityDb?.let { stringResource(R.string.spec_sensitivity) to "${it.trimmed()} dB" },
+        specs.sensitivityDb?.let { stringResource(R.string.spec_sensitivity) to sensitivityLabel(it, specs.sensitivityVolts) },
         specs.mountingDepthInches?.let { stringResource(R.string.spec_mounting_depth) to "${it.trimmed()}\"" },
     )
 

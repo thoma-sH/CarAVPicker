@@ -3,13 +3,14 @@ package com.caravpicker.tools.importer
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-// Sundown, DS18, Pioneer and CT Sounds run on Shopify, which publishes every product with its
-// variants, prices and stock at /products.json.
+// Sundown, DS18, Pioneer, CT Sounds and World Wide Stereo run on Shopify, which publishes every
+// product with its variants, prices and stock at /products.json (or /collections/<name>/products.json).
 
 @Serializable
 class ShopifyProduct(
     val title: String,
     val handle: String,
+    val vendor: String = "",
     @SerialName("product_type") val productType: String = "",
     val tags: List<String> = emptyList(),
     @SerialName("body_html") val bodyHtml: String? = null,

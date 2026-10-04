@@ -11,6 +11,12 @@ import java.util.Locale
 fun formatPrice(priceCents: Int): String =
     NumberFormat.getCurrencyInstance(Locale.US).format(priceCents / 100.0)
 
+/** Whole dollars rounded to the nearest $10, for estimates like "$580". */
+fun formatRoughPrice(priceCents: Int): String =
+    NumberFormat.getCurrencyInstance(Locale.US)
+        .apply { maximumFractionDigits = 0 }
+        .format((priceCents + 500) / 1000 * 10)
+
 @Composable
 fun PriceText(
     priceCents: Int,

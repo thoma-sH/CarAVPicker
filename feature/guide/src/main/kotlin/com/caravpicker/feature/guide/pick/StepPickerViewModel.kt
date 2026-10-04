@@ -8,7 +8,9 @@ import com.caravpicker.core.domain.BuildStep
 import com.caravpicker.core.domain.Catalog
 import com.caravpicker.core.domain.CatalogRepository
 import com.caravpicker.core.domain.Match
+import com.caravpicker.core.domain.PowerSource
 import com.caravpicker.core.domain.Product
+import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.matchForStep
 import com.caravpicker.core.domain.pickedProducts
 import com.caravpicker.core.domain.powerBudget
@@ -50,6 +52,9 @@ sealed interface StepPickerUiState {
 
     data class Ready(
         val step: BuildStep,
+        val canSkip: Boolean,
+        val speakerKind: SpeakerKind?,
+        val powerSource: PowerSource?,
         val subCount: Int,
         val speakerPairs: Int,
         /** The part the options are matched against, e.g. the sub when picking a box. */
@@ -80,6 +85,9 @@ private fun pickerState(step: BuildStep, build: Build, catalog: Catalog, filter:
     }
     return StepPickerUiState.Ready(
         step = step,
+        canSkip = build.canSkip(step),
+        speakerKind = build.speakerKind,
+        powerSource = build.powerSource,
         subCount = build.subCount,
         speakerPairs = build.speakerPairs,
         rankedFor = rankedFor,

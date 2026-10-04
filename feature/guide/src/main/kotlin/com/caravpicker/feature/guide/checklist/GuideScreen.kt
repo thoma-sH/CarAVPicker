@@ -41,17 +41,25 @@ import androidx.compose.ui.unit.sp
 import com.caravpicker.core.domain.BuildStep
 import com.caravpicker.core.domain.Fit
 import com.caravpicker.core.domain.Match
+import com.caravpicker.core.domain.PowerSource
 import com.caravpicker.core.domain.PowerVerdict
 import com.caravpicker.core.domain.Product
+import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SystemGoal
 import com.caravpicker.core.ui.AssistantBubble
 import com.caravpicker.core.ui.BackButton
+import com.caravpicker.core.ui.Eyebrow
 import com.caravpicker.core.ui.FitBadge
+import com.caravpicker.core.ui.LearnTopic
 import com.caravpicker.core.ui.PartImage
 import com.caravpicker.core.ui.PriceText
+import com.caravpicker.core.ui.ReadMoreLink
 import com.caravpicker.core.ui.formatPrice
+import com.caravpicker.core.ui.title
 import com.caravpicker.feature.guide.R
 import com.caravpicker.feature.guide.color
+import com.caravpicker.feature.guide.learnTopic
+import com.caravpicker.feature.guide.planTitle
 import com.caravpicker.feature.guide.text
 import com.caravpicker.feature.guide.title
 import com.caravpicker.feature.guide.why
@@ -62,6 +70,8 @@ import com.caravpicker.core.ui.R as UiR
 fun GuideScreen(
     uiState: GuideUiState,
     onStepClick: (BuildStep) -> Unit,
+    onChangePlan: () -> Unit,
+    onLearn: (LearnTopic) -> Unit,
     onStartOver: () -> Unit,
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
@@ -93,7 +103,15 @@ fun GuideScreen(
             }
             is GuideUiState.Ready -> LazyColumn(contentPadding = padding) {
                 item {
-                    AssistantBubble(title = assistantTitle(uiState), message = assistantMessage(uiState))
+                    val topic = uiState.nextStep?.learnTopic()
+                    AssistantBubble(
+                        title = assistantTitle(uiState),
+                        message = assistantMessage(uiState),
+                        footer = topic?.let { { ReadMoreLink(it.title(), onClick = { onLearn(it) }) } },
+                    )
+                }
+                if (uiState.goal != SystemGoal.AddBass) {
+                    item { PlanRow(uiState.speakerKind, uiState.powerSource, onChangePlan) }
                 }
                 itemsIndexed(uiState.steps, key = { _, row -> row.step }) { index, row ->
                     val isPowerCheck = row.step == BuildStep.PowerCheck
@@ -126,7 +144,7 @@ private fun assistantTitle(state: GuideUiState.Ready): String {
 
 @Composable
 private fun assistantMessage(state: GuideUiState.Ready): String {
-    state.nextStep?.let { return it.why() }
+    state.nextStep?.let { return it.why(state.powerSource) }
     val total = formatPrice(state.totalCents)
     return when {
         state.hasProblems -> stringResource(R.string.assistant_done_warn, total)
@@ -199,13 +217,38 @@ private fun StepItem(row: StepRow, isLast: Boolean, power: PowerSummary?, big3Ki
     }
 }
 
+/** The walkthrough's answers in a line, with a way back in to change them. */
+@Composable
+private fun PlanRow(kind: SpeakerKind?, power: PowerSource?, onChange: () -> Unit) {
+    Row(
+        modifier = Modifier
+            .padding(horizontal = 16.dp, vertical = 4.dp)
+            .fillMaxWidth()
+            .border(1.dp, MaterialTheme.colorScheme.outline, MaterialTheme.shapes.medium)
+            .padding(start = 16.dp, top = 12.dp, bottom = 12.dp, end = 4.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f)) {
+            Eyebrow(stringResource(R.string.your_plan), color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(
+                text = if (kind != null && power != null) planTitle(kind, power) else stringResource(R.string.no_plan),
+                modifier = Modifier.padding(top = 2.dp),
+                style = MaterialTheme.typography.bodyMedium,
+            )
+        }
+        TextButton(onClick = onChange) {
+            Text(stringResource(if (kind != null) R.string.change_plan else R.string.make_a_plan))
+        }
+    }
+}
+
 @Composable
 private fun StatusLabel(row: StepRow) {
     val label = when {
         row.status == StepStatus.Next && row.step == BuildStep.PowerCheck -> R.string.check_this_next
         row.status == StepStatus.Next -> R.string.pick_this_next
         row.status == StepStatus.Skipped -> R.string.skipped
-        row.step.optional && row.product == null -> R.string.optional
+        row.optional && row.product == null -> R.string.optional
         else -> return
     }
     Text(

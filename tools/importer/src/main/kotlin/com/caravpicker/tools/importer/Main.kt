@@ -8,6 +8,7 @@ import com.caravpicker.tools.importer.sources.Ds18Source
 import com.caravpicker.tools.importer.sources.PioneerSource
 import com.caravpicker.tools.importer.sources.SkarSource
 import com.caravpicker.tools.importer.sources.SundownSource
+import com.caravpicker.tools.importer.sources.WorldWideStereoSource
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import java.io.File
@@ -35,7 +36,10 @@ private class Curated(
 fun main() {
     val curated = storeJson.decodeFromString<Curated>(CURATED_FILE.readText())
     val http = Http(CACHE_DIR)
-    val sources = listOf(SkarSource(), SundownSource(), Ds18Source(), PioneerSource(), CtSoundsSource(), Down4SoundSource())
+    val sources = listOf(
+        SkarSource(), SundownSource(), Ds18Source(), PioneerSource(), CtSoundsSource(), Down4SoundSource(),
+        WorldWideStereoSource(),
+    )
     val results = sources.map { source ->
         println("Reading ${source.name}...")
         source.load(http)
@@ -46,10 +50,12 @@ fun main() {
         .groupBy { it.id }
         .map { (_, colors) -> colors.minBy { it.priceCents } } // colors of one model share an id
     val rejected = offered.mapNotNull { part -> problemWith(part)?.let { part to it } }.toMap()
-    val catalog = select(offered - rejected.keys, curated.keepIds)
+    // Hand-entered parts are always in; the stores fill the rest.
+    val keep = curated.keepIds + curated.products.map { it.id }
+    val catalog = select(offered - rejected.keys, keep)
 
     CATALOG_FILE.writeText(catalogJson.encodeToString(Catalog(LocalDate.now().toString(), catalog)) + "\n")
-    printReport(results, rejected, catalog, curated.keepIds, http.requestCount)
+    printReport(results, rejected, catalog, keep, http.requestCount)
 }
 
 private fun printReport(

@@ -7,10 +7,16 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import com.caravpicker.core.domain.BassLevel
 import com.caravpicker.core.domain.BuildStep
+import com.caravpicker.core.domain.EASY_TO_DRIVE_DB
 import com.caravpicker.core.domain.Note
+import com.caravpicker.core.domain.PowerSource
 import com.caravpicker.core.domain.PowerVerdict
+import com.caravpicker.core.domain.STRONG_HEAD_UNIT_WATTS
+import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SystemGoal
+import com.caravpicker.core.domain.WANTS_AN_AMP_DB
 import com.caravpicker.core.domain.WireMaterial
+import com.caravpicker.core.ui.LearnTopic
 import com.caravpicker.core.ui.ohmsLabel
 import com.caravpicker.core.ui.trimmed
 
@@ -28,10 +34,11 @@ fun BuildStep.title(): String = stringResource(
     },
 )
 
+/** Why this step matters. The head unit's reason changes when it powers the speakers. */
 @Composable
-fun BuildStep.why(): String = stringResource(
+fun BuildStep.why(powerSource: PowerSource? = null): String = stringResource(
     when (this) {
-        BuildStep.HeadUnit -> R.string.why_head_unit
+        BuildStep.HeadUnit -> if (powerSource == PowerSource.HeadUnit) R.string.why_head_unit_powers else R.string.why_head_unit
         BuildStep.Speakers -> R.string.why_speakers
         BuildStep.Subwoofer -> R.string.why_subwoofer
         BuildStep.Enclosure -> R.string.why_enclosure
@@ -39,6 +46,52 @@ fun BuildStep.why(): String = stringResource(
         BuildStep.SpeakerAmp -> R.string.why_speaker_amp
         BuildStep.WiringKit -> R.string.why_wiring_kit
         BuildStep.PowerCheck -> R.string.why_power_check
+    },
+)
+
+/** The Learn page that explains a step. */
+fun BuildStep.learnTopic(): LearnTopic = when (this) {
+    BuildStep.HeadUnit, BuildStep.SpeakerAmp -> LearnTopic.Power
+    BuildStep.Speakers -> LearnTopic.Soundstage
+    BuildStep.Subwoofer, BuildStep.SubAmp -> LearnTopic.RmsVsPeak
+    BuildStep.Enclosure -> LearnTopic.Boxes
+    BuildStep.WiringKit, BuildStep.PowerCheck -> LearnTopic.Big3
+}
+
+@Composable
+fun SpeakerKind.title(): String = stringResource(
+    when (this) {
+        SpeakerKind.Coaxial -> R.string.kind_coaxial
+        SpeakerKind.Component -> R.string.kind_component
+        SpeakerKind.Midrange -> R.string.kind_midrange
+    },
+)
+
+@Composable
+fun SpeakerKind.plural(): String = stringResource(
+    when (this) {
+        SpeakerKind.Coaxial -> R.string.kind_coaxial_plural
+        SpeakerKind.Component -> R.string.kind_component_plural
+        SpeakerKind.Midrange -> R.string.kind_midrange_plural
+    },
+)
+
+@Composable
+fun PowerSource.title(): String = stringResource(
+    when (this) {
+        PowerSource.HeadUnit -> R.string.power_head_unit
+        PowerSource.Amplifier -> R.string.power_amp
+    },
+)
+
+/** The plan in a few words, like "Component speakers on amp power". */
+@Composable
+fun planTitle(kind: SpeakerKind, power: PowerSource): String = stringResource(
+    when {
+        kind == SpeakerKind.Component && power == PowerSource.Amplifier -> R.string.plan_component_amp
+        kind == SpeakerKind.Component -> R.string.plan_component_head_unit
+        power == PowerSource.Amplifier -> R.string.plan_coaxial_amp
+        else -> R.string.plan_coaxial_head_unit
     },
 )
 
@@ -111,6 +164,22 @@ fun Note.text(): String = when (this) {
         fuseAmps < drawAmps -> stringResource(R.string.note_kit_small, fuseAmps, drawAmps)
         material == WireMaterial.Cca -> stringResource(R.string.note_kit_cca, fuseAmps, drawAmps)
         else -> stringResource(R.string.note_kit_ok, fuseAmps, drawAmps)
+    }
+    is Note.OtherKind -> stringResource(R.string.note_other_kind, kind.title(), planned.plural())
+    is Note.Sensitivity -> when {
+        db >= EASY_TO_DRIVE_DB -> stringResource(R.string.note_sensitivity_easy, db.trimmed())
+        db >= WANTS_AN_AMP_DB -> stringResource(R.string.note_sensitivity_fine, db.trimmed())
+        else -> stringResource(R.string.note_sensitivity_low, db.trimmed())
+    }
+    Note.NoSensitivity -> stringResource(R.string.note_no_sensitivity)
+    is Note.OnAmpPower -> stringResource(R.string.note_on_amp_power, rmsWatts)
+    is Note.BuiltInPower -> {
+        val perChannel = watts
+        when {
+            perChannel == null -> stringResource(R.string.note_built_in_unknown)
+            perChannel >= STRONG_HEAD_UNIT_WATTS -> stringResource(R.string.note_built_in_strong, perChannel)
+            else -> stringResource(R.string.note_built_in, perChannel)
+        }
     }
 }
 

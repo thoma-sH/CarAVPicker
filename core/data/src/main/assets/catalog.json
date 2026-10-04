@@ -594,256 +594,171 @@
             }
         },
         {
-            "id": "ctsounds-bio-4-cox",
+            "id": "ctsounds-bio-4x6-cox",
             "brand": "CT Sounds",
-            "model": "BIO-4-COX",
-            "priceCents": 3499,
-            "sourceUrl": "https://www.ctsounds.com/products/bio-4-cox",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/BIO-4-COX-Edited-0a.jpg?v=1677824669&width=600",
+            "model": "BIO-4X6-COX",
+            "priceCents": 4299,
+            "sourceUrl": "https://www.ctsounds.com/products/bio-4x6-cox",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/BIO-4X6-COX-Edited-0a.jpg?v=1677826186&width=600",
             "specs": {
                 "type": "speaker",
-                "size": "4",
+                "size": "4x6",
                 "kind": "Coaxial",
                 "rmsWatts": 40,
                 "ohms": 4.0,
-                "sensitivityDb": 85.0,
+                "sensitivityDb": 85.5,
                 "mountingDepthInches": 1.7
             }
         },
         {
-            "id": "ctsounds-bio-5-25-cox",
+            "id": "ctsounds-bio-5x7-cox",
             "brand": "CT Sounds",
-            "model": "BIO-5-25-COX",
-            "priceCents": 4299,
-            "sourceUrl": "https://www.ctsounds.com/products/bio-5-25-coax",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/BIO-5-25-CAOX-Listing-images-00a.jpg?v=1629694975&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "5.25",
-                "kind": "Coaxial",
-                "rmsWatts": 40,
-                "ohms": 4.0,
-                "sensitivityDb": 86.0,
-                "mountingDepthInches": 2.01
-            }
-        },
-        {
-            "id": "ctsounds-bio-6x9-cox",
-            "brand": "CT Sounds",
-            "model": "BIO-6X9-COX",
-            "priceCents": 5999,
-            "sourceUrl": "https://www.ctsounds.com/products/bio-6x9-coax",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/Bio-6x9-COAX-Listing-images-00-main-image.jpg?v=1630135466&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6x9",
-                "kind": "Coaxial",
-                "rmsWatts": 50,
-                "ohms": 4.0,
-                "sensitivityDb": 88.0,
-                "mountingDepthInches": 2.95
-            }
-        },
-        {
-            "id": "ctsounds-meso-5-25-com",
-            "brand": "CT Sounds",
-            "model": "MESO-5-25-COM",
-            "priceCents": 16999,
-            "sourceUrl": "https://www.ctsounds.com/products/meso-5-25-comp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/MESO-5-25-COM-Edited-0a.jpg?v=1644724745&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "5.25",
-                "kind": "Component",
-                "rmsWatts": 60,
-                "ohms": 4.0,
-                "sensitivityDb": 88.0,
-                "mountingDepthInches": 2.65
-            }
-        },
-        {
-            "id": "ctsounds-meso-5x7-cox",
-            "brand": "CT Sounds",
-            "model": "MESO-5X7-COX",
-            "priceCents": 10999,
-            "sourceUrl": "https://www.ctsounds.com/products/meso-5-x-7-coax",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/MESO-5x7-COX-Edited-0b_1.jpg?v=1664919991&width=600",
+            "model": "BIO-5X7-COX",
+            "priceCents": 4799,
+            "sourceUrl": "https://www.ctsounds.com/products/bio-5-x-7-coax",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/BIO-5x7-COAX-Listing-images-00a.jpg?v=1630135467&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "5x7",
                 "kind": "Coaxial",
-                "rmsWatts": 75,
+                "rmsWatts": 40,
                 "ohms": 4.0,
-                "sensitivityDb": 90.0,
-                "mountingDepthInches": 2.63
+                "sensitivityDb": 87.0,
+                "mountingDepthInches": 2.22
             }
         },
         {
-            "id": "ctsounds-meso-6-5-3way-com",
+            "id": "ctsounds-bio-6-5-cox",
             "brand": "CT Sounds",
-            "model": "MESO-6-5-3WAY-COM",
-            "priceCents": 27999,
-            "sourceUrl": "https://www.ctsounds.com/products/meso-6-5-3way-com",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/MESO-6-5-3-WAY-COM-Edited-1.jpg?v=1637780267&width=600",
+            "model": "BIO-6-5-COX",
+            "priceCents": 4999,
+            "sourceUrl": "https://www.ctsounds.com/products/bio-6-5-coax",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/Bio-6-5-COAX-Listing-images-00-a.jpg?v=1630135469&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 50,
+                "ohms": 4.0,
+                "sensitivityDb": 88.0,
+                "mountingDepthInches": 2.34
+            }
+        },
+        {
+            "id": "ctsounds-meso-5-25-cox",
+            "brand": "CT Sounds",
+            "model": "MESO-5-25-COX",
+            "priceCents": 9999,
+            "sourceUrl": "https://www.ctsounds.com/products/meso-5-25-coax",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/MESO-5-25-COX-Edited-0.jpg?v=1644724478&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "5.25",
+                "kind": "Coaxial",
+                "rmsWatts": 70,
+                "ohms": 4.0,
+                "sensitivityDb": 89.0,
+                "mountingDepthInches": 2.65
+            }
+        },
+        {
+            "id": "ctsounds-meso-6-5-com",
+            "brand": "CT Sounds",
+            "model": "MESO-6-5-COM",
+            "priceCents": 18999,
+            "sourceUrl": "https://www.ctsounds.com/products/meso-6-5-com",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/MESO-6-5-COM-Edited-0b.jpg?v=1637695221&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "6.5",
                 "kind": "Component",
-                "rmsWatts": 30,
+                "rmsWatts": 80,
                 "ohms": 4.0,
                 "sensitivityDb": 89.0,
                 "mountingDepthInches": 2.87
             }
         },
         {
-            "id": "ctsounds-meso-6x9-cox",
+            "id": "ctsounds-meso-6-5-cox",
             "brand": "CT Sounds",
-            "model": "MESO-6X9-COX",
-            "priceCents": 12999,
-            "sourceUrl": "https://www.ctsounds.com/products/meso-6-x-9-coax",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/MESO-6X9-COX-Edited-00_1.jpg?v=1644469069&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6x9",
-                "kind": "Coaxial",
-                "rmsWatts": 100,
-                "ohms": 4.0,
-                "sensitivityDb": 91.0,
-                "mountingDepthInches": 3.39
-            }
-        },
-        {
-            "id": "ctsounds-meso65-4",
-            "brand": "CT Sounds",
-            "model": "MESO65-4",
-            "priceCents": 4999,
-            "sourceUrl": "https://www.ctsounds.com/products/meso65-4",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/MEOS-65-4-Listing-images-1.jpg?v=1628788514&width=600",
+            "model": "MESO-6-5-COX",
+            "priceCents": 10999,
+            "sourceUrl": "https://www.ctsounds.com/products/meso-6-5-coax",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/Meso-6-5-COX-Edited-0a.jpg?v=1638325247&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "6.5",
-                "kind": "Midrange",
-                "rmsWatts": 250,
+                "kind": "Coaxial",
+                "rmsWatts": 75,
                 "ohms": 4.0,
-                "mountingDepthInches": 3.06
+                "sensitivityDb": 90.0,
+                "mountingDepthInches": 2.78
             }
         },
         {
-            "id": "ctsounds-meso8-4",
+            "id": "ctsounds-neo8-4",
             "brand": "CT Sounds",
-            "model": "MESO8-4",
-            "priceCents": 5999,
-            "sourceUrl": "https://www.ctsounds.com/products/meso8-8-inch-midrange-speaker",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/MESO8-4-Listing-images-1.jpg?v=1641363933&width=600",
+            "model": "NEO8-4",
+            "priceCents": 6999,
+            "sourceUrl": "https://www.ctsounds.com/products/neo8-4",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/NEO8-4-Edited-1.jpg?v=1677358987&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "8",
                 "kind": "Midrange",
                 "rmsWatts": 275,
                 "ohms": 4.0,
-                "mountingDepthInches": 3.63
-            }
-        },
-        {
-            "id": "ctsounds-tropo-5x7-cox",
-            "brand": "CT Sounds",
-            "model": "TROPO-5X7-COX",
-            "priceCents": 5799,
-            "sourceUrl": "https://www.ctsounds.com/products/tropo-5x7-cox",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/files/1-TROPO-5X7-COX-Edited.jpg?v=1694942431&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "5x7",
-                "kind": "Coaxial",
-                "rmsWatts": 30,
-                "ohms": 4.0,
-                "sensitivityDb": 86.0,
-                "mountingDepthInches": 1.57
-            }
-        },
-        {
-            "id": "ctsounds-tropo-6-5-com",
-            "brand": "CT Sounds",
-            "model": "TROPO-6-5-COM",
-            "priceCents": 8999,
-            "sourceUrl": "https://www.ctsounds.com/products/tropo-6-5-com",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/files/TROPO-6-5-COM-Edited-1a-new.jpg?v=1700297230&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Component",
-                "rmsWatts": 40,
-                "ohms": 4.0,
-                "sensitivityDb": 87.0,
-                "mountingDepthInches": 1.81
-            }
-        },
-        {
-            "id": "ctsounds-tropo-6-5-cox",
-            "brand": "CT Sounds",
-            "model": "TROPO-6-5-COX",
-            "priceCents": 5999,
-            "sourceUrl": "https://www.ctsounds.com/products/tropo-6-5-cox",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/files/1-TROPO-6-5-COX-Edited-0a.jpg?v=1694945823&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Coaxial",
-                "rmsWatts": 40,
-                "ohms": 4.0,
-                "sensitivityDb": 88.0,
-                "mountingDepthInches": 1.81
-            }
-        },
-        {
-            "id": "ctsounds-tropo10-4",
-            "brand": "CT Sounds",
-            "model": "TROPO10-4",
-            "priceCents": 4999,
-            "sourceUrl": "https://www.ctsounds.com/products/tropo10-4",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/TROPO10-4-Listing-images-1.jpg?v=1677354531&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "10",
-                "kind": "Midrange",
-                "rmsWatts": 300,
-                "ohms": 4.0,
-                "sensitivityDb": 95.0,
+                "sensitivityDb": 100.0,
                 "mountingDepthInches": 3.07
             }
         },
         {
-            "id": "ds18-6xl650n-8",
-            "brand": "DS18",
-            "model": "6XL650N-8",
-            "priceCents": 20395,
-            "sourceUrl": "https://ds18.com/products/xl-6-5-neodymium-rings-mid-range-loudspeaker-650-watts-8-ohm",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/files/6XL650N-4-SINGLE-2000x2000_1_3eb2866c-069f-4fe2-8e70-3e85382bf16c.jpg?v=1742315539&width=600",
+            "id": "ctsounds-tropo-6x9-cox",
+            "brand": "CT Sounds",
+            "model": "TROPO-6X9-COX",
+            "priceCents": 6999,
+            "sourceUrl": "https://www.ctsounds.com/products/tropo-6x9-cox",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/files/1-TROPO-6X9-COX-Edited.jpg?v=1694943682&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6x9",
+                "kind": "Coaxial",
+                "rmsWatts": 40,
+                "ohms": 4.0,
+                "sensitivityDb": 89.0,
+                "mountingDepthInches": 2.24
+            }
+        },
+        {
+            "id": "ctsounds-tropo65-4",
+            "brand": "CT Sounds",
+            "model": "TROPO65-4",
+            "priceCents": 2999,
+            "sourceUrl": "https://www.ctsounds.com/products/tropo65-6-5-inch-midrange-speaker",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/TROPO65-4-Listing-image-1.jpg?v=1641361896&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "6.5",
                 "kind": "Midrange",
-                "rmsWatts": 325,
-                "ohms": 8.0,
-                "sensitivityDb": 98.5,
-                "mountingDepthInches": 2.83
+                "rmsWatts": 175,
+                "ohms": 4.0,
+                "mountingDepthInches": 2.13
             }
         },
         {
-            "id": "ds18-8pro300mb-4",
-            "brand": "DS18",
-            "model": "8PRO300MB-4",
-            "priceCents": 6995,
-            "sourceUrl": "https://ds18.com/products/ds18-8pro300mb-4-pro-8-mid-bass-loudspeaker-300-watts-rms-4-ohm",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/8PRO300MB-4-2000x2000.jpg?v=1742315830&width=600",
+            "id": "ctsounds-tropo8-4",
+            "brand": "CT Sounds",
+            "model": "TROPO8-4",
+            "priceCents": 3499,
+            "sourceUrl": "https://www.ctsounds.com/products/tropo8-8-inch-midrange-speaker",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/TROPO8-4-Listing-images-1.jpg?v=1641364319&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "8",
                 "kind": "Midrange",
-                "rmsWatts": 150,
+                "rmsWatts": 200,
                 "ohms": 4.0,
-                "sensitivityDb": 97.0,
-                "mountingDepthInches": 3.6
+                "mountingDepthInches": 2.68
             }
         },
         {
@@ -863,36 +778,37 @@
             }
         },
         {
-            "id": "ds18-exl-sq5-25",
+            "id": "ds18-exl-sq6-9",
             "brand": "DS18",
-            "model": "EXL-SQ5.25",
-            "priceCents": 10495,
-            "sourceUrl": "https://ds18.com/products/exl-5-25-3-ohm-2-way-coaxial-speaker-340-watts-with-fiber-glass-cone",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/EXL-SQ5.25-2000X2000.jpg?v=1742319044&width=600",
+            "model": "EXL-SQ6.9",
+            "priceCents": 17995,
+            "sourceUrl": "https://ds18.com/products/exl-6x9-3-ohm-2-way-coaxial-speaker-560-watts-with-fiber-glass-cone",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/EXL-SQ6.9-2000X2000.jpg?v=1742319049&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6x9",
+                "kind": "Coaxial",
+                "rmsWatts": 160,
+                "ohms": 3.0,
+                "sensitivityDb": 90.0,
+                "mountingDepthInches": 3.22
+            }
+        },
+        {
+            "id": "ds18-g5-25xi",
+            "brand": "DS18",
+            "model": "G5.25Xi",
+            "priceCents": 5495,
+            "sourceUrl": "https://ds18.com/products/ds18-g5-25xi-gen-x-5-25-2-way-coaxial-speakers-135-watts-4-ohm",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/G5.25Xi-PAIR-2000x2000.jpg?v=1742315871&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "5.25",
                 "kind": "Coaxial",
-                "rmsWatts": 80,
-                "ohms": 3.0,
-                "sensitivityDb": 86.0
-            }
-        },
-        {
-            "id": "ds18-g4-6xi",
-            "brand": "DS18",
-            "model": "G4.6Xi",
-            "priceCents": 5495,
-            "sourceUrl": "https://ds18.com/products/g4-6xi",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/G4.6Xi-PAIR-2000x2000.jpg?v=1742315874&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "4x6",
-                "kind": "Coaxial",
                 "rmsWatts": 45,
                 "ohms": 4.0,
                 "sensitivityDb": 84.0,
-                "mountingDepthInches": 1.7
+                "mountingDepthInches": 1.97
             }
         },
         {
@@ -913,20 +829,20 @@
             }
         },
         {
-            "id": "ds18-pro-gm6-4",
+            "id": "ds18-g6-5xc",
             "brand": "DS18",
-            "model": "PRO-GM6.4",
-            "priceCents": 3395,
-            "sourceUrl": "https://ds18.com/products/pro-gm-series-6-5-midrange-loudspeaker-4-ohm-480-watts",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/files/PRO-GM6.4-2000x2000.jpg?v=1764866362&width=600",
+            "model": "G6.5XC",
+            "priceCents": 11495,
+            "sourceUrl": "https://ds18.com/products/ds18-g6-5xc-gen-x-6-5-2-way-component-set-speaker-system-150-watts-4-ohm",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/G6.5XC-2000x2000.jpg?v=1742315887&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "6.5",
-                "kind": "Midrange",
-                "rmsWatts": 140,
+                "kind": "Component",
+                "rmsWatts": 50,
                 "ohms": 4.0,
-                "sensitivityDb": 92.0,
-                "mountingDepthInches": 2.5
+                "sensitivityDb": 86.0,
+                "mountingDepthInches": 2.24
             }
         },
         {
@@ -944,23 +860,6 @@
                 "ohms": 8.0,
                 "sensitivityDb": 93.0,
                 "mountingDepthInches": 3.22
-            }
-        },
-        {
-            "id": "ds18-pro-hy6-4b",
-            "brand": "DS18",
-            "model": "PRO-HY6.4B",
-            "priceCents": 11495,
-            "sourceUrl": "https://ds18.com/products/pro-6-5-hybrid-mid-range-loudspeaker-with-built-in-driver-4-ohm",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/files/PRO-HY6.4B-BLACK-2000x2000.jpg?v=1742316904&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Coaxial",
-                "rmsWatts": 225,
-                "ohms": 4.0,
-                "sensitivityDb": 96.0,
-                "mountingDepthInches": 3.92
             }
         },
         {
@@ -998,6 +897,23 @@
             }
         },
         {
+            "id": "ds18-pro-x8bm",
+            "brand": "DS18",
+            "model": "PRO-X8BM",
+            "priceCents": 6995,
+            "sourceUrl": "https://ds18.com/products/pro-series-8-midrange-loudspeaker-300-watts-rms-600-watts-max",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/files/PRO-X8BM-2000x2000.jpg?v=1742318891&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "8",
+                "kind": "Midrange",
+                "rmsWatts": 275,
+                "ohms": 8.0,
+                "sensitivityDb": 97.0,
+                "mountingDepthInches": 3.11
+            }
+        },
+        {
             "id": "ds18-pro-zxi6-4bm",
             "brand": "DS18",
             "model": "PRO-ZXI6.4BM",
@@ -1012,40 +928,6 @@
                 "ohms": 4.0,
                 "sensitivityDb": 97.0,
                 "mountingDepthInches": 2.83
-            }
-        },
-        {
-            "id": "ds18-pro-zxi694bm",
-            "brand": "DS18",
-            "model": "PRO-ZXI694BM",
-            "priceCents": 9995,
-            "sourceUrl": "https://ds18.com/products/ds18-pro-zxi694bm-6x9-mid-range-loudspeaker-with-bullet-and-grill-750-watts-4-ohm",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/PRO-ZXI69.4BM-2000x2000-MAIN.jpg?v=1742316562&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6x9",
-                "kind": "Midrange",
-                "rmsWatts": 300,
-                "ohms": 4.0,
-                "sensitivityDb": 98.0,
-                "mountingDepthInches": 3.38
-            }
-        },
-        {
-            "id": "ds18-pro-zxi8-4bm",
-            "brand": "DS18",
-            "model": "PRO-ZXI8.4BM",
-            "priceCents": 9395,
-            "sourceUrl": "https://ds18.com/products/ds18-pro-zxi8-4bm-8-mid-range-loudspeaker-with-bullet-600-watts-4-ohm",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/PRO-ZXI8.4BM-2000x2000.jpg?v=1742316528&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "8",
-                "kind": "Midrange",
-                "rmsWatts": 350,
-                "ohms": 4.0,
-                "sensitivityDb": 99.0,
-                "mountingDepthInches": 3.42
             }
         },
         {
@@ -1066,20 +948,785 @@
             }
         },
         {
-            "id": "pioneer-ts-a1081f",
-            "brand": "Pioneer",
-            "model": "TS-A1081F",
-            "priceCents": 9000,
-            "sourceUrl": "https://usa.pioneer/products/ts-a1081f",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/59bd50f6292882af71847ffa77831506fba3ddd2.jpg?v=1778089208&width=600",
+            "id": "focal-165-ac",
+            "brand": "Focal",
+            "model": "Access 165 AC",
+            "priceCents": 26399,
+            "sourceUrl": "https://www.abt.com/Focal-6.5-2-Way-Coaxial-Kit-Pair-165AC/p/97186.html",
+            "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_165AC.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 60,
+                "ohms": 4.0,
+                "sensitivityDb": 91.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.47
+            }
+        },
+        {
+            "id": "focal-165-as",
+            "brand": "Focal",
+            "model": "Access 165 AS",
+            "priceCents": 35199,
+            "sourceUrl": "https://www.abt.com/Focal-6.5-2-Way-Component-Kit-Pair-165AS/p/97157.html",
+            "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_165AS.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 60,
+                "ohms": 4.0,
+                "sensitivityDb": 91.3,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.47
+            }
+        },
+        {
+            "id": "focal-165-as3",
+            "brand": "Focal",
+            "model": "Access 165 AS3 3-way",
+            "priceCents": 52799,
+            "sourceUrl": "https://www.abt.com/Focal-6.5-3-Way-Component-Kit-Pair-165AS3/p/97159.html",
+            "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_165AS3.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 80,
+                "ohms": 4.0,
+                "sensitivityDb": 90.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.48
+            }
+        },
+        {
+            "id": "focal-ec-165-ke",
+            "brand": "Focal",
+            "model": "K2 Power EVO EC 165 KE",
+            "priceCents": 83999,
+            "sourceUrl": "https://www.abt.com/Focal-Elite-6.5-Inch-2-Way-Coaxial-Kit-EC165KE/p/200603.html",
+            "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/focal-6p5inch-car-speakers-EC165KE.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 80,
+                "ohms": 4.0,
+                "sensitivityDb": 93.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.91
+            }
+        },
+        {
+            "id": "focal-es-165-ke",
+            "brand": "Focal",
+            "model": "K2 Power EVO ES 165 KE",
+            "priceCents": 94999,
+            "sourceUrl": "https://www.abt.com/Focal-Elite-6.5-Inch-2-Way-Component-Kit-ES165KE/p/200605.html",
+            "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/focal-woofer-ES165KE-full-view.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 100,
+                "ohms": 4.0,
+                "sensitivityDb": 91.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.91
+            }
+        },
+        {
+            "id": "focal-es-165-kx2e",
+            "brand": "Focal",
+            "model": "K2 Power EVO ES 165 KX2E",
+            "priceCents": 156999,
+            "sourceUrl": "https://www.abt.com/Focal-Elite-6.5-Inch-2-Way-Component-Kit-w-Frak-Tweeter-ES165KX2E/p/200608.html",
+            "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/focal-6p5inch-component-kit-ES165KX2E.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 120,
+                "ohms": 2.0,
+                "sensitivityDb": 92.5,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 3.0
+            }
+        },
+        {
+            "id": "focal-isu-165",
+            "brand": "Focal",
+            "model": "Integration ISU 165",
+            "priceCents": 31199,
+            "sourceUrl": "https://www.abt.com/Focal-6.5-2-Way-Component-Kit-Pair-ISU165/p/116993.html",
+            "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big_ISU165.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 70,
+                "ohms": 4.0,
+                "sensitivityDb": 93.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 1.9
+            }
+        },
+        {
+            "id": "focal-pc-165-fe",
+            "brand": "Focal",
+            "model": "Flax Evo PC 165 FE",
+            "priceCents": 55999,
+            "sourceUrl": "https://www.abt.com/Focal-FLAX-EVO-6.5-2-Way-Coaxial-Kit-Pair-PC165FE/p/142283.html",
+            "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-PC165FE.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 70,
+                "ohms": 4.0,
+                "sensitivityDb": 90.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.86
+            }
+        },
+        {
+            "id": "focal-pc-165-sf",
+            "brand": "Focal",
+            "model": "Slatefiber PC 165 SF",
+            "priceCents": 49999,
+            "sourceUrl": "https://www.abt.com/Focal-6.5-Slatefiber-2-Way-Coaxial-Kit-Pair-PC165SF/p/176296.html",
+            "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Focal-6.5-2-Way-Coaxial-Kit-PC165SF.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 80,
+                "ohms": 4.0,
+                "sensitivityDb": 91.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.81
+            }
+        },
+        {
+            "id": "focal-ps-165-f3e",
+            "brand": "Focal",
+            "model": "Flax Evo PS 165 F3E 3-way",
+            "priceCents": 115999,
+            "sourceUrl": "https://www.abt.com/Focal-FLAX-EVO-6.5-3-Way-Component-Kit-Pair-PS165F3E/p/142296.html",
+            "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-PS165F3E.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 80,
+                "ohms": 4.0,
+                "sensitivityDb": 90.5,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 3.03
+            }
+        },
+        {
+            "id": "focal-ps-165-fe",
+            "brand": "Focal",
+            "model": "Flax Evo PS 165 FE",
+            "priceCents": 66999,
+            "sourceUrl": "https://www.abt.com/Focal-FLAX-EVO-6.5-2-Way-Component-Kit-Pair-PS165FE/p/142293.html",
+            "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-PS165FE.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 70,
+                "ohms": 4.0,
+                "sensitivityDb": 91.5,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.86
+            }
+        },
+        {
+            "id": "focal-ps-165-fse",
+            "brand": "Focal",
+            "model": "Flax Evo PS 165 FSE shallow",
+            "priceCents": 73999,
+            "sourceUrl": "https://www.abt.com/Focal-FLAX-EVO-6.5-2-Way-Component-Kit-Pair-PS165FSE/p/142312.html",
+            "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-PS165FSE.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 60,
+                "ohms": 4.0,
+                "sensitivityDb": 91.5,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.14
+            }
+        },
+        {
+            "id": "focal-ps-165-fxe",
+            "brand": "Focal",
+            "model": "Flax Evo PS 165 FXE",
+            "priceCents": 78999,
+            "sourceUrl": "https://www.abt.com/Focal-FLAX-EVO-6.5-2-Way-Component-Kit-Pair-PS165FXE/p/142297.html",
+            "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/big-PS165FXE.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 80,
+                "ohms": 4.0,
+                "sensitivityDb": 90.5,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 3.03
+            }
+        },
+        {
+            "id": "focal-ps-165-sf",
+            "brand": "Focal",
+            "model": "Slatefiber PS 165 SF",
+            "priceCents": 59999,
+            "sourceUrl": "https://www.abt.com/Focal-6.5-Slatefiber-2-Way-Component-Kit-Pair-PS165SF/p/176295.html",
+            "imageUrl": "https://content.abt.com/media/images/products/BDP_Images/Focal-6.5-2-Way-Component-Kit-PS165SF.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 80,
+                "ohms": 4.0,
+                "sensitivityDb": 91.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.76
+            }
+        },
+        {
+            "id": "infinity-kappa-53xf",
+            "brand": "Infinity",
+            "model": "Kappa 53XF",
+            "priceCents": 19995,
+            "sourceUrl": "https://worldwidestereo.com/products/infinity-kappa-53xf-5-1-4-133mm-two-way-car-speaker-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/001_eff7cc01-3d4f-45f0-a1d4-753a8948306d.jpg?v=1770053639&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "5.25",
+                "kind": "Coaxial",
+                "rmsWatts": 60,
+                "ohms": 3.0
+            }
+        },
+        {
+            "id": "infinity-kappa-63xf",
+            "brand": "Infinity",
+            "model": "Kappa 63XF",
+            "priceCents": 24995,
+            "sourceUrl": "https://worldwidestereo.com/products/infinity-kappa-63xf-6-1-2-165mm-two-way-car-speaker-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/001_67e3bdf9-1e94-4b6a-be36-423e974da0f0.jpg?v=1762447706&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 85,
+                "ohms": 3.0
+            }
+        },
+        {
+            "id": "infinity-kappa-693m",
+            "brand": "Infinity",
+            "model": "Kappa 693M",
+            "priceCents": 29995,
+            "sourceUrl": "https://worldwidestereo.com/products/infinity-kappa-693m-6-x-9-168mm-x-240mm-three-way-car-speaker-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/001_1facd19f-ccd6-4ff4-9797-9851ca144ea5.jpg?v=1753786461&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6x9",
+                "kind": "Coaxial",
+                "rmsWatts": 120,
+                "ohms": 3.0
+            }
+        },
+        {
+            "id": "infinity-ref307f",
+            "brand": "Infinity",
+            "model": "REF307F",
+            "priceCents": 9995,
+            "sourceUrl": "https://worldwidestereo.com/products/infinity-ref307f-3-5-inch-2-way-car-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF307F-3-5-Inch-2-Way-Car-Speakers-Pair-Image-01.jpg?v=1762447738&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "3.5",
+                "kind": "Coaxial",
+                "rmsWatts": 25,
+                "ohms": 3.0
+            }
+        },
+        {
+            "id": "infinity-ref467f-4x6",
+            "brand": "Infinity",
+            "model": "REF467F 4x6",
+            "priceCents": 10995,
+            "sourceUrl": "https://worldwidestereo.com/products/infinity-ref467f-4x6-inch-2-way-car-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF467F-4x6-Inch-2-Way-Car-Speakers-Pair-Image-05.jpg?v=1754569738&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "4x6",
+                "kind": "Coaxial",
+                "rmsWatts": 45,
+                "ohms": 3.0
+            }
+        },
+        {
+            "id": "infinity-ref507cf",
+            "brand": "Infinity",
+            "model": "REF507CF",
+            "priceCents": 21995,
+            "sourceUrl": "https://worldwidestereo.com/products/infinity-ref507cf-5-25-inch-2-way-car-speaker-system",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF507CF-5-25-Inch-2-Way-Car-Speaker-System-Image-01.jpg?v=1754681316&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "5.25",
+                "kind": "Coaxial",
+                "rmsWatts": 65,
+                "ohms": 3.0
+            }
+        },
+        {
+            "id": "infinity-ref507f",
+            "brand": "Infinity",
+            "model": "REF507F",
+            "priceCents": 10995,
+            "sourceUrl": "https://worldwidestereo.com/products/infinity-ref507f-5-25-inch-2-way-car-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF507F-5-25-Inch-2-Way-Car-Speakers-Pair-Image-01.jpg?v=1770055183&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "5.25",
+                "kind": "Coaxial",
+                "rmsWatts": 45,
+                "ohms": 3.0
+            }
+        },
+        {
+            "id": "infinity-ref607cf",
+            "brand": "Infinity",
+            "model": "REF607CF",
+            "priceCents": 21995,
+            "sourceUrl": "https://worldwidestereo.com/products/infinity-ref607cf-6-5-inch-2-way-car-speaker-system",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF607CF-6-5-Inch-2-Way-Car-Speaker-System-Image-01.jpg?v=1773240948&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 90,
+                "ohms": 3.0
+            }
+        },
+        {
+            "id": "infinity-ref607fsl",
+            "brand": "Infinity",
+            "model": "REF607FSL",
+            "priceCents": 10995,
+            "sourceUrl": "https://worldwidestereo.com/products/infinity-ref607fsl-shallow-mount-6-5-inch-2-way-coaxial-car-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF607FSL-Shallow-Mount-6-5-Inch-2-Way-Coaxial-Car-Speakers-Pair-Image-03.jpg?v=1754074774&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 55,
+                "ohms": 3.0
+            }
+        },
+        {
+            "id": "infinity-ref697cf-6x9",
+            "brand": "Infinity",
+            "model": "REF697CF 6x9",
+            "priceCents": 27995,
+            "sourceUrl": "https://worldwidestereo.com/products/infinity-ref697cf-6x9-inch-2-way-car-speaker-system",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF697CF-6x9-Inch-2-Way-Car-Speaker-System-Image-01.jpg?v=1762447738&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6x9",
+                "kind": "Coaxial",
+                "rmsWatts": 250,
+                "ohms": 3.0
+            }
+        },
+        {
+            "id": "jbl-club-644f",
+            "brand": "JBL",
+            "model": "Club 644F",
+            "priceCents": 9995,
+            "sourceUrl": "https://worldwidestereo.com/products/jbl-club-644f-4-x-6-inch-2-way-car-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Club-644F-4-x-6-Inch-2-Way-Car-Speakers-Pair-Image-03.jpg?v=1754569738&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "4x6",
+                "kind": "Coaxial",
+                "rmsWatts": 40,
+                "ohms": 8.0
+            }
+        },
+        {
+            "id": "jbl-club-64ctp-2-way",
+            "brand": "JBL",
+            "model": "Club 64CTP 2-Way",
+            "priceCents": 24995,
+            "sourceUrl": "https://worldwidestereo.com/products/jbl-club-64ctp-2-way-6-5-inch-component-speaker-system",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-CLUB-64CTP-Component-Speaker-System-Image-01.jpg?v=1784231838&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 70,
+                "ohms": 3.0
+            }
+        },
+        {
+            "id": "jbl-club-864f",
+            "brand": "JBL",
+            "model": "Club 864F",
+            "priceCents": 10995,
+            "sourceUrl": "https://worldwidestereo.com/products/jbl-club-864f-6-x-8-inch-2-way-car-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Club-864F-6-x-8-Inch-2-Way-Car-Speakers-Pair-Image-03.jpg?v=1754683677&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6x8",
+                "kind": "Coaxial",
+                "rmsWatts": 60,
+                "ohms": 3.0
+            }
+        },
+        {
+            "id": "jbl-shock-wave-150w65",
+            "brand": "JBL",
+            "model": "Shock Wave 150W65",
+            "priceCents": 11995,
+            "sourceUrl": "https://worldwidestereo.com/products/jbl-shock-wave-150w65-6-5-inch-midrange-car-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Shock-Wave-150W65-6-5-Inch-Midrange-Car-Speakers-Pair-Image-05.jpg?v=1753803661&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Midrange",
+                "rmsWatts": 150,
+                "ohms": 4.0
+            }
+        },
+        {
+            "id": "jbl-stadium-62f",
+            "brand": "JBL",
+            "model": "Stadium 62F",
+            "priceCents": 23995,
+            "sourceUrl": "https://worldwidestereo.com/products/jbl-stadium-62f-6-1-2-165mm-two-way-car-speaker-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/001_40c0b874-2a2c-4e0a-8d90-a72f731c3461.jpg?v=1762447752&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 85,
+                "ohms": 3.0
+            }
+        },
+        {
+            "id": "jbl-stadium-962m",
+            "brand": "JBL",
+            "model": "Stadium 962M",
+            "priceCents": 29995,
+            "sourceUrl": "https://worldwidestereo.com/products/jbl-stadium-962m-6-x-9-168mm-x-240mm-three-way-car-speaker-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/001_7cd9a49a-abbb-4c27-9b10-91b8a091ea41.jpg?v=1762447753&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6x9",
+                "kind": "Coaxial",
+                "rmsWatts": 120,
+                "ohms": 3.0
+            }
+        },
+        {
+            "id": "jbl-stage3",
+            "brand": "JBL",
+            "model": "Stage3",
+            "priceCents": 9995,
+            "sourceUrl": "https://worldwidestereo.com/products/jbl-stage3-68-6-5-rdquo-2-way-coaxial-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-STAGE368-6-5-2-Way-Coaxial-Speakers-Pair-Image-01.jpg?v=1783517838&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 70,
+                "ohms": 4.0
+            }
+        },
+        {
+            "id": "jbl-stage3-48f",
+            "brand": "JBL",
+            "model": "Stage3 48F",
+            "priceCents": 6995,
+            "sourceUrl": "https://worldwidestereo.com/products/jbl-stage3-48f-4-rdquo-2-way-coaxial-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-STAGE348F-4-2-Way-Coaxial-Speakers-Pair-Image-01.jpg?v=1783517837&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "4",
                 "kind": "Coaxial",
                 "rmsWatts": 50,
+                "ohms": 4.0
+            }
+        },
+        {
+            "id": "jbl-stage3-68c",
+            "brand": "JBL",
+            "model": "Stage3 68C",
+            "priceCents": 12995,
+            "sourceUrl": "https://worldwidestereo.com/products/jbl-stage3-68c-6-5-rdquo-2-way-component-speaker-system",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-STAGE368C-6-5-2-Way-Component-Speaker-System-Image-01.jpg?v=1783517838&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 95,
+                "ohms": 4.0
+            }
+        },
+        {
+            "id": "jbl-stage3-68f",
+            "brand": "JBL",
+            "model": "Stage3 68F",
+            "priceCents": 7995,
+            "sourceUrl": "https://worldwidestereo.com/products/jbl-stage3-68f-6-5-rdquo-2-way-coaxial-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-STAGE368F-6-5-2-Way-Coaxial-Speakers-Pair-Image-01.jpg?v=1783518157&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 70,
+                "ohms": 4.0
+            }
+        },
+        {
+            "id": "morel-elate-carbon-pro-63a",
+            "brand": "Morel",
+            "model": "Elate Carbon Pro 63A 3-way",
+            "priceCents": 334900,
+            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_93343_Morel_Elate_Carbon_Pro_63A.aspx",
+            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Elate_Carbon_Pro_63A_3.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 180,
+                "ohms": 4.0,
+                "sensitivityDb": 87.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.44
+            }
+        },
+        {
+            "id": "morel-hybrid-63",
+            "brand": "Morel",
+            "model": "Hybrid 63 3-way",
+            "priceCents": 144415,
+            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_93410_Morel_Hybrid_63.aspx",
+            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Hybrid_63_1.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 140,
+                "ohms": 4.0,
+                "sensitivityDb": 91.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.44
+            }
+        },
+        {
+            "id": "morel-maximo-ultra-602he-mkii",
+            "brand": "Morel",
+            "model": "Maximo Ultra 602HE MKII",
+            "priceCents": 28815,
+            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_93490_Morel_Maximo_Ultra_602HE_MKII.aspx",
+            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Maximo_Ultra_602HE_MKII_1.png",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 100,
+                "ohms": 4.0,
+                "sensitivityDb": 94.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.5
+            }
+        },
+        {
+            "id": "morel-maximo-ultra-coax-502-mkii",
+            "brand": "Morel",
+            "model": "Maximo Ultra Coax 502 MKII",
+            "priceCents": 20900,
+            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_93492_Morel_Maximo_Ultra_Coax_502_MKII.aspx",
+            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Maximo_Ultra_Coax_502_MKII_1.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "5.25",
+                "kind": "Coaxial",
+                "rmsWatts": 80,
+                "ohms": 4.0,
+                "sensitivityDb": 89.5,
+                "sensitivityVolts": 2.83
+            }
+        },
+        {
+            "id": "morel-maximo-ultra-coax-602-mkii",
+            "brand": "Morel",
+            "model": "Maximo Ultra Coax 602 MKII",
+            "priceCents": 20900,
+            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_93493_Morel_Maximo_Ultra_Coax_602_MKII.aspx",
+            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Maximo_Ultra_Coax_602_MKII_1.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 90,
+                "ohms": 4.0,
+                "sensitivityDb": 91.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.38
+            }
+        },
+        {
+            "id": "morel-maximo-ultra-coax-692-mkii",
+            "brand": "Morel",
+            "model": "Maximo Ultra Coax 692 MKII",
+            "priceCents": 21900,
+            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_93494_Morel_Maximo_Ultra_Coax_692_MKII.aspx",
+            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Maximo_Ultra_Coax_692_MKII_1.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6x9",
+                "kind": "Coaxial",
+                "rmsWatts": 110,
+                "ohms": 4.0,
+                "sensitivityDb": 92.0,
+                "sensitivityVolts": 2.83
+            }
+        },
+        {
+            "id": "morel-tempo-ultra-602-mkii",
+            "brand": "Morel",
+            "model": "Tempo Ultra 602 MKII",
+            "priceCents": 48900,
+            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_93328_Morel_Tempo_Ultra_602_MKII.aspx",
+            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Tempo_Ultra_602_MKII_1.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 130,
                 "ohms": 4.0,
                 "sensitivityDb": 90.0,
-                "mountingDepthInches": 1.625
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.69
+            }
+        },
+        {
+            "id": "morel-tempo-ultra-integra-402-mkii",
+            "brand": "Morel",
+            "model": "Tempo Ultra Integra 402 MKII",
+            "priceCents": 30900,
+            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_93481_Morel_Tempo_Ultra_Integra_402_MKII.aspx",
+            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Tempo_Ultra_Integra_402_MKII_1.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "4",
+                "kind": "Coaxial",
+                "rmsWatts": 80,
+                "ohms": 4.0,
+                "sensitivityDb": 85.0,
+                "sensitivityVolts": 2.83
+            }
+        },
+        {
+            "id": "morel-tempo-ultra-integra-502-mkii",
+            "brand": "Morel",
+            "model": "Tempo Ultra Integra 502 MKII",
+            "priceCents": 29665,
+            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_93482_Morel_Tempo_Ultra_Integra_502_MKII.aspx",
+            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Tempo_Ultra_Integra_502_MKII_1.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "5.25",
+                "kind": "Coaxial",
+                "rmsWatts": 100,
+                "ohms": 4.0,
+                "sensitivityDb": 89.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.38
+            }
+        },
+        {
+            "id": "morel-tempo-ultra-integra-572-mkii",
+            "brand": "Morel",
+            "model": "Tempo Ultra Integra 572 MKII",
+            "priceCents": 32215,
+            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_93484_Morel_Tempo_Ultra_Integra_572_MKII.aspx",
+            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Tempo_Ultra_Integra_572_MKII_1.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "5x7",
+                "kind": "Coaxial",
+                "rmsWatts": 110,
+                "ohms": 4.0,
+                "sensitivityDb": 90.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.69
+            }
+        },
+        {
+            "id": "morel-tempo-ultra-integra-602-mkii",
+            "brand": "Morel",
+            "model": "Tempo Ultra Integra 602 MKII",
+            "priceCents": 29665,
+            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_93483_Morel_Tempo_Ultra_Integra_602_MKII.aspx",
+            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Tempo_Ultra_Integra_602_MKII_1.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 120,
+                "ohms": 4.0,
+                "sensitivityDb": 90.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 2.69
+            }
+        },
+        {
+            "id": "morel-tempo-ultra-integra-692-mkii",
+            "brand": "Morel",
+            "model": "Tempo Ultra Integra 692 MKII",
+            "priceCents": 32215,
+            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_93485_Morel_Tempo_Ultra_Integra_692_MKII.aspx",
+            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Tempo_Ultra_Integra_692_MKII_2.jpg",
+            "specs": {
+                "type": "speaker",
+                "size": "6x9",
+                "kind": "Coaxial",
+                "rmsWatts": 150,
+                "ohms": 4.0,
+                "sensitivityDb": 92.0,
+                "sensitivityVolts": 2.83,
+                "mountingDepthInches": 3.44
+            }
+        },
+        {
+            "id": "pioneer-ts-6900pro",
+            "brand": "Pioneer",
+            "model": "TS-6900PRO",
+            "priceCents": 13000,
+            "sourceUrl": "https://usa.pioneer/products/ts-6900pro",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/TS-6900PRO_IA01_IB14_ID02_II01_IL02_2048x2048_b8e328fb-a7fb-48ff-bff9-56b54ddb1bbf.jpg?v=1782871002&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6x9",
+                "kind": "Coaxial",
+                "rmsWatts": 100,
+                "ohms": 4.0,
+                "sensitivityDb": 92.0,
+                "mountingDepthInches": 3.5
             }
         },
         {
@@ -1100,172 +1747,86 @@
             }
         },
         {
-            "id": "pioneer-ts-a1681f",
+            "id": "pioneer-ts-a1671f",
             "brand": "Pioneer",
-            "model": "TS-A1681F",
-            "priceCents": 11000,
-            "sourceUrl": "https://usa.pioneer/products/ts-a1681f",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/ce5b951b1c7876c2e63c0c57c8d5bad271aa7471.jpg?v=1778089474&width=600",
+            "model": "TS-A1671F",
+            "priceCents": 9000,
+            "sourceUrl": "https://usa.pioneer/products/ts-a1671f",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/e3d57923b511d39c02c8c682c0bdffeba469826f_adc45664-fa05-42c7-99ca-2b418e137f8a.jpg?v=1778088848&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "6.5",
                 "kind": "Coaxial",
-                "rmsWatts": 80,
+                "rmsWatts": 70,
                 "ohms": 4.0,
                 "sensitivityDb": 91.0,
                 "mountingDepthInches": 2.375
             }
         },
         {
-            "id": "pioneer-ts-a4671f",
+            "id": "pioneer-ts-a6881f",
             "brand": "Pioneer",
-            "model": "TS-A4671F",
+            "model": "TS-A6881F",
             "priceCents": 9000,
-            "sourceUrl": "https://usa.pioneer/products/ts-a4671f",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/7fda91417a18a52b41a1ef28e981e9b47029aae1_217a7b22-bfcd-4d2b-89aa-f8e665a2436c.jpg?v=1778089294&width=600",
+            "sourceUrl": "https://usa.pioneer/products/ts-a6881f",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/9a50a49b067617496161cfba7a1ed1a087a65e0d_969c531f-f529-4ab4-a06b-6c1ae765b1e9.jpg?v=1778089777&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6x8",
+                "kind": "Coaxial",
+                "rmsWatts": 80,
+                "ohms": 4.0,
+                "sensitivityDb": 88.0,
+                "mountingDepthInches": 2.5
+            }
+        },
+        {
+            "id": "pioneer-ts-a693ch",
+            "brand": "Pioneer",
+            "model": "TS-A693CH",
+            "priceCents": 15000,
+            "sourceUrl": "https://usa.pioneer/products/ts-a693ch",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/458539f0a6f0bad251cab421e4b458e41a2b7363_772e8bde-f007-459e-9d95-fe759887a7de.jpg?v=1778089767&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6x9",
+                "kind": "Component",
+                "rmsWatts": 105,
+                "ohms": 4.0,
+                "sensitivityDb": 92.0
+            }
+        },
+        {
+            "id": "pioneer-ts-g400",
+            "brand": "Pioneer",
+            "model": "TS-G400",
+            "priceCents": 6000,
+            "sourceUrl": "https://usa.pioneer/products/ts-g400",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/add7761b15508cd6c126472acb71b08a90fa516f_a60d1967-80ae-49e3-a9e6-586e78579d95.jpg?v=1778109843&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "4",
+                "kind": "Coaxial",
+                "rmsWatts": 30,
+                "ohms": 4.0,
+                "sensitivityDb": 87.0
+            }
+        },
+        {
+            "id": "pioneer-ts-g4620s",
+            "brand": "Pioneer",
+            "model": "TS-G4620S",
+            "priceCents": 6000,
+            "sourceUrl": "https://usa.pioneer/products/ts-g4620s",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/417d6d80448d487d46ea2b86739f29bee1664636_d52d0a24-e919-4525-ba06-779d5177ae87.jpg?v=1778110198&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "4x6",
                 "kind": "Coaxial",
                 "rmsWatts": 30,
                 "ohms": 4.0,
-                "sensitivityDb": 88.0,
-                "mountingDepthInches": 1.625
-            }
-        },
-        {
-            "id": "pioneer-ts-a683fh",
-            "brand": "Pioneer",
-            "model": "TS-A683FH",
-            "priceCents": 10000,
-            "sourceUrl": "https://usa.pioneer/products/ts-a683fh",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/f24f9a60b24a3f25de7aeede0ce5d2b7755d9239.jpg?v=1778089305&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6x8",
-                "kind": "Coaxial",
-                "rmsWatts": 85,
-                "ohms": 4.0,
-                "sensitivityDb": 90.0,
-                "mountingDepthInches": 2.5
-            }
-        },
-        {
-            "id": "pioneer-ts-a693fh",
-            "brand": "Pioneer",
-            "model": "TS-A693FH",
-            "priceCents": 11000,
-            "sourceUrl": "https://usa.pioneer/products/ts-a693fh",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/18d961cde3de499308c95110548b4b664ce78330.jpg?v=1778089684&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6x9",
-                "kind": "Coaxial",
-                "rmsWatts": 95,
-                "ohms": 4.0,
-                "sensitivityDb": 92.0,
-                "mountingDepthInches": 2.875
-            }
-        },
-        {
-            "id": "pioneer-ts-a879",
-            "brand": "Pioneer",
-            "model": "TS-A879",
-            "priceCents": 7000,
-            "sourceUrl": "https://usa.pioneer/products/ts-a879",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/09d0c590a62ef89da48866361d19e6c47dc0bab0.jpg?v=1778089384&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "3.5",
-                "kind": "Coaxial",
-                "rmsWatts": 100,
-                "ohms": 4.0,
-                "sensitivityDb": 85.0,
-                "mountingDepthInches": 1.375
-            }
-        },
-        {
-            "id": "pioneer-ts-d65c",
-            "brand": "Pioneer",
-            "model": "TS-D65C",
-            "priceCents": 17000,
-            "sourceUrl": "https://usa.pioneer/products/ts-d65c",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/7adec25575d3e38f1812a6b1ff8946528e675f5b_87c5af3e-a2b0-43e6-aac1-0607f738c740.jpg?v=1778088598&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Component",
-                "rmsWatts": 90,
-                "ohms": 4.0,
-                "sensitivityDb": 84.0,
-                "mountingDepthInches": 2.5
-            }
-        },
-        {
-            "id": "pioneer-ts-d69c",
-            "brand": "Pioneer",
-            "model": "TS-D69C",
-            "priceCents": 18000,
-            "sourceUrl": "https://usa.pioneer/products/ts-d69c",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/80521db570ed3bcd9ceae0e75f97b7f58fb19d3a.jpg?v=1778110037&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6x9",
-                "kind": "Component",
-                "rmsWatts": 110,
-                "ohms": 4.0,
-                "sensitivityDb": 86.0,
-                "mountingDepthInches": 2.875
-            }
-        },
-        {
-            "id": "pioneer-ts-d69f",
-            "brand": "Pioneer",
-            "model": "TS-D69F",
-            "priceCents": 16000,
-            "sourceUrl": "https://usa.pioneer/products/ts-d69f",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/799493449728a3eaedc1f602b7345323f598e639_6e324795-bf45-4331-bdbc-3d5dc11c8d85.jpg?v=1778088374&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6x9",
-                "kind": "Coaxial",
-                "rmsWatts": 110,
-                "ohms": 4.0,
-                "sensitivityDb": 87.0,
-                "mountingDepthInches": 2.875
-            }
-        },
-        {
-            "id": "pioneer-ts-g1620f",
-            "brand": "Pioneer",
-            "model": "TS-G1620F",
-            "priceCents": 6000,
-            "sourceUrl": "https://usa.pioneer/products/ts-g1620f",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/d3d77f7c3ab293d5b05b189b19f2e31d1ccacd44_f34f5cc1-1a89-4e24-ab55-0215d886e887.jpg?v=1778087663&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Coaxial",
-                "rmsWatts": 40,
-                "ohms": 4.0,
                 "sensitivityDb": 89.0,
                 "mountingDepthInches": 1.625
-            }
-        },
-        {
-            "id": "pioneer-ts-g680",
-            "brand": "Pioneer",
-            "model": "TS-G680",
-            "priceCents": 6000,
-            "sourceUrl": "https://usa.pioneer/products/ts-g680",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/5a832a6a392b4691af2505ee3cf624a14f498799_f3c39b10-5efe-4799-9930-e7962a79a9ec.jpg?v=1778087948&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6x8",
-                "kind": "Coaxial",
-                "rmsWatts": 40,
-                "ohms": 4.0,
-                "sensitivityDb": 92.0
             }
         },
         {
@@ -1286,69 +1847,87 @@
             }
         },
         {
-            "id": "pioneer-ts-m651pro",
+            "id": "pioneer-ts-z65c",
             "brand": "Pioneer",
-            "model": "TS-M651PRO",
-            "priceCents": 12000,
-            "sourceUrl": "https://usa.pioneer/products/ts-m651pro",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/175a296321acb4852782dbd6e4a911b1b54d9e31_5be05fa4-daf4-44bc-b160-3bc5cfc2d597.jpg?v=1778109474&width=600",
+            "model": "TS-Z65C",
+            "priceCents": 35000,
+            "sourceUrl": "https://usa.pioneer/products/ts-z65c",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/3e57fb8d812e6d46365bc56a72be59d431a2ea44_04f70728-b1fe-4a81-ad0a-b7482c6c9bfe.jpg?v=1778079526&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "6.5",
                 "kind": "Component",
-                "rmsWatts": 120,
+                "rmsWatts": 100,
                 "ohms": 4.0,
-                "sensitivityDb": 94.0
+                "sensitivityDb": 85.0,
+                "mountingDepthInches": 2.5
             }
         },
         {
-            "id": "skar-fsx10-8",
+            "id": "pioneer-ts-z65f",
+            "brand": "Pioneer",
+            "model": "TS-Z65F",
+            "priceCents": 30000,
+            "sourceUrl": "https://usa.pioneer/products/ts-z65f",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/1ec1a5a20b775dfc1608e533e0fba1dacdb2d5e1_5abc2489-b694-45ac-93ea-b44d5cf50fb1.jpg?v=1778079548&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 110,
+                "ohms": 4.0,
+                "sensitivityDb": 85.0,
+                "mountingDepthInches": 2.5
+            }
+        },
+        {
+            "id": "skar-fsx10-4",
             "brand": "Skar Audio",
-            "model": "FSX10-8",
+            "model": "FSX10-4",
             "priceCents": 3399,
-            "sourceUrl": "https://www.skaraudio.com/products/fsx10-10-inch-mid-range-speaker?variant=FSX10-8",
-            "imageUrl": "https://www.skaraudio.com/image/products/speakers/FSX10-8/webp/FSX10-8-1.webp",
+            "sourceUrl": "https://www.skaraudio.com/products/fsx10-10-inch-mid-range-speaker?variant=FSX10-4",
+            "imageUrl": "https://www.skaraudio.com/image/products/speakers/FSX10-4/webp/FSX10-4-1.webp",
             "specs": {
                 "type": "speaker",
                 "size": "10",
                 "kind": "Midrange",
                 "rmsWatts": 150,
-                "ohms": 8.0,
-                "sensitivityDb": 94.9,
+                "ohms": 4.0,
+                "sensitivityDb": 95.8,
                 "mountingDepthInches": 3.71
             }
         },
         {
-            "id": "skar-fsx65-8",
+            "id": "skar-fsx65-4",
             "brand": "Skar Audio",
-            "model": "FSX65-8",
+            "model": "FSX65-4",
             "priceCents": 2464,
-            "sourceUrl": "https://www.skaraudio.com/products/fsx65-6-5-inch-mid-range-speaker?variant=FSX65-8",
-            "imageUrl": "https://www.skaraudio.com/image/products/speakers/FSX65-8/webp/FSX65-8-1.webp",
+            "sourceUrl": "https://www.skaraudio.com/products/fsx65-6-5-inch-mid-range-speaker?variant=FSX65-4",
+            "imageUrl": "https://www.skaraudio.com/image/products/speakers/FSX65-4/webp/FSX65-4-1.webp",
             "specs": {
                 "type": "speaker",
                 "size": "6.5",
                 "kind": "Midrange",
                 "rmsWatts": 150,
-                "ohms": 8.0,
-                "sensitivityDb": 91.5,
+                "ohms": 4.0,
+                "sensitivityDb": 92.5,
                 "mountingDepthInches": 2.51
             }
         },
         {
-            "id": "skar-fsx8-8",
+            "id": "skar-fsx8-4",
             "brand": "Skar Audio",
-            "model": "FSX8-8",
+            "model": "FSX8-4",
             "priceCents": 2804,
-            "sourceUrl": "https://www.skaraudio.com/products/fsx8-8-inch-mid-range-speaker?variant=FSX8-8",
-            "imageUrl": "https://www.skaraudio.com/image/products/speakers/FSX8-8/webp/FSX8-8-1.webp",
+            "sourceUrl": "https://www.skaraudio.com/products/fsx8-8-inch-mid-range-speaker?variant=FSX8-4",
+            "imageUrl": "https://www.skaraudio.com/image/products/speakers/FSX8-4/webp/FSX8-4-1.webp",
             "specs": {
                 "type": "speaker",
                 "size": "8",
                 "kind": "Midrange",
                 "rmsWatts": 150,
-                "ohms": 8.0,
-                "sensitivityDb": 93.1,
+                "ohms": 4.0,
+                "sensitivityDb": 94.5,
                 "mountingDepthInches": 3.03
             }
         },
@@ -1367,6 +1946,40 @@
                 "ohms": 8.0,
                 "sensitivityDb": 92.9,
                 "mountingDepthInches": 1.88
+            }
+        },
+        {
+            "id": "skar-rpx4",
+            "brand": "Skar Audio",
+            "model": "RPX4",
+            "priceCents": 4249,
+            "sourceUrl": "https://www.skaraudio.com/products/rpx4-4-inch-coaxial-car-speakers",
+            "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/RPX4/webp/RPX4-1.webp",
+            "specs": {
+                "type": "speaker",
+                "size": "4",
+                "kind": "Coaxial",
+                "rmsWatts": 15,
+                "ohms": 4.0,
+                "sensitivityDb": 89.0,
+                "mountingDepthInches": 1.99
+            }
+        },
+        {
+            "id": "skar-rpx46",
+            "brand": "Skar Audio",
+            "model": "RPX46",
+            "priceCents": 4334,
+            "sourceUrl": "https://www.skaraudio.com/products/rpx46-4-6-inch-coaxial-car-speakers",
+            "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/RPX46/webp/RPX46-1.webp",
+            "specs": {
+                "type": "speaker",
+                "size": "4x6",
+                "kind": "Coaxial",
+                "rmsWatts": 22,
+                "ohms": 4.0,
+                "sensitivityDb": 91.0,
+                "mountingDepthInches": 2.06
             }
         },
         {
@@ -1404,91 +2017,6 @@
             }
         },
         {
-            "id": "skar-sk-toyoem65c",
-            "brand": "Skar Audio",
-            "model": "SK-TOYOEM65C",
-            "priceCents": 11049,
-            "sourceUrl": "https://www.skaraudio.com/products/sk-toyoem65c-6-5-inch-component-oem-replacement-for-toyota",
-            "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/SK-TOYOEM65C/webp/SK-TOYOEM65C-1.webp",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Component",
-                "rmsWatts": 50,
-                "ohms": 4.0,
-                "sensitivityDb": 88.7,
-                "mountingDepthInches": 1.67
-            }
-        },
-        {
-            "id": "skar-spx-65c",
-            "brand": "Skar Audio",
-            "model": "SPX-65C",
-            "priceCents": 20399,
-            "sourceUrl": "https://www.skaraudio.com/products/spx-65c-6-5-inch-component-speaker-system",
-            "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/SPX-65C/webp/SPX-65C-1.webp",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Component",
-                "rmsWatts": 100,
-                "ohms": 4.0,
-                "sensitivityDb": 92.0,
-                "mountingDepthInches": 2.77
-            }
-        },
-        {
-            "id": "skar-tx35",
-            "brand": "Skar Audio",
-            "model": "TX35",
-            "priceCents": 4419,
-            "sourceUrl": "https://www.skaraudio.com/products/tx35-3-5-inch-coaxial-car-speakers",
-            "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/TX35/webp/TX35-1.webp",
-            "specs": {
-                "type": "speaker",
-                "size": "3.5",
-                "kind": "Coaxial",
-                "rmsWatts": 30,
-                "ohms": 4.0,
-                "sensitivityDb": 84.0,
-                "mountingDepthInches": 1.68
-            }
-        },
-        {
-            "id": "skar-tx4",
-            "brand": "Skar Audio",
-            "model": "TX4",
-            "priceCents": 5099,
-            "sourceUrl": "https://www.skaraudio.com/products/tx4-4-inch-coaxial-car-speakers",
-            "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/TX4/webp/TX4-1.webp",
-            "specs": {
-                "type": "speaker",
-                "size": "4",
-                "kind": "Coaxial",
-                "rmsWatts": 30,
-                "ohms": 4.0,
-                "sensitivityDb": 87.0,
-                "mountingDepthInches": 1.89
-            }
-        },
-        {
-            "id": "skar-tx46",
-            "brand": "Skar Audio",
-            "model": "TX46",
-            "priceCents": 5354,
-            "sourceUrl": "https://www.skaraudio.com/products/tx46-4-6-inch-coaxial-car-speakers",
-            "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/TX46/webp/TX46-1.webp",
-            "specs": {
-                "type": "speaker",
-                "size": "4x6",
-                "kind": "Coaxial",
-                "rmsWatts": 35,
-                "ohms": 4.0,
-                "sensitivityDb": 86.0,
-                "mountingDepthInches": 2.18
-            }
-        },
-        {
             "id": "skar-tx525",
             "brand": "Skar Audio",
             "model": "TX525",
@@ -1506,6 +2034,23 @@
             }
         },
         {
+            "id": "skar-tx65c",
+            "brand": "Skar Audio",
+            "model": "TX65C",
+            "priceCents": 13599,
+            "sourceUrl": "https://www.skaraudio.com/products/tx65c-6-5-inch-component-speaker-system",
+            "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/TX65C/webp/TX65C-1.webp",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 50,
+                "ohms": 4.0,
+                "sensitivityDb": 89.0,
+                "mountingDepthInches": 2.43
+            }
+        },
+        {
             "id": "skar-tx68",
             "brand": "Skar Audio",
             "model": "TX68",
@@ -1520,23 +2065,6 @@
                 "ohms": 4.0,
                 "sensitivityDb": 89.0,
                 "mountingDepthInches": 2.62
-            }
-        },
-        {
-            "id": "skar-tx69",
-            "brand": "Skar Audio",
-            "model": "TX69",
-            "priceCents": 9859,
-            "sourceUrl": "https://www.skaraudio.com/products/tx69-6-9-inch-coaxial-car-speakers",
-            "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/TX69/webp/TX69-1.webp",
-            "specs": {
-                "type": "speaker",
-                "size": "6x9",
-                "kind": "Coaxial",
-                "rmsWatts": 60,
-                "ohms": 4.0,
-                "sensitivityDb": 90.0,
-                "mountingDepthInches": 3.4
             }
         },
         {
@@ -1572,23 +2100,6 @@
             }
         },
         {
-            "id": "sundown-e-68cx",
-            "brand": "Sundown Audio",
-            "model": "E-68CX",
-            "priceCents": 15999,
-            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-68cx",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/e-68cx-6-x-8-6x8-coaxial-car-audio-speakersbuilt-in-tweeters-367511.png?v=1689636886&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6x8",
-                "kind": "Coaxial",
-                "rmsWatts": 90,
-                "ohms": 4.0,
-                "sensitivityDb": 88.7,
-                "mountingDepthInches": 3.03
-            }
-        },
-        {
             "id": "sundown-e-69cx",
             "brand": "Sundown Audio",
             "model": "E-69CX",
@@ -1620,23 +2131,6 @@
                 "ohms": 4.0,
                 "sensitivityDb": 94.0,
                 "mountingDepthInches": 4.13
-            }
-        },
-        {
-            "id": "sundown-lcmr-10-4-ohm",
-            "brand": "Sundown Audio",
-            "model": "LCMR-10 4 Ohm",
-            "priceCents": 7999,
-            "sourceUrl": "https://sundownaudio.com/products/lcmr-10-100-watt-pro-audio-midrange-speaker?variant=48099272098102",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/LCMRv2-11-14-2.png?v=1749489255&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "10",
-                "kind": "Midrange",
-                "rmsWatts": 120,
-                "ohms": 4.0,
-                "sensitivityDb": 96.18,
-                "mountingDepthInches": 3.25
             }
         },
         {
@@ -2950,132 +3444,12 @@
             }
         },
         {
-            "id": "ctsounds-atv2-125-4d",
+            "id": "ctsounds-atv2-150-6d",
             "brand": "CT Sounds",
-            "model": "ATv2-125.4d",
-            "priceCents": 27999,
-            "sourceUrl": "https://www.ctsounds.com/products/at-125-4d",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/ATv2-125-4D-New-Edited-1b.jpg?v=1651553969&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 4,
-                "ampClass": "D",
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 125
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 190
-                    }
-                ],
-                "fuseAmps": 80
-            }
-        },
-        {
-            "id": "ctsounds-atv2-1400-1d",
-            "brand": "CT Sounds",
-            "model": "ATv2-1400.1d",
-            "priceCents": 34999,
-            "sourceUrl": "https://www.ctsounds.com/products/at-1400-1d",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/AT-1400-Edited-0.jpg?v=1637694095&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 1,
-                "ampClass": "D",
-                "ratings": [
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 850
-                    },
-                    {
-                        "ohms": 1.0,
-                        "rmsWatts": 1400
-                    }
-                ],
-                "fuseAmps": 180
-            }
-        },
-        {
-            "id": "ctsounds-atv2-200-4d",
-            "brand": "CT Sounds",
-            "model": "ATv2-200.4d",
-            "priceCents": 39999,
-            "sourceUrl": "https://www.ctsounds.com/products/at-200-4d",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/AT-200-Edited-1.jpg?v=1642665754&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 4,
-                "ampClass": "D",
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 200
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 285
-                    }
-                ],
-                "fuseAmps": 150
-            }
-        },
-        {
-            "id": "ctsounds-atv2-3000-1d",
-            "brand": "CT Sounds",
-            "model": "ATv2-3000.1d",
-            "priceCents": 59999,
-            "sourceUrl": "https://www.ctsounds.com/products/atv2-3000-1d-3500-watt-rms-monoblock-car-audio-amplifier",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/AT-3000-Edited-0.jpg?v=1637348482&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 1,
-                "ampClass": "D",
-                "ratings": [
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 1600
-                    },
-                    {
-                        "ohms": 1.0,
-                        "rmsWatts": 3000
-                    }
-                ],
-                "fuseAmps": 350
-            }
-        },
-        {
-            "id": "ctsounds-atv2-60-4ab",
-            "brand": "CT Sounds",
-            "model": "ATv2-60.4ab",
-            "priceCents": 16999,
-            "sourceUrl": "https://www.ctsounds.com/products/at60-4",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/ATv2-60-4AB-Edited-0.jpg?v=1666730135&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 4,
-                "ampClass": "AB",
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 60
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 80
-                    }
-                ],
-                "fuseAmps": 60
-            }
-        },
-        {
-            "id": "ctsounds-ct-150-6d",
-            "brand": "CT Sounds",
-            "model": "CT-150.6D",
-            "priceCents": 27999,
-            "sourceUrl": "https://www.ctsounds.com/products/ct-150-6d",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/files/CT-150-6D-Edited-1.jpg?v=1756160180&width=600",
+            "model": "ATv2-150.6d",
+            "priceCents": 37999,
+            "sourceUrl": "https://www.ctsounds.com/products/at-150-6d",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/ATv2-150-6D-Edited-2.jpg?v=1662233222&width=600",
             "specs": {
                 "type": "amplifier",
                 "channels": 6,
@@ -3087,47 +3461,43 @@
                     },
                     {
                         "ohms": 2.0,
-                        "rmsWatts": 230
+                        "rmsWatts": 250
                     }
                 ],
-                "fuseAmps": 150
+                "fuseAmps": 120
             }
         },
         {
-            "id": "ctsounds-ct-2000-1d",
+            "id": "ctsounds-atv2-2300-1d",
             "brand": "CT Sounds",
-            "model": "CT-2000.1D",
-            "priceCents": 24999,
-            "sourceUrl": "https://www.ctsounds.com/products/ct-2000-1d-monoblock-amplifier",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/CT-2000-Edited-1.jpg?v=1637259520&width=600",
+            "model": "ATv2-2300.1d",
+            "priceCents": 47999,
+            "sourceUrl": "https://www.ctsounds.com/products/atv2-2300-1d-2500-watt-rms-monoblock-car-audio-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/AT-2300-Edited-0.jpg?v=1637347776&width=600",
             "specs": {
                 "type": "amplifier",
                 "channels": 1,
                 "ampClass": "D",
                 "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 650
-                    },
                     {
                         "ohms": 2.0,
                         "rmsWatts": 1200
                     },
                     {
                         "ohms": 1.0,
-                        "rmsWatts": 2000
+                        "rmsWatts": 2300
                     }
                 ],
-                "fuseAmps": 200
+                "fuseAmps": 250
             }
         },
         {
-            "id": "ctsounds-ct-700-1d",
+            "id": "ctsounds-ct-1000-1d",
             "brand": "CT Sounds",
-            "model": "CT-700.1D",
-            "priceCents": 13999,
-            "sourceUrl": "https://www.ctsounds.com/products/ct-700-1d",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/CT-700-New-Edited-1_1.jpg?v=1651191815&width=600",
+            "model": "CT-1000.1D",
+            "priceCents": 15999,
+            "sourceUrl": "https://www.ctsounds.com/products/ct-1000-1d",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/CT-1000-New-Edited-1.jpg?v=1651192041&width=600",
             "specs": {
                 "type": "amplifier",
                 "channels": 1,
@@ -3135,18 +3505,174 @@
                 "ratings": [
                     {
                         "ohms": 4.0,
-                        "rmsWatts": 200
+                        "rmsWatts": 350
                     },
                     {
                         "ohms": 2.0,
-                        "rmsWatts": 380
+                        "rmsWatts": 650
                     },
                     {
                         "ohms": 1.0,
-                        "rmsWatts": 700
+                        "rmsWatts": 1000
                     }
                 ],
-                "fuseAmps": 70
+                "fuseAmps": 100
+            }
+        },
+        {
+            "id": "ctsounds-ct-150-4d",
+            "brand": "CT Sounds",
+            "model": "CT-150.4D",
+            "priceCents": 19999,
+            "sourceUrl": "https://www.ctsounds.com/products/ct-150-4d",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/CT-150-4D-New-Edited-1.jpg?v=1651554096&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 4,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 150
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 250
+                    }
+                ],
+                "fuseAmps": 120
+            }
+        },
+        {
+            "id": "ctsounds-ct-1500-1d",
+            "brand": "CT Sounds",
+            "model": "CT-1500.1D",
+            "priceCents": 19999,
+            "sourceUrl": "https://www.ctsounds.com/products/ct-1500-1d",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/CT-1500-New-Edited-1.jpg?v=1651192126&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 450
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 850
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 1500
+                    }
+                ],
+                "fuseAmps": 150
+            }
+        },
+        {
+            "id": "ctsounds-ct-300-4d",
+            "brand": "CT Sounds",
+            "model": "CT-300.4D",
+            "priceCents": 27999,
+            "sourceUrl": "https://www.ctsounds.com/products/ct-300-4d",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/files/CT-300-4D-Edited-1.jpg?v=1756157962&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 4,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 300
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 450
+                    }
+                ],
+                "fuseAmps": 200
+            }
+        },
+        {
+            "id": "ctsounds-ct-3200-1d",
+            "brand": "CT Sounds",
+            "model": "CT-3200.1D",
+            "priceCents": 44999,
+            "sourceUrl": "https://www.ctsounds.com/products/ct-3200-1d",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/CT-3200-1D-Listing-images-1.jpg?v=1626112228&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 1200
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 2000
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 3200
+                    }
+                ],
+                "fuseAmps": 350
+            }
+        },
+        {
+            "id": "ctsounds-ct-400-1d",
+            "brand": "CT Sounds",
+            "model": "CT-400.1D",
+            "priceCents": 11999,
+            "sourceUrl": "https://www.ctsounds.com/products/ct-400-1d",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/products/CT-400-1D-Listing-images-1.jpg?v=1626112068&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 150
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 300
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 400
+                    }
+                ],
+                "fuseAmps": 50
+            }
+        },
+        {
+            "id": "ctsounds-ct-80-4d",
+            "brand": "CT Sounds",
+            "model": "CT-80.4D",
+            "priceCents": 14999,
+            "sourceUrl": "https://www.ctsounds.com/products/ct-80-4d",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1690/0705/files/CT-80-4D-Edited-1_1.jpg?v=1744310718&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 4,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 80
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 125
+                    }
+                ],
+                "fuseAmps": 60
             }
         },
         {
@@ -3256,12 +3782,31 @@
             }
         },
         {
-            "id": "down4sound-jp83v2",
+            "id": "down4sound-jp73v2",
             "brand": "Down4Sound",
-            "model": "JP83V2",
-            "priceCents": 118999,
-            "sourceUrl": "https://www.down4soundshop.com/down4sound-jp83-v2-orange-8300w-rms-amplifier/",
-            "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/23433/102165/down4sound-or-jp83-v2-orange-or-8300w-rms-amplifier__40021.1788597830.jpg?c=2",
+            "model": "JP73V2",
+            "priceCents": 101999,
+            "sourceUrl": "https://www.down4soundshop.com/down4sound-jp73-v2-red-7300w-rms-amplifier/",
+            "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/23423/102291/down4sound-or-jp73-v2-red-or-7300w-rms-amplifier__82516.1788598049.jpg?c=2",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 7300
+                    }
+                ]
+            }
+        },
+        {
+            "id": "down4sound-jp93v2",
+            "brand": "Down4Sound",
+            "model": "JP93V2",
+            "priceCents": 144415,
+            "sourceUrl": "https://www.down4soundshop.com/down4sound-jp93-v2-purple-9300w-rms-amplifier/",
+            "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/23444/102132/down4sound-or-jp93-v2-purple-or-9300w-rms-amplifier__34195.1788597800.jpg?c=2",
             "specs": {
                 "type": "amplifier",
                 "channels": 1,
@@ -3269,15 +3814,15 @@
                 "ratings": [
                     {
                         "ohms": 4.0,
-                        "rmsWatts": 3300
+                        "rmsWatts": 4400
                     },
                     {
                         "ohms": 2.0,
-                        "rmsWatts": 6300
+                        "rmsWatts": 7100
                     },
                     {
                         "ohms": 1.0,
-                        "rmsWatts": 8300
+                        "rmsWatts": 9300
                     }
                 ]
             }
@@ -3613,6 +4158,30 @@
             }
         },
         {
+            "id": "pioneer-gm-a5702",
+            "brand": "Pioneer",
+            "model": "GM-A5702",
+            "priceCents": 13000,
+            "sourceUrl": "https://usa.pioneer/products/gm-a5702",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/b901ac4e08995707f8ebb3eb52bf7531a0b26358.jpg?v=1778110179&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 2,
+                "ampClass": "AB",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 150
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 240
+                    }
+                ],
+                "fuseAmps": 60
+            }
+        },
+        {
             "id": "pioneer-gm-a6704",
             "brand": "Pioneer",
             "model": "GM-A6704",
@@ -3825,34 +4394,6 @@
             }
         },
         {
-            "id": "skar-rp-2000-1d",
-            "brand": "Skar Audio",
-            "model": "RP-2000.1D",
-            "priceCents": 25499,
-            "sourceUrl": "https://www.skaraudio.com/products/rp-2000-1d-car-amplifier",
-            "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/RP-2000.1D/webp/RP-2000.1D-1.webp",
-            "specs": {
-                "type": "amplifier",
-                "channels": 1,
-                "ampClass": "D",
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 800
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 1400
-                    },
-                    {
-                        "ohms": 1.0,
-                        "rmsWatts": 2000
-                    }
-                ],
-                "fuseAmps": 200
-            }
-        },
-        {
             "id": "skar-rp-350-1d",
             "brand": "Skar Audio",
             "model": "RP-350.1D",
@@ -3878,6 +4419,34 @@
                     }
                 ],
                 "fuseAmps": 30
+            }
+        },
+        {
+            "id": "skar-rp-3500-1d",
+            "brand": "Skar Audio",
+            "model": "RP-3500.1D",
+            "priceCents": 50149,
+            "sourceUrl": "https://www.skaraudio.com/products/rp-3500-1d-car-amplifier",
+            "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/RP-3500.1D/webp/RP-3500.1D-1.webp",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 1200
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 2300
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 3500
+                    }
+                ],
+                "fuseAmps": 350
             }
         },
         {
@@ -3961,6 +4530,34 @@
             }
         },
         {
+            "id": "skar-sa-1500-1d",
+            "brand": "Skar Audio",
+            "model": "SA-1500.1D",
+            "priceCents": 28049,
+            "sourceUrl": "https://www.skaraudio.com/products/sa-15001d-car-amplifier",
+            "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/SA-1500.1D/webp/SA-1500.1D-1.webp",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 600
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 1050
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 1500
+                    }
+                ],
+                "fuseAmps": 150
+            }
+        },
+        {
             "id": "skar-sk-m4004d",
             "brand": "Skar Audio",
             "model": "SK-M4004D",
@@ -4039,33 +4636,6 @@
             }
         },
         {
-            "id": "sundown-saev4-1500-1d",
-            "brand": "Sundown Audio",
-            "model": "SAEv4-1500.1D",
-            "priceCents": 42999,
-            "sourceUrl": "https://sundownaudio.com/products/saev4-1500-1d-1500w-class-d-amplifier",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SAEv4-1500D-000.png?v=1707164615&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 1,
-                "ampClass": "D",
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 450
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 800
-                    },
-                    {
-                        "ohms": 1.0,
-                        "rmsWatts": 1500
-                    }
-                ]
-            }
-        },
-        {
             "id": "sundown-saev4-200-4",
             "brand": "Sundown Audio",
             "model": "SAEv4-200.4",
@@ -4116,12 +4686,12 @@
             }
         },
         {
-            "id": "sundown-salt-3",
+            "id": "sundown-saev4-3000-1d",
             "brand": "Sundown Audio",
-            "model": "SALT-3",
-            "priceCents": 119999,
-            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-salt-3-3000w-competition-car-audio-class-d-amplifier-amp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/salt-3-3000w-class-d-amplifier-281382.png?v=1689636961&width=600",
+            "model": "SAEv4-3000.1D",
+            "priceCents": 69999,
+            "sourceUrl": "https://sundownaudio.com/products/saev4-3000-1d-3000w-class-d-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SAEv4-3000D-000.png?v=1707164735&width=600",
             "specs": {
                 "type": "amplifier",
                 "channels": 1,
@@ -4129,11 +4699,11 @@
                 "ratings": [
                     {
                         "ohms": 4.0,
-                        "rmsWatts": 750
+                        "rmsWatts": 1300
                     },
                     {
                         "ohms": 2.0,
-                        "rmsWatts": 1500
+                        "rmsWatts": 2000
                     },
                     {
                         "ohms": 1.0,
@@ -4143,12 +4713,12 @@
             }
         },
         {
-            "id": "sundown-salt-6",
+            "id": "sundown-saev4-5000-1d",
             "brand": "Sundown Audio",
-            "model": "SALT-6",
-            "priceCents": 189999,
-            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-salt-6-6000w-competition-car-audio-class-d-amplifier-amp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/salt-6-6000w-competition-class-d-amplifier-581236.png?v=1689636956&width=600",
+            "model": "SAEv4-5000.1D",
+            "priceCents": 99999,
+            "sourceUrl": "https://sundownaudio.com/products/saev4-5000-1d-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SAEV45000-5.png?v=1763385591&width=600",
             "specs": {
                 "type": "amplifier",
                 "channels": 1,
@@ -4156,15 +4726,69 @@
                 "ratings": [
                     {
                         "ohms": 4.0,
-                        "rmsWatts": 1500
+                        "rmsWatts": 2200
                     },
                     {
                         "ohms": 2.0,
-                        "rmsWatts": 3000
+                        "rmsWatts": 3300
                     },
                     {
                         "ohms": 1.0,
-                        "rmsWatts": 6000
+                        "rmsWatts": 5000
+                    }
+                ]
+            }
+        },
+        {
+            "id": "sundown-salt-1",
+            "brand": "Sundown Audio",
+            "model": "SALT-1",
+            "priceCents": 54999,
+            "sourceUrl": "https://sundownaudio.com/products/salt-1-1000w-class-d-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SALT-1-1.png?v=1694536453&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 250
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 500
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 1000
+                    }
+                ]
+            }
+        },
+        {
+            "id": "sundown-salt-1-5",
+            "brand": "Sundown Audio",
+            "model": "SALT-1.5",
+            "priceCents": 64999,
+            "sourceUrl": "https://sundownaudio.com/products/salt-1-5-1000w-class-d-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/Salt1.5.png?v=1694536755&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 400
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 750
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 1500
                     }
                 ]
             }
@@ -4197,12 +4821,12 @@
             }
         },
         {
-            "id": "sundown-sia-1750d",
+            "id": "sundown-sia-8000d",
             "brand": "Sundown Audio",
-            "model": "SIA-1750D",
-            "priceCents": 36999,
-            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sia-1750d-smart-1750w-wide-range-car-audio-class-d-amplifier-amp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sia-1750d-smart-1750w-wide-range-class-d-amplifier-594432.png?v=1689636962&width=600",
+            "model": "SIA-8000D",
+            "priceCents": 99999,
+            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sia-8000d-smart-8000w-wide-range-car-audio-class-d-amplifier-amp",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SIA-8-Group.png?v=1712605274&width=600",
             "specs": {
                 "type": "amplifier",
                 "channels": 1,
@@ -4210,15 +4834,15 @@
                 "ratings": [
                     {
                         "ohms": 4.0,
-                        "rmsWatts": 1250
+                        "rmsWatts": 5600
                     },
                     {
                         "ohms": 2.0,
-                        "rmsWatts": 1750
+                        "rmsWatts": 7700
                     },
                     {
                         "ohms": 1.0,
-                        "rmsWatts": 1750
+                        "rmsWatts": 8000
                     }
                 ]
             }

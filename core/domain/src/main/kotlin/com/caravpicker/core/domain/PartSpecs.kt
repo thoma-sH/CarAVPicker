@@ -2,6 +2,8 @@ package com.caravpicker.core.domain
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
+import kotlin.math.log10
+import kotlin.math.roundToInt
 
 @Serializable
 sealed interface PartSpecs {
@@ -32,9 +34,22 @@ data class SpeakerSpecs(
     val rmsWatts: Int,
     val ohms: Double,
     val sensitivityDb: Double? = null,
+    /** Set when [sensitivityDb] was measured at this voltage, usually 2.83 V, instead of 1 W. */
+    val sensitivityVolts: Double? = null,
     val mountingDepthInches: Double? = null,
 ) : PartSpecs {
     override val category get() = PartCategory.Speaker
+
+    /**
+     * Sensitivity from 1 W, so every rating compares fairly. 2.83 V into 4 ohms is 2 W, which
+     * reads about 3 dB high, so that much comes off. Rounded to a tenth of a dB.
+     */
+    val sensitivityPerWatt: Double?
+        get() {
+            val db = sensitivityDb ?: return null
+            val volts = sensitivityVolts ?: return db
+            return ((db - 10 * log10(volts * volts / ohms)) * 10).roundToInt() / 10.0
+        }
 }
 
 @Serializable

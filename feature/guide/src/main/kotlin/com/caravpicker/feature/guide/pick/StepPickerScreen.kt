@@ -31,17 +31,23 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.caravpicker.core.domain.BuildStep
+import com.caravpicker.core.domain.PowerSource
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.ui.AssistantBubble
 import com.caravpicker.core.ui.BackButton
 import com.caravpicker.core.ui.FilterBar
 import com.caravpicker.core.ui.FitBadge
+import com.caravpicker.core.ui.LearnTopic
 import com.caravpicker.core.ui.NoMatches
 import com.caravpicker.core.ui.PartFilter
 import com.caravpicker.core.ui.PartImage
 import com.caravpicker.core.ui.PriceText
+import com.caravpicker.core.ui.ReadMoreLink
 import com.caravpicker.core.ui.summary
+import com.caravpicker.core.ui.title
 import com.caravpicker.feature.guide.R
+import com.caravpicker.feature.guide.learnTopic
+import com.caravpicker.feature.guide.plural
 import com.caravpicker.feature.guide.text
 import com.caravpicker.feature.guide.title
 import com.caravpicker.feature.guide.why
@@ -57,6 +63,7 @@ fun StepPickerScreen(
     onSpeakerPairs: (Int) -> Unit,
     onFilterChange: (PartFilter) -> Unit,
     onOpenPart: (String) -> Unit,
+    onLearn: (LearnTopic) -> Unit,
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -71,7 +78,14 @@ fun StepPickerScreen(
     ) { padding ->
         if (uiState is StepPickerUiState.Ready) {
             LazyColumn(contentPadding = padding) {
-                item { AssistantBubble(title = uiState.step.why(), message = rankedForText(uiState)) }
+                item {
+                    val topic = uiState.step.learnTopic()
+                    AssistantBubble(
+                        title = uiState.step.why(uiState.powerSource),
+                        message = rankedForText(uiState),
+                        footer = { ReadMoreLink(topic.title(), onClick = { onLearn(topic) }) },
+                    )
+                }
                 when (uiState.step) {
                     BuildStep.Subwoofer -> item {
                         Choice(listOf(1 to R.string.one_sub, 2 to R.string.two_subs), uiState.subCount, onSubCount)
@@ -81,7 +95,7 @@ fun StepPickerScreen(
                     }
                     else -> Unit
                 }
-                if (uiState.step.optional) {
+                if (uiState.canSkip) {
                     item {
                         TextButton(onClick = onSkip, modifier = Modifier.padding(horizontal = 8.dp)) {
                             Text(stringResource(R.string.skip_step))
@@ -109,6 +123,12 @@ fun StepPickerScreen(
 
 @Composable
 private fun rankedForText(state: StepPickerUiState.Ready): String = when {
+    state.step == BuildStep.Speakers && state.speakerKind != null && state.powerSource != null -> stringResource(
+        if (state.powerSource == PowerSource.HeadUnit) R.string.ranked_for_head_unit_power else R.string.ranked_for_amp_power,
+        state.speakerKind.plural(),
+    )
+    state.step == BuildStep.HeadUnit && state.powerSource == PowerSource.HeadUnit ->
+        stringResource(R.string.ranked_by_built_in_power)
     state.rankedFor != null -> stringResource(R.string.ranked_for_part, state.rankedFor.name)
     state.drawAmps != null -> stringResource(R.string.ranked_for_draw, state.drawAmps)
     state.options.any { it.match != null } -> stringResource(R.string.ranked_best_first)

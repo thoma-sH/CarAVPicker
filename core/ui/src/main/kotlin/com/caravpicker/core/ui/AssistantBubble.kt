@@ -19,8 +19,14 @@ import androidx.compose.ui.unit.dp
 
 private val BubbleShape = RoundedCornerShape(topStart = 2.dp, topEnd = 12.dp, bottomEnd = 12.dp, bottomStart = 12.dp)
 
+/** The assistant's speech bubble. [footer] sits under the message, e.g. a link to read more. */
 @Composable
-fun AssistantBubble(title: String, message: String, modifier: Modifier = Modifier) {
+fun AssistantBubble(
+    title: String,
+    message: String,
+    modifier: Modifier = Modifier,
+    footer: (@Composable () -> Unit)? = null,
+) {
     Row(modifier = modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 12.dp)) {
         Image(
             painter = painterResource(R.drawable.ic_assistant),
@@ -43,6 +49,7 @@ fun AssistantBubble(title: String, message: String, modifier: Modifier = Modifie
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }
+            footer?.invoke()
         }
     }
 }

@@ -1,4 +1,4 @@
-package com.caravpicker.feature.guide.power
+package com.caravpicker.core.ui.art
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.material3.MaterialTheme
@@ -10,19 +10,15 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.StrokeJoin
-import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.TextMeasurer
-import androidx.compose.ui.text.TextStyle
-import androidx.compose.ui.text.drawText
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
-import com.caravpicker.feature.guide.R
+import com.caravpicker.core.ui.R
 
 /** The three Big 3 cables, numbered to match the list under the drawing. Positions are fractions of the size. */
 @Composable
-fun Big3Diagram(modifier: Modifier = Modifier) {
+fun Big3Art(modifier: Modifier = Modifier) {
     val measurer = rememberTextMeasurer()
     val colors = MaterialTheme.colorScheme
     val labelStyle = MaterialTheme.typography.labelMedium.copy(color = colors.onSurface)
@@ -36,7 +32,7 @@ fun Big3Diagram(modifier: Modifier = Modifier) {
         val w = size.width
         val h = size.height
 
-        fun box(left: Float, top: Float, right: Float, bottom: Float, label: String) {
+        fun box(left: Float, top: Float, right: Float, bottom: Float, text: String) {
             drawRoundRect(
                 color = colors.onSurfaceVariant,
                 topLeft = Offset(left * w, top * h),
@@ -44,7 +40,7 @@ fun Big3Diagram(modifier: Modifier = Modifier) {
                 cornerRadius = CornerRadius(4.dp.toPx()),
                 style = Stroke(width = 1.5.dp.toPx()),
             )
-            centeredText(measurer, label, labelStyle, Offset((left + right) / 2 * w, (top + bottom) / 2 * h))
+            label(measurer, text, labelStyle, Offset((left + right) / 2 * w, (top + bottom) / 2 * h), align = 0.5f)
         }
 
         fun cable(vararg points: Pair<Float, Float>) {
@@ -61,16 +57,16 @@ fun Big3Diagram(modifier: Modifier = Modifier) {
 
         fun badge(number: Int, x: Float, y: Float) {
             drawCircle(colors.primary, radius = 9.dp.toPx(), center = Offset(x * w, y * h))
-            centeredText(measurer, number.toString(), badgeStyle, Offset(x * w, y * h))
+            label(measurer, number.toString(), badgeStyle, Offset(x * w, y * h), align = 0.5f)
         }
 
         drawRect(colors.outline, topLeft = Offset(0.02f * w, 0.84f * h), size = Size(0.96f * w, 0.05f * h))
-        centeredText(measurer, chassis, labelStyle, Offset(0.5f * w, 0.95f * h))
+        label(measurer, chassis, labelStyle, Offset(0.5f * w, 0.95f * h), align = 0.5f)
         box(0.04f, 0.14f, 0.36f, 0.40f, alternator)
         box(0.58f, 0.14f, 0.90f, 0.42f, battery)
         box(0.04f, 0.52f, 0.40f, 0.74f, engine)
-        centeredText(measurer, "+", labelStyle, Offset(0.66f * w, 0.22f * h))
-        centeredText(measurer, "−", labelStyle, Offset(0.84f * w, 0.22f * h))
+        label(measurer, "+", labelStyle, Offset(0.66f * w, 0.22f * h), align = 0.5f)
+        label(measurer, "−", labelStyle, Offset(0.84f * w, 0.22f * h), align = 0.5f)
 
         cable(0.36f to 0.27f, 0.50f to 0.27f, 0.50f to 0.06f, 0.66f to 0.06f, 0.66f to 0.14f)
         cable(0.84f to 0.14f, 0.84f to 0.06f, 0.96f to 0.06f, 0.96f to 0.84f)
@@ -81,7 +77,3 @@ fun Big3Diagram(modifier: Modifier = Modifier) {
     }
 }
 
-private fun DrawScope.centeredText(measurer: TextMeasurer, text: String, style: TextStyle, center: Offset) {
-    val layout = measurer.measure(text, style)
-    drawText(layout, topLeft = Offset(center.x - layout.size.width / 2f, center.y - layout.size.height / 2f))
-}

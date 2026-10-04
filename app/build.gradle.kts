@@ -31,6 +31,7 @@ dependencies {
     implementation(project(":core:ui"))
     implementation(project(":feature:parts"))
     implementation(project(":feature:guide"))
+    implementation(project(":feature:learn"))
 
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.navigation.compose)

@@ -4,6 +4,7 @@ import com.caravpicker.core.domain.AmpClass
 import com.caravpicker.core.domain.PowerRating
 import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SpeakerSize
+import com.caravpicker.tools.importer.sources.speakerModelName
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test
@@ -123,6 +124,22 @@ class SpecTextTest {
         assertEquals(SpeakerKind.Midrange, speakerKind("PRO 6.5\" Mid-Range Loudspeaker with Bullet"))
         assertNull(speakerKind("Component Tweeter"))
         assertNull(speakerKind("Compression Horn Driver"))
+    }
+
+    @Test
+    fun aTwoWaySpeakerWithoutTheWordComponentIsACoaxial() {
+        assertEquals(SpeakerKind.Coaxial, speakerKind("Kappa 63XF 6-1/2\" (165mm) Two-way Car Speaker - Pair"))
+        assertEquals(SpeakerKind.Coaxial, speakerKind("Kappa 693M 6\" x 9\" Three-way Car Speaker"))
+        assertEquals(SpeakerKind.Component, speakerKind("Club 64C 6.5 Inch Two Way Component Car Speaker System"))
+        assertNull(speakerKind("REF757T 0.75 Inch Car Tweeters - Pair"))
+    }
+
+    @Test
+    fun worldWideStereoModelNamesStopBeforeTheSize() {
+        assertEquals("Kappa 63XF", speakerModelName("Kappa 63XF 6-1/2\" (165mm) Two-way Car Speaker - Pair"))
+        assertEquals("Stage3 968M", speakerModelName("Stage3 968M 6\" x 9\" 3-Way Speakers - Pair"))
+        assertEquals("REF607FSL", speakerModelName("REF607FSL Shallow Mount 6.5 Inch 2 Way Coaxial Car Speakers"))
+        assertEquals("Shock Wave 150W65", speakerModelName("Shock Wave 150W65 6.5 Inch Midrange Car Speakers - Pair"))
     }
 
     @Test

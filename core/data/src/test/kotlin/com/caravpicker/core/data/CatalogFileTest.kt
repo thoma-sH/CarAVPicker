@@ -31,7 +31,7 @@ class CatalogFileTest {
         assertTrue("${catalog.products.size} parts", catalog.products.size >= 250)
         val minimums = mapOf(
             PartCategory.HeadUnit to 20,
-            PartCategory.Speaker to 50,
+            PartCategory.Speaker to 80,
             PartCategory.Subwoofer to 50,
             PartCategory.Amplifier to 30,
             PartCategory.Enclosure to 15,
@@ -42,6 +42,26 @@ class CatalogFileTest {
             val count = catalog.products.count { it.category == category }
             assertTrue("$category has $count parts", count >= minimum)
         }
+    }
+
+    @Test
+    fun soundQualityBrandsAreIn() {
+        mapOf("Focal" to 8, "Morel" to 6, "Infinity" to 5, "JBL" to 5).forEach { (brand, minimum) ->
+            val count = catalog.products.count { it.brand == brand && it.specs is SpeakerSpecs }
+            assertTrue("$brand has $count speakers", count >= minimum)
+        }
+    }
+
+    @Test
+    fun handEnteredSpeakersListSensitivity() {
+        // Focal and Morel come from spec sheets by hand, and the walkthrough ranks them by sensitivity.
+        // Both brands measure it at 2.83 V, which the ranking corrects for.
+        catalog.products
+            .filter { it.brand == "Focal" || it.brand == "Morel" }
+            .forEach {
+                val specs = it.specs as? SpeakerSpecs
+                assertTrue(it.id, specs?.sensitivityDb != null && specs.sensitivityVolts == 2.83)
+            }
     }
 
     @Test
@@ -70,7 +90,7 @@ class CatalogFileTest {
             val plausible = when (val specs = product.specs) {
                 is SubwooferSpecs -> specs.rmsWatts in 50..5000 && specs.voiceCoils in 1..2 && specs.ohmsPerCoil in 0.5..8.0
                 is AmplifierSpecs -> specs.ratings.isNotEmpty() && specs.ratings.all { it.ohms in AMP_LOADS && it.rmsWatts > 0 }
-                is SpeakerSpecs -> specs.rmsWatts in 5..1000 && specs.ohms in 2.0..8.0
+                is SpeakerSpecs -> specs.rmsWatts in 5..1000 && specs.ohms in 2.0..8.0 && (specs.sensitivityDb ?: 90.0) in 80.0..105.0
                 is HeadUnitSpecs -> specs.preoutPairs in 0..4 && (specs.preoutVolts ?: 2.0) in 1.0..10.0
                 is EnclosureSpecs -> specs.netCuFt in 0.2..15.0 && specs.subCount in 1..4
                 is WiringKitSpecs -> specs.powerGauge in GAUGES && specs.fuseAmps in 20..500

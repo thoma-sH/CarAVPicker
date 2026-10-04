@@ -49,6 +49,7 @@ private fun specProblem(specs: PartSpecs): String? = when (specs) {
         specs.rmsWatts !in 5..1_000 -> "speaker RMS ${specs.rmsWatts} W"
         specs.ohms !in 2.0..8.0 -> "${specs.ohms} Ω speaker"
         specs.sensitivityDb.outside(75.0, 115.0) -> "sensitivity ${specs.sensitivityDb} dB"
+        specs.sensitivityVolts.outside(1.0, 4.0) -> "sensitivity measured at ${specs.sensitivityVolts} V"
         specs.mountingDepthInches.outside(0.5, 10.0) -> "mounting depth ${specs.mountingDepthInches}\""
         else -> null
     }

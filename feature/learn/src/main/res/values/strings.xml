@@ -1,0 +1,112 @@
+<resources>
+    <string name="learn_label">Learn</string>
+    <string name="learn_title">The short course</string>
+    <string name="learn_lead">Six quick reads on the choices that change how your car sounds, in plain words. About two minutes each.</string>
+    <string name="keep_reading">Keep reading</string>
+    <string name="try_it">Try it</string>
+    <string name="topic_number">%1$02d · %2$s</string>
+
+    <string name="section_speakers">Speakers</string>
+    <string name="section_power">Power</string>
+    <string name="section_electrical">Electrical</string>
+    <string name="section_subwoofers">Subwoofers</string>
+
+    <string name="coaxial">Coaxial</string>
+    <string name="component">Component</string>
+    <string name="head_unit">Head unit</string>
+    <string name="amp">Amp</string>
+
+    <!-- Where the music comes from -->
+    <string name="soundstage_hook">Coaxial or component, and why it comes down to where the tweeter sits.</string>
+    <string name="soundstage_lead">Close your eyes at a concert and you can point at the singer. A good car system does the same thing, with the band spread across the dash in front of you. That\'s the soundstage, and the tweeter decides most of it.</string>
+    <string name="soundstage_1_title">Your ears follow the high notes</string>
+    <string name="soundstage_1_body">You place a sound mostly by its highs: the snap of a snare, the S at the end of a word. Factory door speakers sit down by your knees, so with a coaxial the tweeter fires at your legs and the band seems to play from there. Lift the tweeter to the dash or the panel by the mirror and the band moves up with it.</string>
+    <string name="soundstage_2_title">What a component set changes</string>
+    <string name="soundstage_2_body">A component set splits the speaker in two. The woofer stays in the door, the tweeter mounts up high, and a small crossover sends the highs one way and the lows the other. Most crossovers also let you turn the tweeter down a few dB if it\'s too bright in your car.</string>
+    <string name="soundstage_3_title">The extra work</string>
+    <string name="soundstage_3_body">A coaxial swap is a door panel, a few screws and a plug, about an hour per pair with the right adapter. A component set adds a tweeter to mount, sometimes a hole to drill, a crossover to tuck inside the door or under the dash, and wire run between them. Plan on an afternoon. If your car already has tweeters in the dash corners or by the mirrors, the new ones can usually go right there.</string>
+    <string name="soundstage_4_title">Front first</string>
+    <string name="soundstage_4_body">Put the money up front. Rear speakers pull the sound behind you, so keep them low on the fader. A component set in front with coaxials, or even the factory speakers, in back is a common build.</string>
+    <string-array name="soundstage_takeaway">
+        <item>The tweeter\'s height sets where the music seems to be.</item>
+        <item>Coaxials are the easy swap. Component sets put the band on the dash and take an afternoon to fit.</item>
+        <item>Spend up front, and keep the rear speakers low.</item>
+    </string-array>
+
+    <!-- Do you need an amp? -->
+    <string name="power_hook">What your head unit really puts out, and when an amp is worth it.</string>
+    <string name="power_lead">Every head unit has a small amp built in, and for a lot of people it\'s enough. The trick is knowing what it can really do, because the number on the box isn\'t it.</string>
+    <string name="power_1_title">The real number</string>
+    <string name="power_1_body">The box says 50 W × 4. That\'s a peak figure. The steady output, listed as RMS or CTA-2006 power, is usually 14 to 22 W per channel, and most head units in this app are rated 14 W. That\'s the number to plan around.</string>
+    <string name="power_2_title">When the head unit is enough</string>
+    <string name="power_2_body">If the music is mostly in the background, or you turn it up but not all the way, 15 W into a sensitive speaker is plenty. Look for speakers rated 90 dB or more. You skip the power wire, the fuse and the ground, and the install stays simple.</string>
+    <string name="power_3_title">When an amp earns its spot</string>
+    <string name="power_3_body">Get an amp if you listen loud, run component speakers or plan to add a sub. Near the top of the dial a head unit runs out of clean power and starts to clip. Clipping cuts the tops off the sound wave, which sounds harsh and is hard on tweeters. A 75 W amp channel has five times the power of a 15 W head unit, about 7 dB more room before anything clips.</string>
+    <string name="power_4_title">What an amp install adds</string>
+    <string name="power_4_body">A power wire from the battery through the firewall, a fuse within 18 inches of the battery, a short ground to bare metal, a turn-on wire and RCA cables from the head unit. A wiring kit has most of it. The power check in your build makes sure your car can keep up.</string>
+    <string-array name="power_takeaway">
+        <item>A head unit makes about 14 to 22 W per channel, whatever the box says.</item>
+        <item>For background and everyday volume, that\'s enough with 90 dB speakers.</item>
+        <item>Get an amp if you listen loud, run components or plan a sub.</item>
+    </string-array>
+
+    <!-- How loud from one watt -->
+    <string name="sensitivity_hook">The spec that matters most when you\'re not adding an amp.</string>
+    <string name="sensitivity_lead">Sensitivity tells you how loud a speaker plays from 1 watt, measured 1 meter away. Two speakers on the same power can sound very different, and this number is why.</string>
+    <string name="sensitivity_1_title">Every 3 dB counts</string>
+    <string name="sensitivity_1_body">3 dB more sensitivity is like doubling your power. A 91 dB speaker on 1 W plays as loud as an 88 dB speaker on 2 W, or an 85 dB speaker on 4 W. On a 15 W head unit, that\'s the difference between enough and not enough.</string>
+    <string name="sensitivity_2_title">What to look for</string>
+    <string name="sensitivity_2_body">On head unit power, 90 dB or more is easy to drive, 87 to 90 dB is fine at everyday volume, and under 87 dB really wants an amp. That\'s how this app ranks speakers when you skip the amp. With an amp, sensitivity matters less, because you have power to spare.</string>
+    <string name="sensitivity_3_title">Read the fine print</string>
+    <string name="sensitivity_3_body">Some spec sheets measure at 2.83 volts instead of 1 watt. Into a 4 ohm speaker that\'s 2 watts, which adds 3 dB to the number, so knock 3 dB off before you compare. This app does that for you when it ranks speakers. And a higher RMS rating doesn\'t make a speaker louder. It only means it can take more power.</string>
+    <string-array name="sensitivity_takeaway">
+        <item>Sensitivity is how loud a speaker plays from 1 W.</item>
+        <item>Every 3 dB is like doubling the power.</item>
+        <item>No amp? Shop for 90 dB and up.</item>
+    </string-array>
+
+    <!-- RMS vs peak watts -->
+    <string name="rms_hook">Which power number to trust, and how to match an amp to what it drives.</string>
+    <string name="rms_lead">Most car audio gear lists two power numbers. One is what it can do all day. The other is what looks good on the box.</string>
+    <string name="rms_1_title">Plan around RMS</string>
+    <string name="rms_1_body">RMS is steady power: what an amp can put out, or a speaker can take, for hours. Peak is a split-second burst, usually twice the RMS or more. A sub sold as 1,200 W is often a 600 W RMS sub. Amps rated to CTA-2006 are all measured the same way, so their numbers compare fairly.</string>
+    <string name="rms_2_title">Matching an amp</string>
+    <string name="rms_2_body">Aim for an amp that gives each speaker or sub 75 to 150 percent of its RMS rating, at the load you\'ll wire it to. That\'s the range this app marks as a great match. A little extra power is safer than too little, because a weak amp gets turned up until it clips.</string>
+    <string name="rms_3_title">Gain isn\'t a volume knob</string>
+    <string name="rms_3_body">The gain matches the amp to your head unit\'s signal. Set it too high and the amp clips long before the volume is maxed. A simple way to set it: head unit at about three quarters, raise the gain until the sound just starts to get rough, then back it off a little.</string>
+    <string-array name="rms_takeaway">
+        <item>Compare RMS to RMS. Ignore peak.</item>
+        <item>Give each speaker or sub 75 to 150 percent of its RMS.</item>
+        <item>Gain sets the match, not the volume.</item>
+    </string-array>
+
+    <!-- The Big 3 and your alternator -->
+    <string name="big3_hook">What to upgrade when your amps want more current than your car makes.</string>
+    <string name="big3_lead">An amp turns your car\'s current into music. Add enough of them and the charging system becomes the weak spot: lights that dim on bass hits, a tired battery, an amp that cuts out at the loudest part.</string>
+    <string name="big3_1_title">How much an amp pulls</string>
+    <string name="big3_1_body">A rough rule: divide the RMS watts by about 11 for a class D amp, or about 8 for class A/B. So a 1,000 W class D sub amp can pull about 90 A at full power. Music averages well below that, but the peaks are what dim your lights.</string>
+    <string name="big3_2_title">The Big 3</string>
+    <string name="big3_2_body">The factory cables that connect the alternator, battery, engine and body are sized for a stock car. The Big 3 replaces three of them with heavy wire, at least as thick as your amp\'s power wire: alternator positive to battery positive, battery negative to the chassis, and the engine block to the chassis. With a kit, it\'s an afternoon with hand tools.</string>
+    <string name="big3_3_title">When the Big 3 isn\'t enough</string>
+    <string name="big3_3_body">Once your amps can pull more than your alternator makes, the battery drains every time you turn it up. A high-output alternator is the real fix. An AGM battery handles quick drains better than a standard one. A capacitor won\'t make up for a weak charging system.</string>
+    <string-array name="big3_takeaway">
+        <item>RMS watts ÷ 11 is a fair guess at a class D amp\'s full-power draw.</item>
+        <item>Do the Big 3 once your amps can pull more than half your alternator\'s rating.</item>
+        <item>If they can pull more than all of it, plan on a high-output alternator.</item>
+    </string-array>
+
+    <!-- Sealed or ported? -->
+    <string name="boxes_hook">Tight and accurate, or louder and deeper. How the box shapes your bass.</string>
+    <string name="boxes_lead">The same sub sounds different in different boxes. A sealed box is airtight. A ported box has a vent, tuned so the air inside adds to what the sub puts out.</string>
+    <string name="boxes_1_title">Sealed: tight and small</string>
+    <string name="boxes_1_body">A sealed box gives punchy, accurate bass that keeps up with fast kick drums. It\'s smaller, about 1 to 1.25 cubic feet for most 12-inch subs, so you keep more of your trunk. The catch is it needs more power to get as loud.</string>
+    <string name="boxes_2_title">Ported: louder and bigger</string>
+    <string name="boxes_2_body">The port is tuned to a low note, usually somewhere from 30 to 40 Hz. Around that note the box can play about 3 dB louder, like doubling your amp power. It takes more room, often 1.5 to 2 cubic feet per 12-inch sub. Below the tuning the sub loses control, so set the amp\'s subsonic filter a few hertz under it.</string>
+    <string name="boxes_3_title">Match the box to the sub</string>
+    <string name="boxes_3_body">Every sub\'s spec sheet lists the box size it wants. Too small and the bass gets thin. Too big and it gets loose and easy to overdrive. When you pick a box in your build, this app checks it against your sub\'s numbers.</string>
+    <string-array name="boxes_takeaway">
+        <item>Sealed: tighter, smaller, needs more power.</item>
+        <item>Ported: louder near its tuning, takes more trunk.</item>
+        <item>Either way, match the box size your sub asks for.</item>
+    </string-array>
+</resources>

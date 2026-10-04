@@ -20,6 +20,7 @@
     <string name="spec_rms_power">RMS power</string>
     <string name="spec_impedance">Impedance</string>
     <string name="spec_sensitivity">Sensitivity</string>
+    <string name="spec_sensitivity_at_volts">%1$s dB at %2$s V</string>
     <string name="spec_mounting_depth">Mounting depth</string>
     <string name="spec_voice_coil">Voice coil</string>
     <string name="spec_sealed_box">Sealed box</string>

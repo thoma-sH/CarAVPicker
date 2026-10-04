@@ -64,6 +64,17 @@ class PartFilterTest {
     }
 
     @Test
+    fun everyBrandGetsAChipInAlphabeticalOrder() {
+        val speaker = SpeakerSpecs(SpeakerSize.SixHalf, SpeakerKind.Component, rmsWatts = 80, ohms = 4.0, sensitivityDb = 91.0)
+        val speakers = listOf(
+            part("Morel", "Maximo Ultra 602 MKII", speaker),
+            part("Focal", "PS 165 F3E", speaker),
+            part("JBL", "Club 6520", speaker),
+        )
+        assertEquals(listOf("Focal", "JBL", "Morel"), filterOptions(speakers).brands)
+    }
+
+    @Test
     fun ampSizesReadMonoFirst() {
         val amps = listOf(part("A", "Four", amp(4)), part("B", "Mono", amp(1)), part("C", "Two", amp(2)))
         assertEquals(listOf("Mono", "2 ch", "4 ch"), filterOptions(amps).sizes)

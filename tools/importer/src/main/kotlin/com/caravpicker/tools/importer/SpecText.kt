@@ -181,7 +181,11 @@ fun classField(value: String?): AmpClass? = when {
 fun ampClassInModel(model: String): AmpClass? =
     Regex("""\d(D|AB)\b""").find(model)?.let { if (it.groupValues[1] == "D") AmpClass.D else AmpClass.AB }
 
-/** "2-Way Coaxial Speakers" → Coaxial. Tweeters, horns and drivers aren't listed, so they give null. */
+/**
+ * "2-Way Coaxial Speakers" → Coaxial. A "two-way car speaker" that doesn't say component is one
+ * speaker with its tweeter built in, so it counts as coaxial too. Tweeters, horns and drivers
+ * aren't listed, so they give null.
+ */
 fun speakerKind(text: String?): SpeakerKind? {
     if (text == null) return null
     val speakerWords = Regex("""coax|speaker system|component (?:speaker|set)|mid[- ]?(?:range|bass)|loudspeaker""", IGNORE_CASE)
@@ -190,6 +194,7 @@ fun speakerKind(text: String?): SpeakerKind? {
         Regex("""coax""", IGNORE_CASE).containsMatchIn(text) -> SpeakerKind.Coaxial
         Regex("""component""", IGNORE_CASE).containsMatchIn(text) -> SpeakerKind.Component
         Regex("""mid[- ]?(?:range|bass)""", IGNORE_CASE).containsMatchIn(text) -> SpeakerKind.Midrange
+        Regex("""\b(?:2|two|3|three)[- ]way\b""", IGNORE_CASE).containsMatchIn(text) -> SpeakerKind.Coaxial
         else -> null
     }
 }

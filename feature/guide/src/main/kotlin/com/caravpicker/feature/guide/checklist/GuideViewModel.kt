@@ -10,8 +10,10 @@ import com.caravpicker.core.domain.CatalogRepository
 import com.caravpicker.core.domain.DEFAULT_ALTERNATOR_AMPS
 import com.caravpicker.core.domain.Fit
 import com.caravpicker.core.domain.Match
+import com.caravpicker.core.domain.PowerSource
 import com.caravpicker.core.domain.PowerVerdict
 import com.caravpicker.core.domain.Product
+import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SystemGoal
 import com.caravpicker.core.domain.matchForStep
 import com.caravpicker.core.domain.pickedProducts
@@ -37,6 +39,9 @@ sealed interface GuideUiState {
 
     data class Ready(
         val goal: SystemGoal,
+        /** The walkthrough's answers, null when it was skipped. */
+        val speakerKind: SpeakerKind?,
+        val powerSource: PowerSource?,
         val steps: List<StepRow>,
         val nextStep: BuildStep?,
         val started: Boolean,
@@ -55,6 +60,7 @@ data class StepRow(
     val product: Product?,
     val quantity: Int,
     val match: Match?,
+    val optional: Boolean,
 )
 
 enum class StepStatus { Done, Next, Upcoming, Skipped }
@@ -78,6 +84,7 @@ private fun guideState(build: Build, catalog: Catalog): GuideUiState.Ready {
             product = product,
             quantity = build.quantityOf(step),
             match = product?.let { matchForStep(step, it.specs, build, pickedSpecs) },
+            optional = build.canSkip(step),
         )
     }
     val big3Kit = catalog.products.find { it.id == build.big3KitId }
@@ -85,6 +92,8 @@ private fun guideState(build: Build, catalog: Catalog): GuideUiState.Ready {
     val alternatorAmps = build.alternatorAmps ?: DEFAULT_ALTERNATOR_AMPS
     return GuideUiState.Ready(
         goal = build.goal,
+        speakerKind = build.speakerKind,
+        powerSource = build.powerSource,
         steps = rows,
         nextStep = build.nextStep,
         started = build.picks.isNotEmpty() || build.skipped.isNotEmpty(),

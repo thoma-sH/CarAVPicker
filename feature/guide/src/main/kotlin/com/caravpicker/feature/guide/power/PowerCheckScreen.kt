@@ -48,10 +48,14 @@ import com.caravpicker.core.domain.PowerAdvice
 import com.caravpicker.core.domain.PowerVerdict
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.ui.BackButton
+import com.caravpicker.core.ui.LearnTopic
 import com.caravpicker.core.ui.PartImage
 import com.caravpicker.core.ui.PriceText
+import com.caravpicker.core.ui.ReadMoreLink
 import com.caravpicker.core.ui.SectionHeader
+import com.caravpicker.core.ui.art.Big3Art
 import com.caravpicker.core.ui.summary
+import com.caravpicker.core.ui.title
 import com.caravpicker.feature.guide.R
 import com.caravpicker.feature.guide.color
 import com.caravpicker.core.ui.R as UiR
@@ -67,6 +71,7 @@ fun PowerCheckScreen(
     onAlternator: (Int?) -> Unit,
     onToggleKit: (String) -> Unit,
     onOpenPart: (String) -> Unit,
+    onLearn: (LearnTopic) -> Unit,
     onDone: () -> Unit,
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
@@ -136,7 +141,7 @@ fun PowerCheckScreen(
                 }
                 uiState.advice.forEach { advice ->
                     when (advice) {
-                        PowerAdvice.Big3 -> Big3Card(uiState, onToggleKit, onOpenPart)
+                        PowerAdvice.Big3 -> Big3Card(uiState, onToggleKit, onOpenPart, onLearn)
                         PowerAdvice.Alternator -> AdviceCard(
                             title = stringResource(R.string.advice_alternator),
                             body = stringResource(R.string.advice_alternator_body),
@@ -242,13 +247,18 @@ private fun Verdict(state: PowerCheckUiState.Ready) {
 }
 
 @Composable
-private fun Big3Card(state: PowerCheckUiState.Ready, onToggleKit: (String) -> Unit, onOpenPart: (String) -> Unit) {
+private fun Big3Card(
+    state: PowerCheckUiState.Ready,
+    onToggleKit: (String) -> Unit,
+    onOpenPart: (String) -> Unit,
+    onLearn: (LearnTopic) -> Unit,
+) {
     AdviceCard(
         title = stringResource(R.string.advice_big3),
         body = stringResource(R.string.advice_big3_body),
         badge = stringResource(R.string.advice_big3_strong).takeIf { state.verdict != PowerVerdict.Fine },
     ) {
-        Big3Diagram(
+        Big3Art(
             Modifier
                 .padding(top = 12.dp)
                 .fillMaxWidth()
@@ -272,6 +282,11 @@ private fun Big3Card(state: PowerCheckUiState.Ready, onToggleKit: (String) -> Un
                 Text(stringResource(cable), style = MaterialTheme.typography.bodyMedium)
             }
         }
+        ReadMoreLink(
+            text = LearnTopic.Big3.title(),
+            onClick = { onLearn(LearnTopic.Big3) },
+            modifier = Modifier.padding(top = 4.dp),
+        )
         Text(
             text = stringResource(R.string.big3_kits).uppercase(),
             modifier = Modifier.padding(top = 16.dp, bottom = 4.dp),
