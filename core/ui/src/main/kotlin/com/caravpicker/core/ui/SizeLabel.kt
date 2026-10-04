@@ -7,12 +7,14 @@ import com.caravpicker.core.domain.HeadUnitSpecs
 import com.caravpicker.core.domain.PartSpecs
 import com.caravpicker.core.domain.SpeakerSpecs
 import com.caravpicker.core.domain.SubwooferSpecs
+import com.caravpicker.core.domain.TweeterSpecs
 import com.caravpicker.core.domain.WiringKitSpecs
 
 /** The size people shop a part by: 12", 6x9", Mono, 4 ch, Double-DIN or 1/0 AWG. */
 fun PartSpecs.sizeLabel(): String = when (this) {
     is HeadUnitSpecs -> dinSize.label()
     is SpeakerSpecs -> size.label
+    is TweeterSpecs -> "${sizeInches.trimmed()}\""
     is SubwooferSpecs -> "$sizeInches\""
     is AmplifierSpecs -> channelLabel()
     is EnclosureSpecs -> "$subSizeInches\""
@@ -24,6 +26,7 @@ fun PartSpecs.sizeLabel(): String = when (this) {
 internal fun PartSpecs.sizeOrder(): Int = when (this) {
     is HeadUnitSpecs -> dinSize.ordinal
     is SpeakerSpecs -> size.ordinal
+    is TweeterSpecs -> (sizeInches * 100).toInt()
     is SubwooferSpecs -> sizeInches
     is AmplifierSpecs -> channels
     is EnclosureSpecs -> subSizeInches

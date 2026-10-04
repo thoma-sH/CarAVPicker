@@ -9,11 +9,12 @@ import androidx.compose.ui.res.stringResource
  * Kept because it's part of a navigation route.
  */
 @Keep
-enum class LearnTopic { Soundstage, Power, Sensitivity, RmsVsPeak, Big3, Boxes }
+enum class LearnTopic { SqVsSpl, Soundstage, Power, Sensitivity, RmsVsPeak, Big3, Boxes }
 
 @Composable
 fun LearnTopic.title(): String = stringResource(
     when (this) {
+        LearnTopic.SqVsSpl -> R.string.topic_sq_vs_spl
         LearnTopic.Soundstage -> R.string.topic_soundstage
         LearnTopic.Power -> R.string.topic_power
         LearnTopic.Sensitivity -> R.string.topic_sensitivity

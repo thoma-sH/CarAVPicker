@@ -9,9 +9,6 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.geometry.CornerRadius
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.res.stringResource
@@ -53,20 +50,7 @@ fun SensitivityArt(modifier: Modifier = Modifier) {
 
 private fun DrawScope.meter(ink: Ink, measurer: TextMeasurer, centerX: Float, db: Double, bounce: Float) {
     val lit = (litFor(db) + bounce).roundToInt().coerceIn(0, SEGMENTS)
-    val top = 0.15f
-    val bottom = 0.64f
-    val gap = 2.dp.toPx()
-    val segmentHeight = ((bottom - top) * size.height - gap * (SEGMENTS - 1)) / SEGMENTS
-    val width = 0.16f * size.width
-    repeat(SEGMENTS) { index ->
-        val y = bottom * size.height - (index + 1) * segmentHeight - index * gap
-        val color = when {
-            index >= lit -> ink.faint
-            index >= SEGMENTS - 2 -> ink.warn
-            else -> ink.accent
-        }
-        drawRoundRect(color, Offset(centerX * size.width - width / 2, y), Size(width, segmentHeight), CornerRadius(2.dp.toPx()))
-    }
+    levelLights(ink, centerX, top = 0.15f, bottom = 0.64f, lit = lit, segments = SEGMENTS)
     val speaker = at(centerX, 0.77f)
     drawCircle(ink.line, 0.085f * size.height, speaker, style = Stroke(2.dp.toPx()))
     drawCircle(ink.mid, 0.045f * size.height, speaker, style = Stroke(1.5.dp.toPx()))

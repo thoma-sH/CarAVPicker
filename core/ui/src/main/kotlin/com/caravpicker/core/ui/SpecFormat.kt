@@ -10,6 +10,7 @@ import com.caravpicker.core.domain.HeadUnitSpecs
 import com.caravpicker.core.domain.PartSpecs
 import com.caravpicker.core.domain.SpeakerSpecs
 import com.caravpicker.core.domain.SubwooferSpecs
+import com.caravpicker.core.domain.TweeterSpecs
 import com.caravpicker.core.domain.WireMaterial
 import com.caravpicker.core.domain.WiringKitSpecs
 
@@ -21,6 +22,12 @@ fun PartSpecs.summary(): String = when (this) {
 
     is SpeakerSpecs -> listOf(
         "${size.label} ${kind.name.lowercase()}",
+        "$rmsWatts W RMS",
+        ohms.ohmsLabel(),
+    ).joinToString(SEPARATOR)
+
+    is TweeterSpecs -> listOf(
+        "${sizeInches.trimmed()}\" ${kind.name.lowercase()}",
         "$rmsWatts W RMS",
         ohms.ohmsLabel(),
     ).joinToString(SEPARATOR)

@@ -40,12 +40,22 @@ fun SoundstageArt(kind: SpeakerKind, modifier: Modifier = Modifier) {
     val measurer = rememberTextMeasurer()
     val stageLabel = stringResource(R.string.art_stage)
     val description = stringResource(
-        if (kind == SpeakerKind.Component) R.string.art_soundstage_component else R.string.art_soundstage_coaxial,
+        when (kind) {
+            SpeakerKind.Coaxial -> R.string.art_soundstage_coaxial
+            SpeakerKind.Component -> R.string.art_soundstage_component
+            SpeakerKind.Midrange -> R.string.art_soundstage_pro
+        },
     )
     val raised by animateFloatAsState(
-        targetValue = if (kind == SpeakerKind.Component) 1f else 0f,
+        targetValue = if (kind == SpeakerKind.Coaxial) 0f else 1f,
         animationSpec = spring(dampingRatio = 0.72f, stiffness = 90f),
         label = "raised",
+    )
+    // Pro audio: a bigger mid, a horn tweeter on the dash, and a lot more coming out of both.
+    val pro by animateFloatAsState(
+        targetValue = if (kind == SpeakerKind.Midrange) 1f else 0f,
+        animationSpec = spring(dampingRatio = 0.72f, stiffness = 90f),
+        label = "pro",
     )
     val pulse by rememberInfiniteTransition(label = "sound").animateFloat(
         initialValue = 0f,
@@ -86,20 +96,21 @@ fun SoundstageArt(kind: SpeakerKind, modifier: Modifier = Modifier) {
 
         // The woofer, low in the door.
         val woofer = at(0.63f, 0.70f)
-        val wooferRadius = 0.095f * h
+        val wooferRadius = (0.095f + 0.025f * pro) * h
         drawCircle(ink.line, wooferRadius, woofer, style = round)
         drawCircle(ink.mid, wooferRadius * 0.6f, woofer, style = Stroke(stroke * 0.75f))
 
         // A component set adds a crossover and wiring, and moves the tweeter up by the glass.
         val tweeter = lerp(woofer, at(0.675f, 0.34f), raised)
-        if (raised > 0.01f) {
+        val crossoverShown = raised * (1f - pro)
+        if (crossoverShown > 0.01f) {
             val crossover = at(0.80f, 0.74f)
             val wire = Stroke(1.5.dp.toPx(), cap = StrokeCap.Round, pathEffect = dashes())
-            drawLine(ink.mid.copy(alpha = raised), tweeter, crossover, wire.width, StrokeCap.Round, wire.pathEffect)
-            drawLine(ink.mid.copy(alpha = raised), crossover, woofer, wire.width, StrokeCap.Round, wire.pathEffect)
+            drawLine(ink.mid.copy(alpha = crossoverShown), tweeter, crossover, wire.width, StrokeCap.Round, wire.pathEffect)
+            drawLine(ink.mid.copy(alpha = crossoverShown), crossover, woofer, wire.width, StrokeCap.Round, wire.pathEffect)
             val box = Size(0.07f * size.width, 0.08f * h)
             drawRoundRect(
-                ink.line.copy(alpha = raised), crossover - Offset(box.width / 2, box.height / 2), box,
+                ink.line.copy(alpha = crossoverShown), crossover - Offset(box.width / 2, box.height / 2), box,
                 CornerRadius(3.dp.toPx()), style = round,
             )
         }
@@ -110,17 +121,19 @@ fun SoundstageArt(kind: SpeakerKind, modifier: Modifier = Modifier) {
         repeat(3) { ring ->
             val progress = (pulse + ring / 3f) % 1f
             val radius = 0.05f * h + progress * reach
+            val spread = 22f + 10f * pro
             drawArc(
                 color = ink.accent.copy(alpha = (1f - progress) * 0.85f),
-                startAngle = heading - 22f,
-                sweepAngle = 44f,
+                startAngle = heading - spread,
+                sweepAngle = spread * 2,
                 useCenter = false,
                 topLeft = tweeter - Offset(radius, radius),
                 size = Size(radius * 2, radius * 2),
-                style = Stroke(stroke, cap = StrokeCap.Round),
+                style = Stroke(stroke * (1f + 0.6f * pro), cap = StrokeCap.Round),
             )
         }
         drawCircle(ink.accent, 0.03f * h, tweeter)
+        if (pro > 0.01f) drawCircle(ink.accent.copy(alpha = pro), 0.055f * h, tweeter, style = Stroke(stroke))
 
         // The key, under the floor line.
         val key = at(0.03f, 0.945f)
