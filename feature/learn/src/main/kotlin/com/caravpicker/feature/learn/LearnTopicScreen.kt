@@ -34,7 +34,6 @@ import androidx.compose.ui.res.stringArrayResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.caravpicker.core.domain.PowerSource
 import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.ui.ArtPanel
 import com.caravpicker.core.ui.BackButton
@@ -44,6 +43,8 @@ import com.caravpicker.core.ui.Eyebrow
 import com.caravpicker.core.ui.LearnTopic
 import com.caravpicker.core.ui.Lead
 import com.caravpicker.core.ui.Takeaway
+import com.caravpicker.core.ui.art.Focus
+import com.caravpicker.core.ui.art.PowerSource
 import com.caravpicker.core.ui.theme.CarAVTheme
 import com.caravpicker.core.ui.title
 import com.caravpicker.core.ui.R as UiR
@@ -62,6 +63,7 @@ fun LearnTopicScreen(
     // Coaxial and head unit first, so tapping the other one shows what changes.
     var kind by rememberSaveable { mutableStateOf(SpeakerKind.Coaxial) }
     var power by rememberSaveable { mutableStateOf(PowerSource.HeadUnit) }
+    var focus by rememberSaveable { mutableStateOf(Focus.Sq) }
 
     Scaffold(
         modifier = modifier,
@@ -80,8 +82,13 @@ fun LearnTopicScreen(
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             Column(Modifier.readable().padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 32.dp)) {
-                Hero(scroll) { TopicArt(topic, it, kind, power) }
+                Hero(scroll) { TopicArt(topic, it, kind, power, focus) }
                 when (topic) {
+                    LearnTopic.SqVsSpl -> TryIt(
+                        options = listOf(Focus.Sq to R.string.sq, Focus.Balanced to R.string.both, Focus.Spl to R.string.spl),
+                        selected = focus,
+                        onSelect = { focus = it },
+                    )
                     LearnTopic.Soundstage -> TryIt(
                         options = listOf(SpeakerKind.Coaxial to R.string.coaxial, SpeakerKind.Component to R.string.component),
                         selected = kind,

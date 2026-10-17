@@ -21,8 +21,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextMeasurer
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
-import com.caravpicker.core.domain.Loudness
-import com.caravpicker.core.domain.PowerSource
 import com.caravpicker.core.ui.R
 import kotlin.math.PI
 import kotlin.math.abs
@@ -32,13 +30,16 @@ import kotlin.math.sin
 private const val AMP_LIMIT = 0.9f
 private const val HEAD_UNIT_LIMIT = 0.45f
 
+enum class PowerSource { HeadUnit, Amplifier }
+
 /**
  * A few seconds of music between two power limits: the head unit's, and an amp's well above it.
  * Where a peak needs more than the power source can make, it gets cut flat and turns red, and
- * the part it lost shows faintly above. That's clipping.
+ * the part it lost shows faintly above. That's clipping. The music is played loud, since that's
+ * when a head unit runs out.
  */
 @Composable
-fun HeadroomArt(power: PowerSource, loudness: Loudness, modifier: Modifier = Modifier) {
+fun HeadroomArt(power: PowerSource, modifier: Modifier = Modifier) {
     val ink = rememberInk()
     val measurer = rememberTextMeasurer()
     val ampLabel = stringResource(R.string.art_amp)
@@ -49,24 +50,14 @@ fun HeadroomArt(power: PowerSource, loudness: Loudness, modifier: Modifier = Mod
         animationSpec = spring(dampingRatio = 0.8f, stiffness = 110f),
         label = "ceiling",
     )
-    val level by animateFloatAsState(
-        targetValue = when (loudness) {
-            Loudness.Background -> 0.3f
-            Loudness.TurnedUp -> 0.5f
-            Loudness.Loud -> 1f
-        },
-        animationSpec = spring(dampingRatio = 0.8f, stiffness = 110f),
-        label = "level",
-    )
     val scroll by rememberInfiniteTransition(label = "music").animateFloat(
         initialValue = 0f,
         targetValue = 1f,
         animationSpec = infiniteRepeatable(tween(9000, easing = LinearEasing)),
         label = "scroll",
     )
-    // Only loud listening outruns a head unit; everything else fits under its limit.
     val description = stringResource(
-        if (power == PowerSource.HeadUnit && loudness == Loudness.Loud) R.string.art_headroom_clipping else R.string.art_headroom_clean,
+        if (power == PowerSource.HeadUnit) R.string.art_headroom_clipping else R.string.art_headroom_clean,
     )
 
     Canvas(modifier.described(description)) {
@@ -88,7 +79,7 @@ fun HeadroomArt(power: PowerSource, loudness: Loudness, modifier: Modifier = Mod
         val step = 1.5.dp.toPx()
         var x = left
         while (x <= size.width) {
-            val wanted = music((x - left) / (size.width - left) + scroll) * level
+            val wanted = music((x - left) / (size.width - left) + scroll)
             val point = Offset(x, middle - wanted.coerceIn(-ceiling, ceiling) * reach)
             if (previous == null) wave.moveTo(point.x, point.y) else wave.lineTo(point.x, point.y)
             if (abs(wanted) > ceiling) {

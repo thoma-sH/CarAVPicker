@@ -4,15 +4,16 @@ import androidx.annotation.ArrayRes
 import androidx.annotation.StringRes
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import com.caravpicker.core.domain.Loudness
-import com.caravpicker.core.domain.PowerSource
 import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.ui.LearnTopic
 import com.caravpicker.core.ui.art.Big3Art
 import com.caravpicker.core.ui.art.BoxArt
 import com.caravpicker.core.ui.art.ComponentKitArt
+import com.caravpicker.core.ui.art.Focus
+import com.caravpicker.core.ui.art.FocusArt
 import com.caravpicker.core.ui.art.HeadroomArt
 import com.caravpicker.core.ui.art.PowerBarsArt
+import com.caravpicker.core.ui.art.PowerSource
 import com.caravpicker.core.ui.art.SensitivityArt
 import com.caravpicker.core.ui.art.SoundstageArt
 
@@ -34,6 +35,18 @@ internal class Passage(
 )
 
 internal fun LearnTopic.page(): TopicPage = when (this) {
+    LearnTopic.SqVsSpl -> TopicPage(
+        section = R.string.section_your_build,
+        hook = R.string.sq_hook,
+        lead = R.string.sq_lead,
+        passages = listOf(
+            Passage(R.string.sq_1_title, R.string.sq_1_body),
+            Passage(R.string.sq_2_title, R.string.sq_2_body),
+            Passage(R.string.sq_3_title, R.string.sq_3_body),
+        ),
+        takeaway = R.array.sq_takeaway,
+        related = listOf(LearnTopic.Soundstage, LearnTopic.Big3),
+    )
     LearnTopic.Soundstage -> TopicPage(
         section = R.string.section_speakers,
         hook = R.string.soundstage_hook,
@@ -111,7 +124,7 @@ internal fun LearnTopic.page(): TopicPage = when (this) {
 }
 
 /**
- * The topic's drawing. [kind] and [power] are for the two pages you can play with; the
+ * The topic's drawing. [kind], [power] and [focus] are for the pages you can play with; the
  * defaults show each one in its most telling state.
  */
 @Composable
@@ -120,10 +133,12 @@ internal fun TopicArt(
     modifier: Modifier = Modifier,
     kind: SpeakerKind = SpeakerKind.Component,
     power: PowerSource = PowerSource.HeadUnit,
+    focus: Focus = Focus.Balanced,
 ) {
     when (topic) {
+        LearnTopic.SqVsSpl -> FocusArt(focus, modifier)
         LearnTopic.Soundstage -> SoundstageArt(kind, modifier)
-        LearnTopic.Power -> HeadroomArt(power, Loudness.Loud, modifier)
+        LearnTopic.Power -> HeadroomArt(power, modifier)
         LearnTopic.Sensitivity -> SensitivityArt(modifier)
         LearnTopic.RmsVsPeak -> PowerBarsArt(modifier)
         LearnTopic.Big3 -> Big3Art(modifier)
