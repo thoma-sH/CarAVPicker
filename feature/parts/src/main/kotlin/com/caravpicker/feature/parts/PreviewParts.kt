@@ -4,6 +4,7 @@ import com.caravpicker.core.domain.AmpClass
 import com.caravpicker.core.domain.AmplifierSpecs
 import com.caravpicker.core.domain.PowerRating
 import com.caravpicker.core.domain.Product
+import com.caravpicker.core.domain.StoreRating
 import com.caravpicker.core.domain.SubwooferSpecs
 
 internal object PreviewParts {
@@ -13,6 +14,7 @@ internal object PreviewParts {
         model = "EVL-12 D2",
         priceCents = 22099,
         sourceUrl = "https://www.skaraudio.com/products/evl-12-inch-car-subwoofer",
+        rating = StoreRating(4.8, 262),
         specs = SubwooferSpecs(
             sizeInches = 12,
             rmsWatts = 1250,

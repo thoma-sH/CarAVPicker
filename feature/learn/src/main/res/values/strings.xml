@@ -1,11 +1,12 @@
 <resources>
     <string name="learn_label">Learn</string>
     <string name="learn_title">The short course</string>
-    <string name="learn_lead">Six quick reads on the choices that change how your car sounds, in plain words. About two minutes each.</string>
+    <string name="learn_lead">Seven quick reads on the choices that change how your car sounds, in plain words. About two minutes each.</string>
     <string name="keep_reading">Keep reading</string>
     <string name="try_it">Try it</string>
     <string name="topic_number">%1$02d · %2$s</string>
 
+    <string name="section_your_build">Your build</string>
     <string name="section_speakers">Speakers</string>
     <string name="section_power">Power</string>
     <string name="section_electrical">Electrical</string>
@@ -15,6 +16,24 @@
     <string name="component">Component</string>
     <string name="head_unit">Head unit</string>
     <string name="amp">Amp</string>
+    <string name="sq">SQ</string>
+    <string name="both">Both</string>
+    <string name="spl">SPL</string>
+
+    <!-- SQ or SPL? -->
+    <string name="sq_hook">Clean and accurate, or as loud as it gets, and what each one asks of your car.</string>
+    <string name="sq_lead">Car audio splits into two camps. SQ builds chase accuracy: the band on the dash and every note in its place. SPL builds chase output, measured in decibels at competitions. Most daily systems sit somewhere in between.</string>
+    <string name="sq_1_title">What an SQ build looks like</string>
+    <string name="sq_1_body">A component set up front with the tweeters high, an amp with clean power to spare, and a sealed box for tight bass. The money goes into tuning as much as gear: crossover points, levels and, later, a DSP that delays each speaker so the sound reaches your ears at the same time.</string>
+    <string name="sq_2_title">What an SPL build looks like</string>
+    <string name="sq_2_body">Pro audio mids rated 100 to 500 W each, horn or bullet tweeters that make 100 dB or more from one watt, big ported boxes and a lot of amplifier power. The electrical side grows with it: the Big 3, a high-output alternator and often a second battery.</string>
+    <string name="sq_3_title">Most systems sit in between</string>
+    <string name="sq_3_body">A daily system often pairs a component set up front with one or two subs in a ported box. It plays clean at normal volume and still hits hard when you turn it up.</string>
+    <string-array name="sq_takeaway">
+        <item>SQ is about accuracy. SPL is about output.</item>
+        <item>SQ leans on component sets, tuning and sealed boxes.</item>
+        <item>SPL leans on pro audio mids, horns, ported boxes and a strong electrical system.</item>
+    </string-array>
 
     <!-- Where the music comes from -->
     <string name="soundstage_hook">Coaxial or component, and why it comes down to where the tweeter sits.</string>
@@ -43,7 +62,7 @@
     <string name="power_3_title">When an amp earns its spot</string>
     <string name="power_3_body">Get an amp if you listen loud, run component speakers or plan to add a sub. Near the top of the dial a head unit runs out of clean power and starts to clip. Clipping cuts the tops off the sound wave, which sounds harsh and is hard on tweeters. A 75 W amp channel has five times the power of a 15 W head unit, about 7 dB more room before anything clips.</string>
     <string name="power_4_title">What an amp install adds</string>
-    <string name="power_4_body">A power wire from the battery through the firewall, a fuse within 18 inches of the battery, a short ground to bare metal, a turn-on wire and RCA cables from the head unit. A wiring kit has most of it. The power check in your build makes sure your car can keep up.</string>
+    <string name="power_4_body">A power wire from the battery through the firewall, a fuse within 18 inches of the battery, a short ground to bare metal, a turn-on wire and RCA cables from the head unit. A wiring kit has most of it. Match the kit\'s wire size and fuse to what your amps draw.</string>
     <string-array name="power_takeaway">
         <item>A head unit makes about 14 to 22 W per channel, whatever the box says.</item>
         <item>For background and everyday volume, that\'s enough with 90 dB speakers.</item>
@@ -56,9 +75,9 @@
     <string name="sensitivity_1_title">Every 3 dB counts</string>
     <string name="sensitivity_1_body">3 dB more sensitivity is like doubling your power. A 91 dB speaker on 1 W plays as loud as an 88 dB speaker on 2 W, or an 85 dB speaker on 4 W. On a 15 W head unit, that\'s the difference between enough and not enough.</string>
     <string name="sensitivity_2_title">What to look for</string>
-    <string name="sensitivity_2_body">On head unit power, 90 dB or more is easy to drive, 87 to 90 dB is fine at everyday volume, and under 87 dB really wants an amp. That\'s how this app ranks speakers when you skip the amp. With an amp, sensitivity matters less, because you have power to spare.</string>
+    <string name="sensitivity_2_body">On head unit power, 90 dB or more is easy to drive, 87 to 90 dB is fine at everyday volume, and under 87 dB really wants an amp. With an amp, sensitivity matters less, because you have power to spare.</string>
     <string name="sensitivity_3_title">Read the fine print</string>
-    <string name="sensitivity_3_body">Some spec sheets measure at 2.83 volts instead of 1 watt. Into a 4 ohm speaker that\'s 2 watts, which adds 3 dB to the number, so knock 3 dB off before you compare. This app does that for you when it ranks speakers. And a higher RMS rating doesn\'t make a speaker louder. It only means it can take more power.</string>
+    <string name="sensitivity_3_body">Some spec sheets measure at 2.83 volts instead of 1 watt. Into a 4 ohm speaker that\'s 2 watts, which adds 3 dB to the number, so knock 3 dB off before you compare. Part pages here say which way each speaker was measured. And a higher RMS rating doesn\'t make a speaker louder. It only means it can take more power.</string>
     <string-array name="sensitivity_takeaway">
         <item>Sensitivity is how loud a speaker plays from 1 W.</item>
         <item>Every 3 dB is like doubling the power.</item>
@@ -71,7 +90,7 @@
     <string name="rms_1_title">Plan around RMS</string>
     <string name="rms_1_body">RMS is steady power: what an amp can put out, or a speaker can take, for hours. Peak is a split-second burst, usually twice the RMS or more. A sub sold as 1,200 W is often a 600 W RMS sub. Amps rated to CTA-2006 are all measured the same way, so their numbers compare fairly.</string>
     <string name="rms_2_title">Matching an amp</string>
-    <string name="rms_2_body">Aim for an amp that gives each speaker or sub 75 to 150 percent of its RMS rating, at the load you\'ll wire it to. That\'s the range this app marks as a great match. A little extra power is safer than too little, because a weak amp gets turned up until it clips.</string>
+    <string name="rms_2_body">Aim for an amp that gives each speaker or sub 75 to 150 percent of its RMS rating, at the load you\'ll wire it to. A little extra power is safer than too little, because a weak amp gets turned up until it clips.</string>
     <string name="rms_3_title">Gain isn\'t a volume knob</string>
     <string name="rms_3_body">The gain matches the amp to your head unit\'s signal. Set it too high and the amp clips long before the volume is maxed. A simple way to set it: head unit at about three quarters, raise the gain until the sound just starts to get rough, then back it off a little.</string>
     <string-array name="rms_takeaway">
@@ -103,7 +122,7 @@
     <string name="boxes_2_title">Ported: louder and bigger</string>
     <string name="boxes_2_body">The port is tuned to a low note, usually somewhere from 30 to 40 Hz. Around that note the box can play about 3 dB louder, like doubling your amp power. It takes more room, often 1.5 to 2 cubic feet per 12-inch sub. Below the tuning the sub loses control, so set the amp\'s subsonic filter a few hertz under it.</string>
     <string name="boxes_3_title">Match the box to the sub</string>
-    <string name="boxes_3_body">Every sub\'s spec sheet lists the box size it wants. Too small and the bass gets thin. Too big and it gets loose and easy to overdrive. When you pick a box in your build, this app checks it against your sub\'s numbers.</string>
+    <string name="boxes_3_body">Every sub\'s spec sheet lists the box size it wants. Too small and the bass gets thin. Too big and it gets loose and easy to overdrive. Check a box\'s net volume against those numbers before you buy.</string>
     <string-array name="boxes_takeaway">
         <item>Sealed: tighter, smaller, needs more power.</item>
         <item>Ported: louder near its tuning, takes more trunk.</item>
