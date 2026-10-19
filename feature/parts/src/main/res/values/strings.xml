@@ -1,11 +1,37 @@
 <resources>
-    <string name="parts_title">Parts</string>
+    <string name="home_title">CarAV Picker</string>
+    <string name="home_learn">Learn</string>
+    <string name="home_short_course">The short course</string>
+    <plurals name="home_read_count">
+        <item quantity="one">%d read</item>
+        <item quantity="other">%d reads</item>
+    </plurals>
     <plurals name="part_count">
-        <item quantity="one">%d part</item>
-        <item quantity="other">%d parts</item>
+        <item quantity="one">%1$s part</item>
+        <item quantity="other">%1$s parts</item>
     </plurals>
     <string name="prices_as_of">Prices as of %1$s</string>
     <string name="part_not_found">This part is no longer in the catalog.</string>
+    <plurals name="rating_at_store">
+        <item quantity="one">%1$s from %2$s review at %3$s</item>
+        <item quantity="other">%1$s from %2$s reviews at %3$s</item>
+    </plurals>
+
+    <string name="part_add_to_build">Add to build</string>
+    <plurals name="part_in_build">
+        <item quantity="one">%d in your build · View build</item>
+        <item quantity="other">%d in your build · View build</item>
+    </plurals>
+    <string name="part_add_to_cart_at">Add to cart at %1$s</string>
+    <string name="part_buy_at">Buy at %1$s</string>
+
+    <string name="home_build_section">Your build</string>
+    <string name="home_build">My build</string>
+    <string name="home_build_empty">Start one</string>
+    <plurals name="home_build_summary">
+        <item quantity="one">%1$d part · %2$s</item>
+        <item quantity="other">%1$d parts · %2$s</item>
+    </plurals>
 
     <string name="section_specs">Specs</string>
     <string name="section_find_it_at">Find it at</string>
@@ -22,6 +48,15 @@
     <string name="spec_sensitivity">Sensitivity</string>
     <string name="spec_sensitivity_at_volts">%1$s dB at %2$s V</string>
     <string name="spec_mounting_depth">Mounting depth</string>
+    <string name="spec_sold_as">Sold as</string>
+    <string name="spec_sold_single">One at a time</string>
+    <string name="spec_sold_pair">A pair</string>
+    <string name="spec_kind_coaxial">Coaxial</string>
+    <string name="spec_kind_component">Component set</string>
+    <string name="spec_kind_pro_mid">Pro audio mid</string>
+    <string name="spec_tweeter_dome">Dome</string>
+    <string name="spec_tweeter_bullet">Bullet</string>
+    <string name="spec_tweeter_horn">Horn</string>
     <string name="spec_voice_coil">Voice coil</string>
     <string name="spec_sealed_box">Sealed box</string>
     <string name="spec_ported_box">Ported box</string>
@@ -32,6 +67,13 @@
     <string name="spec_fits">Fits</string>
     <string name="spec_net_volume">Net volume</string>
     <string name="spec_tuning">Tuning</string>
+    <string name="spec_shape">Shape</string>
+    <string name="spec_volume_per_sub">Volume per sub</string>
+    <string name="spec_port_area">Port area</string>
+    <string name="spec_outside_size">Outside (W × H × D)</string>
+    <string name="spec_max_sub_depth">Deepest sub it takes</string>
+    <string name="spec_built_for">Built for</string>
+    <string name="spec_vehicle">Vehicle</string>
     <string name="spec_power_wire">Power wire</string>
     <string name="spec_material">Material</string>
     <string name="spec_power_wire_length">Power wire length</string>

@@ -4,13 +4,13 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.rememberNavController
-import com.caravpicker.feature.guide.GuideStartRoute
-import com.caravpicker.feature.guide.guideScreens
+import com.caravpicker.feature.build.BuildRoute
+import com.caravpicker.feature.build.buildScreens
 import com.caravpicker.feature.learn.LearnRoute
-import com.caravpicker.feature.learn.LearnTopicRoute
 import com.caravpicker.feature.learn.learnScreens
 import com.caravpicker.feature.parts.CategoriesRoute
 import com.caravpicker.feature.parts.PartDetailRoute
+import com.caravpicker.feature.parts.PartListRoute
 import com.caravpicker.feature.parts.partsScreens
 
 @Composable
@@ -18,19 +18,24 @@ fun AppNavHost(container: AppContainer, modifier: Modifier = Modifier) {
     val navController = rememberNavController()
     NavHost(
         navController = navController,
-        startDestination = GuideStartRoute,
+        startDestination = CategoriesRoute,
         modifier = modifier,
     ) {
-        guideScreens(
-            catalog = container.catalogRepository,
-            builds = container.buildRepository,
+        partsScreens(
+            repository = container.catalogRepository,
+            buildRepository = container.buildRepository,
             navController = navController,
-            onOpenPart = { navController.navigate(PartDetailRoute(it)) },
-            onBrowse = { navController.navigate(CategoriesRoute) },
-            onLearnBasics = { navController.navigate(LearnRoute) },
-            onLearn = { navController.navigate(LearnTopicRoute(it)) },
+            // Back to the build when the user came from it, so the stack doesn't grow a second copy.
+            onOpenBuild = { if (!navController.popBackStack(BuildRoute, inclusive = false)) navController.navigate(BuildRoute) },
+            onOpenLearn = { navController.navigate(LearnRoute) },
         )
-        partsScreens(container.catalogRepository, navController)
+        buildScreens(
+            catalogRepository = container.catalogRepository,
+            buildRepository = container.buildRepository,
+            navController = navController,
+            onChooseParts = { navController.navigate(PartListRoute(it)) },
+            onPartClick = { navController.navigate(PartDetailRoute(it)) },
+        )
         learnScreens(navController)
     }
 }

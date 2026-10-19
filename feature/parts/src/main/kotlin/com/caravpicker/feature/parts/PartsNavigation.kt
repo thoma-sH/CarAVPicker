@@ -7,6 +7,7 @@ import androidx.navigation.NavController
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.compose.composable
 import androidx.navigation.toRoute
+import com.caravpicker.core.domain.BuildRepository
 import com.caravpicker.core.domain.CatalogRepository
 import com.caravpicker.core.domain.PartCategory
 import com.caravpicker.feature.parts.categories.CategoriesScreen
@@ -26,13 +27,21 @@ data class PartListRoute(val category: PartCategory)
 @Serializable
 data class PartDetailRoute(val productId: String)
 
-fun NavGraphBuilder.partsScreens(repository: CatalogRepository, navController: NavController) {
+fun NavGraphBuilder.partsScreens(
+    repository: CatalogRepository,
+    buildRepository: BuildRepository,
+    navController: NavController,
+    onOpenBuild: () -> Unit,
+    onOpenLearn: () -> Unit,
+) {
     composable<CategoriesRoute> {
-        val viewModel = viewModel { CategoriesViewModel(repository) }
+        val viewModel = viewModel { CategoriesViewModel(repository, buildRepository) }
         val uiState by viewModel.uiState.collectAsStateWithLifecycle()
         CategoriesScreen(
             uiState = uiState,
             onCategoryClick = { navController.navigate(PartListRoute(it)) },
+            onBuildClick = onOpenBuild,
+            onLearnClick = onOpenLearn,
         )
     }
     composable<PartListRoute> { entry ->
@@ -49,10 +58,12 @@ fun NavGraphBuilder.partsScreens(repository: CatalogRepository, navController: N
     }
     composable<PartDetailRoute> { entry ->
         val productId = entry.toRoute<PartDetailRoute>().productId
-        val viewModel = viewModel { PartDetailViewModel(repository, productId) }
+        val viewModel = viewModel { PartDetailViewModel(repository, buildRepository, productId) }
         val uiState by viewModel.uiState.collectAsStateWithLifecycle()
         PartDetailScreen(
             uiState = uiState,
+            onAddToBuild = viewModel::addToBuild,
+            onOpenBuild = onOpenBuild,
             onBack = { navController.navigateUp() },
         )
     }

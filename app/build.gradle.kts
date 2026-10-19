@@ -30,7 +30,7 @@ dependencies {
     implementation(project(":core:data"))
     implementation(project(":core:ui"))
     implementation(project(":feature:parts"))
-    implementation(project(":feature:guide"))
+    implementation(project(":feature:build"))
     implementation(project(":feature:learn"))
 
     implementation(libs.androidx.activity.compose)
