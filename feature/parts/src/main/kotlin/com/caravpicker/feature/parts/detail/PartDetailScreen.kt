@@ -1,6 +1,8 @@
 package com.caravpicker.feature.parts.detail
 
+import androidx.annotation.StringRes
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -11,40 +13,52 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.caravpicker.core.domain.AmplifierSpecs
 import com.caravpicker.core.domain.Big3KitSpecs
+import com.caravpicker.core.domain.BoxShape
 import com.caravpicker.core.domain.EnclosureSpecs
 import com.caravpicker.core.domain.HeadUnitSpecs
 import com.caravpicker.core.domain.PartSpecs
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.domain.Retailer
+import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SpeakerSpecs
 import com.caravpicker.core.domain.SubwooferSpecs
+import com.caravpicker.core.domain.TweeterKind
+import com.caravpicker.core.domain.TweeterSpecs
 import com.caravpicker.core.domain.WiringKitSpecs
+import com.caravpicker.core.domain.startingQuantity
 import com.caravpicker.core.ui.BackButton
 import com.caravpicker.core.ui.PartImage
 import com.caravpicker.core.ui.PriceText
 import com.caravpicker.core.ui.SectionHeader
+import com.caravpicker.core.ui.StarLabel
 import com.caravpicker.core.ui.awgLabel
 import com.caravpicker.core.ui.channelLabel
 import com.caravpicker.core.ui.coilLabel
+import com.caravpicker.core.ui.formatCount
+import com.caravpicker.core.ui.formatStars
 import com.caravpicker.core.ui.label
+import com.caravpicker.core.ui.openStoreLink
 import com.caravpicker.core.ui.ohmsLabel
 import com.caravpicker.core.ui.perChannelSuffix
 import com.caravpicker.core.ui.theme.CarAVTheme
@@ -58,6 +72,8 @@ import com.caravpicker.core.ui.R as UiR
 @Composable
 fun PartDetailScreen(
     uiState: PartDetailUiState,
+    onAddToBuild: () -> Unit,
+    onOpenBuild: () -> Unit,
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -73,14 +89,26 @@ fun PartDetailScreen(
                     .padding(padding)
                     .padding(16.dp),
             )
-            is PartDetailUiState.Loaded -> PartDetail(uiState.product, Modifier.padding(padding))
+            is PartDetailUiState.Loaded -> PartDetail(
+                product = uiState.product,
+                inBuild = uiState.inBuild,
+                onAddToBuild = onAddToBuild,
+                onOpenBuild = onOpenBuild,
+                modifier = Modifier.padding(padding),
+            )
         }
     }
 }
 
 @Composable
-private fun PartDetail(product: Product, modifier: Modifier = Modifier) {
-    val uriHandler = LocalUriHandler.current
+private fun PartDetail(
+    product: Product,
+    inBuild: Int,
+    onAddToBuild: () -> Unit,
+    onOpenBuild: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val context = LocalContext.current
     Column(modifier.verticalScroll(rememberScrollState())) {
         PartImage(
             product = product,
@@ -101,7 +129,21 @@ private fun PartDetail(product: Product, modifier: Modifier = Modifier) {
                 modifier = Modifier.padding(top = 4.dp),
                 style = MaterialTheme.typography.titleLarge,
             )
+            product.rating?.let { rating ->
+                StarLabel(
+                    text = pluralStringResource(
+                        R.plurals.rating_at_store,
+                        rating.count,
+                        formatStars(rating.stars),
+                        formatCount(rating.count),
+                        hostOf(product.sourceUrl),
+                    ),
+                    modifier = Modifier.padding(top = 6.dp),
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+            }
         }
+        BuyButtons(product, inBuild, onAddToBuild, onOpenBuild)
 
         SectionHeader(stringResource(R.string.section_specs))
         specRows(product.specs).forEach { (label, value) ->
@@ -113,15 +155,48 @@ private fun PartDetail(product: Product, modifier: Modifier = Modifier) {
         Retailer.entries.forEach { retailer ->
             LinkRow(
                 text = retailer.displayName,
-                onClick = { uriHandler.openUri(retailer.searchUrl(product.name)) },
+                onClick = { openStoreLink(context, retailer.searchUrl(product.name)) },
             )
             HorizontalDivider()
         }
         LinkRow(
             text = stringResource(R.string.specs_from, hostOf(product.sourceUrl)),
-            onClick = { uriHandler.openUri(product.sourceUrl) },
+            onClick = { openStoreLink(context, product.sourceUrl) },
             modifier = Modifier.padding(top = 16.dp),
         )
+    }
+}
+
+/**
+ * Adding to the build keeps the part in the app's list; the second button goes straight to the
+ * store with the part already in its cart, or to the part's page when the store can't do that.
+ */
+@Composable
+private fun BuyButtons(product: Product, inBuild: Int, onAddToBuild: () -> Unit, onOpenBuild: () -> Unit) {
+    val context = LocalContext.current
+    val store = product.store
+    val cartUrl = store?.addToCartUrl(product, product.startingQuantity)
+    Column(
+        modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 16.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        if (inBuild == 0) {
+            Button(onClick = onAddToBuild, modifier = Modifier.fillMaxWidth()) {
+                Text(stringResource(R.string.part_add_to_build))
+            }
+        } else {
+            Button(onClick = onOpenBuild, modifier = Modifier.fillMaxWidth()) {
+                Text(pluralStringResource(R.plurals.part_in_build, inBuild, inBuild))
+            }
+        }
+        OutlinedButton(onClick = { openStoreLink(context, cartUrl ?: product.sourceUrl) }, modifier = Modifier.fillMaxWidth()) {
+            Text(
+                stringResource(
+                    if (cartUrl != null) R.string.part_add_to_cart_at else R.string.part_buy_at,
+                    store?.displayName ?: hostOf(product.sourceUrl),
+                ),
+            )
+        }
     }
 }
 
@@ -166,6 +241,23 @@ private fun LinkRow(text: String, onClick: () -> Unit, modifier: Modifier = Modi
     }
 }
 
+@StringRes
+private fun SpeakerKind.label(): Int = when (this) {
+    SpeakerKind.Coaxial -> R.string.spec_kind_coaxial
+    SpeakerKind.Component -> R.string.spec_kind_component
+    SpeakerKind.Midrange -> R.string.spec_kind_pro_mid
+}
+
+@StringRes
+private fun TweeterKind.label(): Int = when (this) {
+    TweeterKind.Dome -> R.string.spec_tweeter_dome
+    TweeterKind.Bullet -> R.string.spec_tweeter_bullet
+    TweeterKind.Horn -> R.string.spec_tweeter_horn
+}
+
+@Composable
+private fun soldAsLabel(single: Boolean): String = stringResource(if (single) R.string.spec_sold_single else R.string.spec_sold_pair)
+
 /** As the spec sheet states it, with the voltage when it wasn't measured at 1 W. */
 @Composable
 private fun sensitivityLabel(db: Double, volts: Double?): String =
@@ -185,11 +277,21 @@ private fun specRows(specs: PartSpecs): List<Pair<String, String>> = when (specs
 
     is SpeakerSpecs -> listOfNotNull(
         stringResource(R.string.spec_size) to specs.size.label,
-        stringResource(R.string.spec_type) to specs.kind.name,
+        stringResource(R.string.spec_type) to stringResource(specs.kind.label()),
         stringResource(R.string.spec_rms_power) to "${specs.rmsWatts} W",
         stringResource(R.string.spec_impedance) to specs.ohms.ohmsLabel(),
         specs.sensitivityDb?.let { stringResource(R.string.spec_sensitivity) to sensitivityLabel(it, specs.sensitivityVolts) },
         specs.mountingDepthInches?.let { stringResource(R.string.spec_mounting_depth) to "${it.trimmed()}\"" },
+        stringResource(R.string.spec_sold_as) to soldAsLabel(specs.soldSingly),
+    )
+
+    is TweeterSpecs -> listOfNotNull(
+        stringResource(R.string.spec_size) to "${specs.sizeInches.trimmed()}\"",
+        stringResource(R.string.spec_type) to stringResource(specs.kind.label()),
+        stringResource(R.string.spec_rms_power) to "${specs.rmsWatts} W",
+        stringResource(R.string.spec_impedance) to specs.ohms.ohmsLabel(),
+        specs.sensitivityDb?.let { stringResource(R.string.spec_sensitivity) to "${it.trimmed()} dB" },
+        stringResource(R.string.spec_sold_as) to soldAsLabel(specs.soldSingly),
     )
 
     is SubwooferSpecs -> listOfNotNull(
@@ -203,7 +305,7 @@ private fun specRows(specs: PartSpecs): List<Pair<String, String>> = when (specs
 
     is AmplifierSpecs -> buildList {
         add(stringResource(R.string.spec_channels) to specs.channelLabel())
-        add(stringResource(R.string.spec_class) to specs.ampClass.label())
+        specs.ampClass?.let { add(stringResource(R.string.spec_class) to it.label()) }
         specs.ratings.sortedByDescending { it.ohms }.forEach { rating ->
             add(
                 stringResource(R.string.spec_rms_at, rating.ohms.ohmsLabel()) to
@@ -216,8 +318,16 @@ private fun specRows(specs: PartSpecs): List<Pair<String, String>> = when (specs
     is EnclosureSpecs -> listOfNotNull(
         stringResource(R.string.spec_fits) to "${specs.subCount} × ${specs.subSizeInches}\"",
         stringResource(R.string.spec_type) to specs.boxType.name,
+        specs.shape.takeUnless { it == BoxShape.Standard }?.let { stringResource(R.string.spec_shape) to it.label() },
         stringResource(R.string.spec_net_volume) to "${specs.netCuFt.trimmed()} ft³",
+        if (specs.subCount > 1) stringResource(R.string.spec_volume_per_sub) to "${roundedTo2(specs.cuFtPerSub)} ft³" else null,
         specs.tuningHz?.let { stringResource(R.string.spec_tuning) to "${it.trimmed()} Hz" },
+        specs.portAreaSqIn?.let { stringResource(R.string.spec_port_area) to "${it.trimmed()} sq in" },
+        outsideSize(specs)?.let { stringResource(R.string.spec_outside_size) to it },
+        specs.mountingDepthInches?.let { stringResource(R.string.spec_max_sub_depth) to "${it.trimmed()}\"" },
+        specs.material?.let { stringResource(R.string.spec_material) to it.label() },
+        specs.builtFor?.let { stringResource(R.string.spec_built_for) to "${it.brand} ${it.model}" },
+        specs.vehicle?.let { stringResource(R.string.spec_vehicle) to it },
     )
 
     is WiringKitSpecs -> listOfNotNull(
@@ -237,10 +347,25 @@ private fun specRows(specs: PartSpecs): List<Pair<String, String>> = when (specs
 
 private fun hostOf(url: String): String = URI(url).host.removePrefix("www.")
 
+/** Width × height × depth, when the store gives all three. */
+private fun outsideSize(specs: EnclosureSpecs): String? {
+    val width = specs.widthInches ?: return null
+    val height = specs.heightInches ?: return null
+    val depth = specs.depthInches ?: return null
+    return "${width.trimmed()} × ${height.trimmed()} × ${depth.trimmed()}\""
+}
+
+private fun roundedTo2(value: Double): String = (Math.round(value * 100) / 100.0).trimmed()
+
 @Preview
 @Composable
 private fun PartDetailScreenPreview() {
     CarAVTheme {
-        PartDetailScreen(uiState = PartDetailUiState.Loaded(PreviewParts.amplifier), onBack = {})
+        PartDetailScreen(
+            uiState = PartDetailUiState.Loaded(PreviewParts.amplifier),
+            onAddToBuild = {},
+            onOpenBuild = {},
+            onBack = {},
+        )
     }
 }
