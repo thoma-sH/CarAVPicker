@@ -16,6 +16,10 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.tooling.preview.Preview
@@ -27,7 +31,10 @@ import com.caravpicker.core.ui.FilterBar
 import com.caravpicker.core.ui.NoMatches
 import com.caravpicker.core.ui.PartFilter
 import com.caravpicker.core.ui.PartRow
-import com.caravpicker.core.ui.filterOptions
+import com.caravpicker.core.ui.FilterSheet
+import com.caravpicker.core.ui.facetStates
+import com.caravpicker.core.ui.facets
+import com.caravpicker.core.ui.formatCount
 import com.caravpicker.core.ui.theme.CarAVTheme
 import com.caravpicker.core.ui.title
 import com.caravpicker.feature.parts.PreviewParts
@@ -51,7 +58,7 @@ fun PartListScreen(
                 actions = {
                     if (uiState is PartListUiState.Loaded) {
                         Text(
-                            text = uiState.products.size.toString(),
+                            text = formatCount(uiState.products.size),
                             modifier = Modifier.padding(end = 16.dp),
                             style = MaterialTheme.typography.titleLarge,
                             color = MaterialTheme.colorScheme.primary,
@@ -62,6 +69,7 @@ fun PartListScreen(
         },
     ) { padding ->
         if (uiState is PartListUiState.Loaded) {
+            var filtersOpen by rememberSaveable { mutableStateOf(false) }
             val listState = rememberLazyListState()
             // A new filter means a new list, so show it from the top.
             LaunchedEffect(uiState.filter) { listState.scrollToItem(0) }
@@ -74,7 +82,7 @@ fun PartListScreen(
                     end = padding.calculateEndPadding(layoutDirection),
                 ),
             ) {
-                FilterBar(uiState.filter, uiState.filterOptions, onFilterChange)
+                FilterBar(uiState.filter, onFilterChange, onOpenFilters = { filtersOpen = true })
                 HorizontalDivider()
                 LazyColumn(state = listState, contentPadding = PaddingValues(bottom = padding.calculateBottomPadding())) {
                     if (uiState.products.isEmpty()) item { NoMatches() }
@@ -83,6 +91,15 @@ fun PartListScreen(
                         HorizontalDivider()
                     }
                 }
+            }
+            if (filtersOpen) {
+                FilterSheet(
+                    states = uiState.facets,
+                    filter = uiState.filter,
+                    shownCount = uiState.products.size,
+                    onFilterChange = onFilterChange,
+                    onDismiss = { filtersOpen = false },
+                )
             }
         }
     }
@@ -95,7 +112,7 @@ private fun PartListScreenPreview() {
     CarAVTheme {
         PartListScreen(
             category = PartCategory.Subwoofer,
-            uiState = PartListUiState.Loaded(products, PartFilter(), filterOptions(products)),
+            uiState = PartListUiState.Loaded(products, PartFilter(), facetStates(products, PartCategory.Subwoofer.facets(), PartFilter())),
             onFilterChange = {},
             onPartClick = {},
             onBack = {},
