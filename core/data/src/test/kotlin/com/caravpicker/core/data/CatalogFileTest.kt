@@ -6,7 +6,9 @@ import com.caravpicker.core.domain.EnclosureSpecs
 import com.caravpicker.core.domain.HeadUnitSpecs
 import com.caravpicker.core.domain.PartCategory
 import com.caravpicker.core.domain.SpeakerSpecs
+import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SubwooferSpecs
+import com.caravpicker.core.domain.TweeterSpecs
 import com.caravpicker.core.domain.WiringKitSpecs
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -28,15 +30,16 @@ class CatalogFileTest {
 
     @Test
     fun catalogIsDeepInEveryCategory() {
-        assertTrue("${catalog.products.size} parts", catalog.products.size >= 250)
+        assertTrue("${catalog.products.size} parts", catalog.products.size >= 2_300)
         val minimums = mapOf(
-            PartCategory.HeadUnit to 20,
-            PartCategory.Speaker to 80,
-            PartCategory.Subwoofer to 50,
-            PartCategory.Amplifier to 30,
-            PartCategory.Enclosure to 15,
+            PartCategory.HeadUnit to 45,
+            PartCategory.Speaker to 280,
+            PartCategory.Tweeter to 25,
+            PartCategory.Subwoofer to 200,
+            PartCategory.Amplifier to 90,
+            PartCategory.Enclosure to 1_700,
             PartCategory.WiringKit to 8,
-            PartCategory.Electrical to 4,
+            PartCategory.Electrical to 3,
         )
         minimums.forEach { (category, minimum) ->
             val count = catalog.products.count { it.category == category }
@@ -53,9 +56,54 @@ class CatalogFileTest {
     }
 
     @Test
+    fun headUnitsComeFromMoreThanPioneer() {
+        mapOf("Kenwood" to 8, "Alpine" to 2, "Sony" to 2).forEach { (brand, minimum) ->
+            val count = catalog.products.count { it.brand == brand && it.specs is HeadUnitSpecs }
+            assertTrue("$brand has $count head units", count >= minimum)
+        }
+    }
+
+    @Test
+    fun enclosuresComeFromTheBoxBuilders() {
+        mapOf(
+            "Proline X" to 1_000, "Basshead Supply" to 300, "SoundSkins" to 80, "Gately Audio" to 40, "Tru Spec" to 12,
+            "Down4Sound" to 15, "Skar Audio" to 15,
+        ).forEach { (brand, minimum) ->
+            val count = catalog.products.count { it.brand == brand && it.specs is EnclosureSpecs }
+            assertTrue("$brand has $count enclosures", count >= minimum)
+        }
+    }
+
+    @Test
+    fun down4SoundIsInEveryCategoryItMakes() {
+        val minimums = mapOf(
+            PartCategory.Speaker to 40,
+            PartCategory.Tweeter to 1,
+            PartCategory.Subwoofer to 25,
+            PartCategory.Amplifier to 15,
+            PartCategory.Enclosure to 15,
+            PartCategory.WiringKit to 4,
+            PartCategory.Electrical to 1,
+        )
+        minimums.forEach { (category, minimum) ->
+            val count = catalog.products.count { it.brand == "Down4Sound" && it.category == category }
+            assertTrue("Down4Sound has $count in $category", count >= minimum)
+        }
+    }
+
+    @Test
+    fun boxDetailsArePlausible() {
+        catalog.products.mapNotNull { it.specs as? EnclosureSpecs }.forEach { box ->
+            assertTrue("$box", listOfNotNull(box.widthInches, box.heightInches, box.depthInches).all { it in 3.0..80.0 })
+            assertTrue("$box", (box.portAreaSqIn ?: 50.0) in 5.0..400.0)
+            assertTrue("$box", box.builtFor == null || box.builtFor!!.model.isNotBlank())
+        }
+    }
+
+    @Test
     fun handEnteredSpeakersListSensitivity() {
-        // Focal and Morel come from spec sheets by hand, and the walkthrough ranks them by sensitivity.
-        // Both brands measure it at 2.83 V, which the ranking corrects for.
+        // Focal and Morel come from spec sheets by hand. Both brands measure sensitivity at 2.83 V,
+        // which the part page has to say so it compares fairly with 1 W ratings.
         catalog.products
             .filter { it.brand == "Focal" || it.brand == "Morel" }
             .forEach {
@@ -65,8 +113,38 @@ class CatalogFileTest {
     }
 
     @Test
-    fun noBossParts() {
-        catalog.products.forEach { assertTrue(it.id, !it.brand.contains(Regex("""\bboss\b""", RegexOption.IGNORE_CASE))) }
+    fun competitionGearIsDeepToo() {
+        val proMids = catalog.products.filter { (it.specs as? SpeakerSpecs)?.kind == SpeakerKind.Midrange }
+        assertTrue("${proMids.size} pro audio mids", proMids.size >= 25)
+        assertTrue("Down4Sound mids", proMids.count { it.brand == "Down4Sound" } >= 6)
+        val bigSubs = catalog.products.count { ((it.specs as? SubwooferSpecs)?.rmsWatts ?: 0) >= 2_000 }
+        assertTrue("$bigSubs subs at 2,000 W RMS or more", bigSubs >= 20)
+    }
+
+    @Test
+    fun storeRatingsArePlausible() {
+        val rated = catalog.products.filter { it.rating != null }
+        assertTrue("${rated.size} parts with store ratings", rated.size >= 180)
+        rated.forEach {
+            val rating = it.rating!!
+            assertTrue(it.id, rating.stars in 1.0..5.0 && rating.count >= 1)
+        }
+    }
+
+    @Test
+    fun everyPartCanBeBought() {
+        // Every part comes from a store the app knows. Shopify stores always get a cart id; the
+        // rest are Skar, which has no cart link, and Down4Sound parts that need a choice made first.
+        catalog.products.forEach { assertTrue("${it.id} at ${it.sourceUrl}", it.store != null) }
+        catalog.products.filter { it.store?.hasCheckoutLinks == true }.forEach { assertTrue("${it.id} has no cart id", it.cartId != null) }
+        val straightToCart = catalog.products.count { part -> part.store?.addToCartUrl(part) != null }
+        assertTrue("$straightToCart of ${catalog.products.size} go straight to a cart", straightToCart >= catalog.products.size * MIN_CART_SHARE)
+    }
+
+    @Test
+    fun noBossOrRockvilleParts() {
+        val excluded = Regex("""\b(?:boss|rockville)\b""", RegexOption.IGNORE_CASE)
+        catalog.products.forEach { assertTrue(it.id, !it.brand.contains(excluded) && "rockvilleaudio" !in it.sourceUrl) }
     }
 
     @Test
@@ -91,6 +169,7 @@ class CatalogFileTest {
                 is SubwooferSpecs -> specs.rmsWatts in 50..5000 && specs.voiceCoils in 1..2 && specs.ohmsPerCoil in 0.5..8.0
                 is AmplifierSpecs -> specs.ratings.isNotEmpty() && specs.ratings.all { it.ohms in AMP_LOADS && it.rmsWatts > 0 }
                 is SpeakerSpecs -> specs.rmsWatts in 5..1000 && specs.ohms in 2.0..8.0 && (specs.sensitivityDb ?: 90.0) in 80.0..105.0
+                is TweeterSpecs -> specs.rmsWatts in 10..1000 && specs.ohms in 2.0..16.0 && specs.sizeInches in 0.5..5.0
                 is HeadUnitSpecs -> specs.preoutPairs in 0..4 && (specs.preoutVolts ?: 2.0) in 1.0..10.0
                 is EnclosureSpecs -> specs.netCuFt in 0.2..15.0 && specs.subCount in 1..4
                 is WiringKitSpecs -> specs.powerGauge in GAUGES && specs.fuseAmps in 20..500
@@ -106,6 +185,7 @@ class CatalogFileTest {
     }
 
     private companion object {
+        const val MIN_CART_SHARE = 0.85
         val AMP_LOADS = setOf(0.5, 1.0, 2.0, 4.0)
         val GAUGES = setOf(0, 1, 2, 4, 8)
     }
