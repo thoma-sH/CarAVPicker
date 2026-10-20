@@ -2,8 +2,6 @@ package com.caravpicker.core.domain
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
-import kotlin.math.log10
-import kotlin.math.roundToInt
 
 @Serializable
 sealed interface PartSpecs {
@@ -37,19 +35,10 @@ data class SpeakerSpecs(
     /** Set when [sensitivityDb] was measured at this voltage, usually 2.83 V, instead of 1 W. */
     val sensitivityVolts: Double? = null,
     val mountingDepthInches: Double? = null,
+    /** Priced per driver instead of per pair, like most pro audio mids. */
+    val soldSingly: Boolean = false,
 ) : PartSpecs {
     override val category get() = PartCategory.Speaker
-
-    /**
-     * Sensitivity from 1 W, so every rating compares fairly. 2.83 V into 4 ohms is 2 W, which
-     * reads about 3 dB high, so that much comes off. Rounded to a tenth of a dB.
-     */
-    val sensitivityPerWatt: Double?
-        get() {
-            val db = sensitivityDb ?: return null
-            val volts = sensitivityVolts ?: return db
-            return ((db - 10 * log10(volts * volts / ohms)) * 10).roundToInt() / 10.0
-        }
 }
 
 @Serializable
@@ -70,6 +59,30 @@ enum class SpeakerSize(val label: String) {
 enum class SpeakerKind { Coaxial, Component, Midrange }
 
 @Serializable
+@SerialName("tweeter")
+data class TweeterSpecs(
+    val kind: TweeterKind,
+    val sizeInches: Double,
+    val rmsWatts: Int,
+    val ohms: Double,
+    val sensitivityDb: Double? = null,
+    val soldSingly: Boolean,
+) : PartSpecs {
+    override val category get() = PartCategory.Tweeter
+}
+
+/** [Horn] covers super tweeters with the horn built in. Bare drivers that need a horn aren't listed. */
+enum class TweeterKind { Dome, Bullet, Horn }
+
+/** Speakers and tweeters can be priced per driver; everything else is priced as listed. */
+val PartSpecs.pricedPerDriver: Boolean
+    get() = when (this) {
+        is SpeakerSpecs -> soldSingly
+        is TweeterSpecs -> soldSingly
+        else -> false
+    }
+
+@Serializable
 @SerialName("subwoofer")
 data class SubwooferSpecs(
     val sizeInches: Int,
@@ -88,7 +101,8 @@ data class SubwooferSpecs(
 @SerialName("amplifier")
 data class AmplifierSpecs(
     val channels: Int,
-    val ampClass: AmpClass,
+    /** Null when the maker doesn't say, which some do for their mono amps. */
+    val ampClass: AmpClass?,
     val ratings: List<PowerRating>,
     val fuseAmps: Int? = null,
 ) : PartSpecs {
@@ -113,11 +127,38 @@ data class EnclosureSpecs(
     val boxType: BoxType,
     val netCuFt: Double,
     val tuningHz: Double? = null,
+    val portAreaSqIn: Double? = null,
+    /** The deepest sub the box takes. */
+    val mountingDepthInches: Double? = null,
+    /** Outside size. A wedge gives its deepest point. */
+    val widthInches: Double? = null,
+    val heightInches: Double? = null,
+    val depthInches: Double? = null,
+    val material: BoxMaterial? = null,
+    val shape: BoxShape = BoxShape.Standard,
+    /** The sub the box is cut for, when it's built for one. */
+    val builtFor: BuiltFor? = null,
+    /** What a vehicle-specific box fits, like "GM Crew Cab 2007+". Universal boxes have none. */
+    val vehicle: String? = null,
 ) : PartSpecs {
     override val category get() = PartCategory.Enclosure
+
+    val cuFtPerSub: Double get() = netCuFt / subCount
 }
 
 enum class BoxType { Sealed, Ported, Bandpass }
+
+@Serializable
+enum class BoxMaterial {
+    @SerialName("MDF") Mdf,
+    Birch,
+}
+
+/** A down-fire box points its subs at the floor; a wedge leans them back toward the seats. */
+enum class BoxShape { Standard, Wedge, DownFire }
+
+@Serializable
+data class BuiltFor(val brand: String, val model: String)
 
 @Serializable
 @SerialName("wiringKit")

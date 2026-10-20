@@ -8,6 +8,7 @@ import com.caravpicker.core.domain.PartSpecs
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.domain.SpeakerSpecs
 import com.caravpicker.core.domain.SubwooferSpecs
+import com.caravpicker.core.domain.TweeterSpecs
 import com.caravpicker.core.domain.WiringKitSpecs
 
 // Last checks before a part goes in the catalog. A value outside these ranges almost always
@@ -20,8 +21,9 @@ private val AMP_CHANNELS = setOf(1, 2, 4, 6)
 /** Why [product] can't go in the catalog, or null when it can. */
 fun problemWith(product: Product): String? = when {
     !product.id.matches(Regex("[a-z0-9]+(-[a-z0-9]+)*")) -> "id ${product.id} isn't kebab-case"
-    product.brand.contains(Regex("""\bboss\b""", RegexOption.IGNORE_CASE)) -> "BOSS parts aren't listed"
+    product.brand.contains(Regex("""\b(?:boss|rockville)\b""", RegexOption.IGNORE_CASE)) -> "${product.brand} parts aren't listed"
     !product.sourceUrl.startsWith("https://") -> "source link isn't https"
+    product.store == null -> "the app doesn't know the store at ${product.sourceUrl}"
     product.imageUrl?.startsWith("https://") != true -> "no https photo"
     product.priceCents !in 500..2_000_000 -> "price $${product.priceCents / 100} looks wrong"
     else -> specProblem(product.specs)
@@ -45,6 +47,13 @@ private fun specProblem(specs: PartSpecs): String? = when (specs) {
         specs.fuseAmps?.let { it !in 10..1_000 } == true -> "fuse ${specs.fuseAmps} A"
         else -> null
     }
+    is TweeterSpecs -> when {
+        specs.rmsWatts !in 10..1_000 -> "tweeter RMS ${specs.rmsWatts} W"
+        specs.ohms !in 2.0..16.0 -> "${specs.ohms} Ω tweeter"
+        specs.sizeInches !in 0.5..5.0 -> "${specs.sizeInches}\" tweeter"
+        specs.sensitivityDb.outside(85.0, 120.0) -> "sensitivity ${specs.sensitivityDb} dB"
+        else -> null
+    }
     is SpeakerSpecs -> when {
         specs.rmsWatts !in 5..1_000 -> "speaker RMS ${specs.rmsWatts} W"
         specs.ohms !in 2.0..8.0 -> "${specs.ohms} Ω speaker"
@@ -64,6 +73,9 @@ private fun specProblem(specs: PartSpecs): String? = when (specs) {
         specs.subCount !in 1..4 -> "box for ${specs.subCount} subs"
         specs.netCuFt !in 0.2..15.0 -> "box volume ${specs.netCuFt} ft³"
         specs.tuningHz.outside(20.0, 60.0) -> "tuned to ${specs.tuningHz} Hz"
+        specs.portAreaSqIn.outside(5.0, 400.0) -> "port area ${specs.portAreaSqIn} sq in"
+        specs.mountingDepthInches.outside(2.0, 30.0) -> "takes subs ${specs.mountingDepthInches}\" deep"
+        listOf(specs.widthInches, specs.heightInches, specs.depthInches).any { it.outside(3.0, 80.0) } -> "outside size out of range"
         else -> null
     }
     is WiringKitSpecs -> when {

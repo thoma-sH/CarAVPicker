@@ -49,5 +49,5 @@ fun tableRows(html: String?): List<Pair<String, String>> =
         if (cells.size >= 2) cells[0].text() to cells[1].text() else null
     }
 
-/** Description HTML as one line of plain text. */
-fun plainText(html: String?): String = Jsoup.parse(html.orEmpty()).text()
+/** Description HTML as one line of plain text. Non-breaking spaces become plain ones, since regex \s skips them. */
+fun plainText(html: String?): String = Jsoup.parse(html.orEmpty()).text().replace('\u00a0', ' ')

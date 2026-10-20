@@ -4,7 +4,9 @@ import com.caravpicker.core.domain.AmplifierSpecs
 import com.caravpicker.core.domain.PartSpecs
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.domain.SpeakerSpecs
+import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SubwooferSpecs
+import com.caravpicker.core.domain.TweeterSpecs
 import com.caravpicker.core.domain.WiringKitSpecs
 import com.caravpicker.tools.importer.Http
 import com.caravpicker.tools.importer.ShopifyProduct
@@ -28,10 +30,12 @@ import com.caravpicker.tools.importer.priceCents
 import com.caravpicker.tools.importer.productId
 import com.caravpicker.tools.importer.shopifyProducts
 import com.caravpicker.tools.importer.skip
+import com.caravpicker.tools.importer.soldSingly
 import com.caravpicker.tools.importer.speakerKind
 import com.caravpicker.tools.importer.speakerSize
 import com.caravpicker.tools.importer.subSize
 import com.caravpicker.tools.importer.tableRows
+import com.caravpicker.tools.importer.tweeterKind
 import com.caravpicker.tools.importer.variantUrl
 import com.caravpicker.tools.importer.voiceCoils
 import com.caravpicker.tools.importer.voiceCoilsInCode
@@ -54,6 +58,7 @@ class Ds18Source : Source {
             val build: (ShopifyVariant) -> PartSpecs = when {
                 product.productType in SUB_TYPES -> { variant -> subwoofer(variant, table) }
                 product.productType in SPEAKER_TYPES -> { variant -> speaker(product, variant, table) }
+                product.productType == TWEETER_TYPE -> { variant -> tweeter(product, variant, table) }
                 product.productType == AMP_TYPE -> { _ -> amplifier(product, table) }
                 "Types_Amplifier Kits" in product.tags -> { _ -> wiringKit(product) }
                 else -> continue
@@ -75,6 +80,7 @@ class Ds18Source : Source {
                             priceCents = variant.priceCents(),
                             sourceUrl = product.variantUrl(STORE, variant),
                             imageUrl = product.photoUrl(variant),
+                            cartId = variant.id.toString(),
                             specs = build(variant),
                         )
                     }
@@ -99,21 +105,50 @@ class Ds18Source : Source {
 
     private fun speaker(product: ShopifyProduct, variant: ShopifyVariant, table: SpecTable): SpeakerSpecs {
         if (table.isEmpty) skip(NO_TABLE)
+        val kind = speakerKind(product.title) ?: skip("not a coaxial, component or midrange speaker")
         return SpeakerSpecs(
             size = speakerSize(variant.label) ?: speakerSize(table["Size", "Nominal Diameter"]) ?: skip("size not listed"),
-            kind = speakerKind(product.title) ?: skip("not a coaxial, component or midrange speaker"),
+            kind = kind,
             rmsWatts = wattsPerSpeaker(table["RMS Power Handling", "RMS Power"]) ?: skip("no RMS rating"),
             ohms = ohms(variant.label) ?: ohms(table["Nominal Impedance", "Impedance"]) ?: skip("no impedance"),
             sensitivityDb = number(table["Sensitivity (1w/1m)", "Sensitivity"]),
             mountingDepthInches = inches(table["Mounting Depth"]),
+            soldSingly = soldSingly(product, variant, table) ?: if (kind == SpeakerKind.Midrange) skip(NOT_SINGLE_OR_PAIR) else false,
         )
     }
+
+    private fun tweeter(product: ShopifyProduct, variant: ShopifyVariant, table: SpecTable): TweeterSpecs {
+        if (table.isEmpty) skip(NO_TABLE)
+        return TweeterSpecs(
+            kind = tweeterKind(product.title) ?: skip("tweeter type not stated"),
+            sizeInches = inches(table["Size", "Nominal Diameter"]) ?: inches(product.title) ?: skip("size not listed"),
+            // Pro audio drivers list AES power, a continuous rating, where speakers list RMS.
+            rmsWatts = watts(table["RMS Power Handling", "RMS Power", "AES Power Handling"]) ?: skip("no RMS rating"),
+            ohms = ohms(variant.label) ?: ohms(table["Nominal Impedance", "Impedance"]) ?: skip("no impedance"),
+            sensitivityDb = number(table["Sensitivity (1w/1m)", "Sensitivity"]),
+            soldSingly = soldSingly(product, variant, table) ?: skip(NOT_SINGLE_OR_PAIR),
+        )
+    }
+
+    /**
+     * A "Pair" or "Single" variant says it first, then the table, which words the row several ways
+     * ("Sold In Pair or Single", "Pair or Single", or "Pair: Yes"), then a title ending in "- Pair".
+     */
+    private fun soldSingly(product: ShopifyProduct, variant: ShopifyVariant, table: SpecTable): Boolean? =
+        soldSingly(variant.label)
+            ?: soldSingly(table["Sold As Pair or Single", "Sold In Pair or Single", "Sold in Pair/Single", "Pair or Single", "Sold As"])
+            ?: when (table["Pair"]?.lowercase()) {
+                "yes" -> false
+                "no" -> true
+                else -> null
+            }
+            ?: soldSingly(product.title.substringAfterLast(" - ", ""))
 
     private fun amplifier(product: ShopifyProduct, table: SpecTable): AmplifierSpecs {
         if (table.isEmpty) skip(NO_TABLE)
         return AmplifierSpecs(
             channels = channelCount(table["Number of Channels"]) ?: channelCount(product.title) ?: skip("no channel count"),
-            ampClass = classField(table["Amplifier Class", "Class"]) ?: ampClass(product.title) ?: skip("class not stated"),
+            ampClass = classField(table["Amplifier Class", "Class"]) ?: ampClass(product.title),
             ratings = table.ratings().ifEmpty { skip("no RMS ratings") },
             fuseAmps = amps(table["Fuse Size", "Fuse Size (Recommended)"]),
         )
@@ -140,6 +175,8 @@ class Ds18Source : Source {
         const val STORE = "https://ds18.com"
         const val AMP_TYPE = "Car Audio : Amplifier"
         const val NO_TABLE = "no spec table in the description"
+        const val TWEETER_TYPE = "Car Audio : Tweeters"
+        const val NOT_SINGLE_OR_PAIR = "doesn't say if it's sold single or in pairs"
         val SUB_TYPES = setOf("Car Audio : Subwoofer", "Car Audio : Subwoofers")
         val SPEAKER_TYPES = setOf(
             "Car Audio : Loudspeakers", "Car Audio : Speaker", "Car Audio : Components",

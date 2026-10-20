@@ -4,7 +4,9 @@ import com.caravpicker.core.domain.AmplifierSpecs
 import com.caravpicker.core.domain.PartSpecs
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.domain.SpeakerSpecs
+import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SubwooferSpecs
+import com.caravpicker.core.domain.TweeterSpecs
 import com.caravpicker.tools.importer.Http
 import com.caravpicker.tools.importer.ShopifyProduct
 import com.caravpicker.tools.importer.ShopifyVariant
@@ -27,9 +29,12 @@ import com.caravpicker.tools.importer.productId
 import com.caravpicker.tools.importer.ratingsInText
 import com.caravpicker.tools.importer.shopifyProducts
 import com.caravpicker.tools.importer.skip
+import com.caravpicker.tools.importer.soldSingly
+import com.caravpicker.tools.importer.soldSinglyInText
 import com.caravpicker.tools.importer.speakerKind
 import com.caravpicker.tools.importer.speakerSize
 import com.caravpicker.tools.importer.subSize
+import com.caravpicker.tools.importer.tweeterKind
 import com.caravpicker.tools.importer.variantUrl
 import com.caravpicker.tools.importer.voiceCoils
 import com.caravpicker.tools.importer.voiceCoilsInCode
@@ -53,6 +58,7 @@ class SundownSource : Source {
             val build: (ShopifyVariant) -> Product = when {
                 type.endsWith("Subwoofer") -> { variant -> subwoofer(product, variant, columns) }
                 type.endsWith("Speakers") -> { variant -> speaker(product, variant, columns) }
+                type == "Tweeters" -> { variant -> tweeter(product, variant, columns) }
                 type.contains("Amplifier") -> { variant -> amplifier(product, variant) }
                 else -> continue
             }
@@ -89,15 +95,37 @@ class SundownSource : Source {
         val table = columnFor(columns, variant) ?: skip("no spec table for this model")
         val code = modelCode(product.title) ?: skip("no model code in the title")
         val model = listOfNotNull(code, variant.label.takeIf { product.variants.size > 1 }).joinToString(" ")
+        val kind = speakerKind(product.title) ?: skip("not a coaxial, component or midrange speaker")
         return part(
             product, variant, model,
             SpeakerSpecs(
                 size = speakerSize(product.productType) ?: skip("size not listed"),
-                kind = speakerKind(product.title) ?: skip("not a coaxial, component or midrange speaker"),
+                kind = kind,
                 rmsWatts = wattsPerSpeaker(table["Power (RMS)", "RMS Power"]) ?: skip("no RMS rating"),
                 ohms = ohms(table["Nominal Impedance"]) ?: ohms(variant.label) ?: skip("no impedance"),
                 sensitivityDb = number(table["Sensitivity"]),
                 mountingDepthInches = inches(table["Mounting Depth"]),
+                soldSingly = soldSinglyInText(plainText(product.bodyHtml))
+                    ?: if (kind == SpeakerKind.Midrange) skip(NOT_SINGLE_OR_PAIR) else false,
+            ),
+        )
+    }
+
+    private fun tweeter(product: ShopifyProduct, variant: ShopifyVariant, columns: Map<String, SpecTable>): Product {
+        val table = columnFor(columns, variant) ?: skip("no spec table for this model")
+        val code = modelCode(product.title) ?: skip("no model code in the title")
+        val model = listOfNotNull(code, variant.label.takeIf { product.variants.size > 1 }).joinToString(" ")
+        return part(
+            product, variant, model,
+            TweeterSpecs(
+                kind = tweeterKind(product.title)
+                    ?: product.title.takeUnless { it.contains("driver", ignoreCase = true) }?.let { tweeterKind(plainText(product.bodyHtml)) }
+                    ?: skip("tweeter type not stated"),
+                sizeInches = inches(table["Outer Diameter", "Size", "Nominal Size"]) ?: inches(product.title) ?: skip("size not listed"),
+                rmsWatts = watts(table["Power (RMS)", "RMS Power"]) ?: skip("no RMS rating"),
+                ohms = ohms(table["Nominal Impedance"]) ?: ohms(variant.label) ?: skip("no impedance"),
+                sensitivityDb = number(table["Sensitivity"]),
+                soldSingly = soldSinglyInText(plainText(product.bodyHtml)) ?: soldSingly(product.title) ?: skip(NOT_SINGLE_OR_PAIR),
             ),
         )
     }
@@ -111,7 +139,7 @@ class SundownSource : Source {
             product, variant, model,
             AmplifierSpecs(
                 channels = channels,
-                ampClass = ampClass("${product.title} $text") ?: ampClassInModel(model) ?: skip("class not stated"),
+                ampClass = ampClass("${product.title} $text") ?: ampClassInModel(model),
                 ratings = ratings.ifEmpty { skip("no RMS ratings") },
             ),
         )
@@ -125,6 +153,7 @@ class SundownSource : Source {
             priceCents = variant.priceCents(),
             sourceUrl = product.variantUrl(STORE, variant),
             imageUrl = product.photoUrl(variant),
+            cartId = variant.id.toString(),
             specs = specs,
         )
 
@@ -160,6 +189,7 @@ class SundownSource : Source {
             Regex("""\bused\b|refurbished|powersports|marine|stereo integrity""", IGNORE_CASE).containsMatchIn(product.title)
 
     private companion object {
+        const val NOT_SINGLE_OR_PAIR = "doesn't say if it's sold single or in pairs"
         const val STORE = "https://sundownaudio.com"
 
         /** "SA-Series v.3 12" Subwoofer" → "SA-Series v.3 12"". Titles without a size lose wattage and "Subwoofer". */

@@ -4,7 +4,9 @@ import com.caravpicker.core.domain.AmplifierSpecs
 import com.caravpicker.core.domain.PartSpecs
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.domain.SpeakerSpecs
+import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SubwooferSpecs
+import com.caravpicker.core.domain.TweeterSpecs
 import com.caravpicker.tools.importer.Http
 import com.caravpicker.tools.importer.ShopifyProduct
 import com.caravpicker.tools.importer.ShopifyVariant
@@ -22,9 +24,11 @@ import com.caravpicker.tools.importer.priceCents
 import com.caravpicker.tools.importer.productId
 import com.caravpicker.tools.importer.shopifyProducts
 import com.caravpicker.tools.importer.skip
+import com.caravpicker.tools.importer.soldSingly
 import com.caravpicker.tools.importer.speakerKind
 import com.caravpicker.tools.importer.speakerSize
 import com.caravpicker.tools.importer.subSize
+import com.caravpicker.tools.importer.tweeterKind
 import com.caravpicker.tools.importer.tableRows
 import com.caravpicker.tools.importer.variantUrl
 import com.caravpicker.tools.importer.voiceCoils
@@ -45,7 +49,11 @@ class CtSoundsSource : Source {
             val model = product.title.substringBefore("//").trim()
             val build: (ShopifyVariant) -> Product = when (product.productType) {
                 "Motor Vehicle Subwoofers" -> { variant -> subwoofer(product, variant, model, table) }
-                "Motor Vehicle Speakers" -> { variant -> part(product, variant, model, speaker(product, table)) }
+                "Motor Vehicle Speakers" -> if (product.title.contains("tweeter", ignoreCase = true)) {
+                    { variant -> part(product, variant, model, tweeter(product, table)) }
+                } else {
+                    { variant -> part(product, variant, model, speaker(product, table)) }
+                }
                 "Motor Vehicle Amplifiers", "Amplifiers" -> { variant -> part(product, variant, model, amplifier(table)) }
                 else -> continue
             }
@@ -71,19 +79,35 @@ class CtSoundsSource : Source {
         )
     }
 
-    private fun speaker(product: ShopifyProduct, table: SpecTable) = SpeakerSpecs(
-        size = speakerSize(table["Speaker Size", "Speaker Type"]) ?: skip("size not listed"),
-        kind = speakerKind(table["Speaker Type", "Product Type"] ?: product.title)
-            ?: skip("not a coaxial, component or midrange speaker"),
+    private fun speaker(product: ShopifyProduct, table: SpecTable): SpeakerSpecs {
+        val kind = speakerKind(table["Speaker Type", "Product Type"] ?: product.title)
+            ?: skip("not a coaxial, component or midrange speaker")
+        return SpeakerSpecs(
+            size = speakerSize(table["Speaker Size", "Speaker Type"]) ?: skip("size not listed"),
+            kind = kind,
+            rmsWatts = wattsPerSpeaker(table["Power Per Speaker", "RMS Power (per speaker)", "RMS Power"]) ?: skip("no RMS rating"),
+            ohms = ohms(table["Impedance Per Speaker", "Impedance", "Voice Coil Configuration"]) ?: skip("no impedance"),
+            sensitivityDb = number(table["Sensitivity", "Output SPL (@1w/1m)"]),
+            mountingDepthInches = inches(table["Mounting Depth"]),
+            soldSingly = soldSingly(titleEnding(product)) ?: if (kind == SpeakerKind.Midrange) skip(NOT_SINGLE_OR_PAIR) else false,
+        )
+    }
+
+    private fun tweeter(product: ShopifyProduct, table: SpecTable) = TweeterSpecs(
+        kind = tweeterKind(product.title) ?: skip("tweeter type not stated"),
+        sizeInches = inches(table["Speaker Size", "Tweeter Size"]) ?: inches(product.title) ?: skip("size not listed"),
         rmsWatts = wattsPerSpeaker(table["Power Per Speaker", "RMS Power (per speaker)", "RMS Power"]) ?: skip("no RMS rating"),
         ohms = ohms(table["Impedance Per Speaker", "Impedance", "Voice Coil Configuration"]) ?: skip("no impedance"),
         sensitivityDb = number(table["Sensitivity", "Output SPL (@1w/1m)"]),
-        mountingDepthInches = inches(table["Mounting Depth"]),
+        soldSingly = soldSingly(titleEnding(product)) ?: skip(NOT_SINGLE_OR_PAIR),
     )
+
+    /** CT Sounds ends its titles with how it's sold: "TX-35D // 3.5" Super Tweeters, Pair". */
+    private fun titleEnding(product: ShopifyProduct): String = product.title.substringAfterLast(',')
 
     private fun amplifier(table: SpecTable) = AmplifierSpecs(
         channels = channelCount(table["Amplifier Type"]) ?: skip("no channel count"),
-        ampClass = classField(table["Amplifier Circuitry"]) ?: skip("class not stated"),
+        ampClass = classField(table["Amplifier Circuitry"]),
         ratings = table.ratings().ifEmpty { skip("no RMS ratings") },
         fuseAmps = amps(table["Recommended Fuse"]),
     )
@@ -95,10 +119,12 @@ class CtSoundsSource : Source {
         priceCents = variant.priceCents(),
         sourceUrl = product.variantUrl(STORE, variant),
         imageUrl = product.photoUrl(variant),
+        cartId = variant.id.toString(),
         specs = specs,
     )
 
     private companion object {
+        const val NOT_SINGLE_OR_PAIR = "doesn't say if it's sold single or in pairs"
         // The bare domain also lists a dead address that Java's HTTP client won't fall back from.
         const val STORE = "https://www.ctsounds.com"
     }

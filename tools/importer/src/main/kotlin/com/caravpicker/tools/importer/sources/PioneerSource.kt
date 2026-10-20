@@ -29,6 +29,7 @@ import com.caravpicker.tools.importer.priceCents
 import com.caravpicker.tools.importer.productId
 import com.caravpicker.tools.importer.ratingsInText
 import com.caravpicker.tools.importer.shopifyProducts
+import com.caravpicker.tools.importer.shopifyReviewsRating
 import com.caravpicker.tools.importer.skip
 import com.caravpicker.tools.importer.speakerKind
 import com.caravpicker.tools.importer.speakerSize
@@ -59,6 +60,7 @@ class PioneerSource : Source {
                 isOffTopic(product) -> result.skip(product.title, "reconditioned or a bundle")
                 !variant.available -> result.skip(model, "out of stock")
                 else -> result.add(model) {
+                    val page = http.get(product.pageUrl(STORE))
                     Product(
                         id = productId("pioneer", model),
                         brand = name,
@@ -66,7 +68,9 @@ class PioneerSource : Source {
                         priceCents = variant.priceCents(),
                         sourceUrl = product.pageUrl(STORE),
                         imageUrl = product.photoUrl(variant),
-                        specs = build(specTable(http.get(product.pageUrl(STORE)))),
+                        cartId = variant.id.toString(),
+                        specs = build(specTable(page)),
+                        rating = shopifyReviewsRating(page),
                     )
                 }
             }
@@ -131,7 +135,7 @@ class PioneerSource : Source {
         val ratings = ampRatings(found, channels) ?: skip("two different ratings for one load")
         return AmplifierSpecs(
             channels = channels,
-            ampClass = classField(table["Amplifier Class"]) ?: ampClass(product.title) ?: skip("class not stated"),
+            ampClass = classField(table["Amplifier Class"]) ?: ampClass(product.title),
             ratings = ratings.ifEmpty { skip("no RMS ratings") },
             fuseAmps = amps(table["Fuse Rating"]),
         )

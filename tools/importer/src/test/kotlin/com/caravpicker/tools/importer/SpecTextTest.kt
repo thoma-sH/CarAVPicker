@@ -4,6 +4,7 @@ import com.caravpicker.core.domain.AmpClass
 import com.caravpicker.core.domain.PowerRating
 import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SpeakerSize
+import com.caravpicker.core.domain.TweeterKind
 import com.caravpicker.tools.importer.sources.speakerModelName
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
@@ -135,11 +136,41 @@ class SpecTextTest {
     }
 
     @Test
+    fun proAudioSpeakersAreMidrangesButHornsAreNot() {
+        assertEquals(SpeakerKind.Midrange, speakerKind("DOWN4SOUND | PRO AUDIO 6.5\" D4S-65 V2 MIDRANGE | 200W RMS | 4 OHM - SINGLE"))
+        assertEquals(SpeakerKind.Midrange, speakerKind("DOWN4SOUND | HEXICONE XMR 65 | 6.5\" CARBON FIBER PRO AUDIO SPEAKER | 200W RMS | 4 OHM"))
+        assertNull(speakerKind("PRO-DN 2\" Throat Bolt On Compression Driver with Spacer"))
+    }
+
+    @Test
+    fun tweeterKindsComeFromTheTitle() {
+        assertEquals(TweeterKind.Bullet, tweeterKind("3.8\" Super Bullet Tweeter | 250W RMS 1.5\" Titanium 4-Ohm Vc"))
+        assertEquals(TweeterKind.Horn, tweeterKind("TX-35D // 3.5\" 480 Watt Titanium Super Tweeters, Pair"))
+        assertEquals(TweeterKind.Horn, tweeterKind("4\" High Compression Neodymium Tweeter | 150W 1.25\" Polyimide"))
+        assertEquals(TweeterKind.Dome, tweeterKind("Club 194T 0.75 Inch Edge Driven Dome Car Tweeters - Pair"))
+        assertNull(tweeterKind("2\" Throat Bolt on Driver 360 Watts 2.5\" Polyimide Vc 8-Ohm"))
+        assertNull(tweeterKind("REF757T 0.75 Inch Car Tweeters - Pair"))
+    }
+
+    @Test
+    fun singleOrPairIsReadNeverGuessed() {
+        assertEquals(true, soldSingly("Single"))
+        assertEquals(true, soldSingly("Single Unit"))
+        assertEquals(true, soldSinglyInText("loud, clear, and responsive pro audio builds. SOLD INDIVIDUALLY"))
+        assertNull(soldSinglyInText("each is designed for a different type of system"))
+        assertEquals(false, soldSingly("Pair"))
+        assertEquals(false, soldSingly(" Pair"))
+        assertNull(soldSingly("Octagonal 8\" Mid-Range Loudspeaker 400 Watts Rms 8-Ohm"))
+    }
+
+    @Test
     fun worldWideStereoModelNamesStopBeforeTheSize() {
         assertEquals("Kappa 63XF", speakerModelName("Kappa 63XF 6-1/2\" (165mm) Two-way Car Speaker - Pair"))
         assertEquals("Stage3 968M", speakerModelName("Stage3 968M 6\" x 9\" 3-Way Speakers - Pair"))
         assertEquals("REF607FSL", speakerModelName("REF607FSL Shallow Mount 6.5 Inch 2 Way Coaxial Car Speakers"))
         assertEquals("Shock Wave 150W65", speakerModelName("Shock Wave 150W65 6.5 Inch Midrange Car Speakers - Pair"))
+        assertEquals("KFC-X175", speakerModelName("KFC-X175 2-Way 6.5\" eXcelon Coaxial Speakers - Pair"))
+        assertEquals("DMX958XR", speakerModelName("DMX958XR eXcelon 6.8\" Digital Multimedia Bluetooth Receiver"))
     }
 
     @Test
@@ -190,6 +221,41 @@ class SpecTextTest {
     @Test
     fun twoFiguresForOneLoadGiveNoRatings() {
         assertNull(ampRatings(listOf(TextRating(2.0, 500, 1), TextRating(2.0, 900, 1)), 1))
+    }
+
+    @Test
+    fun preoutsInHeadUnitDescriptions() {
+        assertEquals(3, preoutCount("Front USB & AUX IN 3 Preouts 5.0V Amazon Alexa Compatible"))
+        assertEquals(3, preoutCount("Built-in Bluetooth, HD Radio & WiFi 3 Pre outs 5V Smartphone Connectivity"))
+        assertEquals(3, preoutCount("2 Preouts 2.5V & Subwoofer Out Wireless Mirroring"))
+        assertEquals(3, preoutCount("can be added using the three sets of true 4V preamp outputs with front, rear, and subwoofer control"))
+        assertEquals(3, preoutCount("With three pre-outs you can add components of your choice"))
+        assertEquals(3, preoutCount("16-band EQ 4V/6CH Preamp Outputs Subwoofer Controls"))
+        assertEquals(3, preoutCount("The JBL Legend 700 features 6ch/ 4-volt preamp outputs (Front/Rear/Subwoofer)."))
+        assertEquals(3, preoutCount("Short Chassis Design Front, Rear, Sub Preouts - 2.5V Rear Camera Input"))
+        // A voltage isn't a count, and "subwoofer via pre-out" doesn't say how many.
+        assertNull(preoutCount("Higher resolution 5 Volt RCA Pre-outs"))
+        assertNull(preoutCount("each of the 5 addressable channels (4 speakers + subwoofer via pre-out)"))
+    }
+
+    @Test
+    fun preoutVoltage() {
+        assertEquals(5.0, preoutVolts("3 Preouts 5.0V")!!, 0.0)
+        assertEquals(2.5, preoutVolts("Front, Rear, Sub Preouts - 2.5V")!!, 0.0)
+        assertEquals(4.0, preoutVolts("three sets of true 4V preamp outputs")!!, 0.0)
+        assertEquals(5.0, preoutVolts("5 Volt RCA Pre-outs")!!, 0.0)
+        assertEquals(4.0, preoutVolts("4V/6CH Preamp Outputs")!!, 0.0)
+        assertEquals(4.0, preoutVolts("6ch/ 4-volt preamp outputs")!!, 0.0)
+        assertNull(preoutVolts("Three pre-outs mean you can hook up external amplifiers"))
+    }
+
+    @Test
+    fun subCountsInBoxNames() {
+        assertEquals(1, subCount("American Bass Single 12\" XFL Ported Enclosure"))
+        assertEquals(2, subCount("American Bass Dual 15\" XMAXXX Monster Ported Enclosure"))
+        assertEquals(3, subCount("Triple 12\""))
+        assertEquals(3, subCount("TRU SPEC Prefab Three 10\" Sub Up Port Back Subwoofer Enclosure"))
+        assertNull(subCount("Sealed"))
     }
 
     @Test

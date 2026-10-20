@@ -5,14 +5,19 @@ import com.caravpicker.core.domain.Big3KitSpecs
 import com.caravpicker.core.domain.EnclosureSpecs
 import com.caravpicker.core.domain.PartSpecs
 import com.caravpicker.core.domain.Product
+import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SpeakerSpecs
+import com.caravpicker.core.domain.StoreRating
 import com.caravpicker.core.domain.SubwooferSpecs
+import com.caravpicker.core.domain.TweeterSpecs
 import com.caravpicker.core.domain.WiringKitSpecs
 import com.caravpicker.tools.importer.Http
 import com.caravpicker.tools.importer.Source
 import com.caravpicker.tools.importer.SourceResult
 import com.caravpicker.tools.importer.SpecTable
 import com.caravpicker.tools.importer.amps
+import com.caravpicker.tools.importer.boxMaterial
+import com.caravpicker.tools.importer.boxShape
 import com.caravpicker.tools.importer.boxType
 import com.caravpicker.tools.importer.cents
 import com.caravpicker.tools.importer.classField
@@ -25,10 +30,13 @@ import com.caravpicker.tools.importer.number
 import com.caravpicker.tools.importer.ohms
 import com.caravpicker.tools.importer.productId
 import com.caravpicker.tools.importer.skip
+import com.caravpicker.tools.importer.soldSingly
 import com.caravpicker.tools.importer.speakerKind
 import com.caravpicker.tools.importer.speakerSize
 import com.caravpicker.tools.importer.storeJson
+import com.caravpicker.tools.importer.storeRating
 import com.caravpicker.tools.importer.subSize
+import com.caravpicker.tools.importer.tweeterKind
 import com.caravpicker.tools.importer.voiceCoils
 import com.caravpicker.tools.importer.watts
 import com.caravpicker.tools.importer.wattsPerSpeaker
@@ -41,6 +49,7 @@ import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.contentOrNull
 import org.jsoup.Jsoup
+import kotlin.text.RegexOption.IGNORE_CASE
 
 /**
  * Skar's product pages embed their data as JSON, and every page carries all the sizes and
@@ -54,14 +63,17 @@ class SkarSource : Source {
         val covered = mutableSetOf<String>()
         for (handle in productHandles(http)) {
             if (handle in covered) continue
-            val variants = variantsOn(http.get("$SITE/products/$handle"))
+            val page = pagePropsOn(http.get("$SITE/products/$handle"))
+            val variants = page?.product?.variants.orEmpty()
             if (variants.isEmpty()) result.skip(handle, "no product data on the page")
+            // The reviews are for the page's own product, not the rest of the series it lists.
+            val rating = page?.reviewsFromDb?.let { storeRating(it.avgRating, it.count) }
             for (variant in variants) {
                 variant.siteHandle?.let { covered += it }
                 if (!variant.currentlyInStock || variant.isDiscontinued) {
                     result.skip(variant.sku, "out of stock or discontinued")
                 } else {
-                    result.add(variant.sku) { product(variant) }
+                    result.add(variant.sku) { product(variant, rating.takeIf { variant.siteHandle == handle }) }
                 }
             }
         }
@@ -74,18 +86,18 @@ class SkarSource : Source {
             .filter { handle -> WANTED.any { it in handle.lowercase() } && UNWANTED.none { it in handle.lowercase() } }
             .toList()
 
-    private fun variantsOn(page: String): List<SkarVariant> {
-        val data = Jsoup.parse(page).getElementById("__NEXT_DATA__")?.data() ?: return emptyList()
-        return storeJson.decodeFromString<NextData>(data).props.pageProps.product?.variants.orEmpty()
+    private fun pagePropsOn(page: String): NextPageProps? {
+        val data = Jsoup.parse(page).getElementById("__NEXT_DATA__")?.data() ?: return null
+        return storeJson.decodeFromString<NextData>(data).props.pageProps
     }
 
-    private fun product(variant: SkarVariant): Product {
+    private fun product(variant: SkarVariant, rating: StoreRating?): Product {
         val table = variant.specTable()
         val specs = when (variant.category) {
             "subwoofers" -> subwoofer(table)
             "amplifiers" -> amplifier(table)
-            "speakers" -> speaker(table)
-            "empty-subwoofer-enclosures" -> enclosure(table)
+            "speakers" -> if (table["Type"].orEmpty().contains("tweeter", ignoreCase = true)) tweeter(variant, table) else speaker(table)
+            "empty-subwoofer-enclosures" -> enclosure(variant, table)
             "amplifier-wiring-kits" -> wiringKit(table)
             else -> skip("${variant.category} aren't listed")
         }
@@ -98,6 +110,7 @@ class SkarSource : Source {
             sourceUrl = SITE + path.replace(" ", "%20"),
             imageUrl = variant.image?.url,
             specs = specs,
+            rating = rating,
         )
     }
 
@@ -116,27 +129,61 @@ class SkarSource : Source {
 
     private fun amplifier(table: SpecTable) = AmplifierSpecs(
         channels = table["Output Channels"]?.toIntOrNull() ?: skip("no channel count"),
-        ampClass = classField(table["Class"]) ?: skip("class not stated"),
+        ampClass = classField(table["Class"]),
         ratings = table.ratings().ifEmpty { skip("no RMS ratings") },
         fuseAmps = amps(table["Fuse Rating"]),
     )
 
-    private fun speaker(table: SpecTable) = SpeakerSpecs(
-        size = speakerSize(table["Speaker Size", "Size"]) ?: skip("size not listed"),
-        kind = speakerKind(table["Type"]) ?: skip("not a coaxial, component or midrange speaker"),
-        rmsWatts = wattsPerSpeaker(table["RMS Power"]) ?: skip("no RMS rating"),
+    private fun speaker(table: SpecTable): SpeakerSpecs {
+        val kind = speakerKind(table["Type"]) ?: skip("not a coaxial, component or midrange speaker")
+        return SpeakerSpecs(
+            size = speakerSize(table["Speaker Size", "Size"]) ?: skip("size not listed"),
+            kind = kind,
+            rmsWatts = wattsPerSpeaker(table["RMS Power"]) ?: skip("no RMS rating"),
+            ohms = ohms(table["Voice Coil Impedance"]) ?: skip("no impedance"),
+            sensitivityDb = number(table["Sensitivity"]),
+            mountingDepthInches = inches(table["Mounting Depth"]),
+            soldSingly = soldSingly(table) ?: if (kind == SpeakerKind.Midrange) skip(NOT_SINGLE_OR_PAIR) else false,
+        )
+    }
+
+    private fun tweeter(variant: SkarVariant, table: SpecTable) = TweeterSpecs(
+        kind = tweeterKind(table["Type"]) ?: tweeterKind(variant.displayTitle) ?: skip("tweeter type not stated"),
+        sizeInches = inches(table["Speaker Size", "Size"]) ?: inches(variant.displayTitle) ?: skip("size not listed"),
+        rmsWatts = watts(table["RMS Power"]) ?: skip("no RMS rating"),
         ohms = ohms(table["Voice Coil Impedance"]) ?: skip("no impedance"),
         sensitivityDb = number(table["Sensitivity"]),
-        mountingDepthInches = inches(table["Mounting Depth"]),
+        soldSingly = soldSingly(table) ?: soldSingly(variant.displayTitle) ?: skip(NOT_SINGLE_OR_PAIR),
     )
 
-    private fun enclosure(table: SpecTable) = EnclosureSpecs(
+    /** "Sold As: Single Unit", or "Sold As Pair: No". */
+    private fun soldSingly(table: SpecTable): Boolean? =
+        soldSingly(table["Sold As"]) ?: when (table["Sold As Pair"]?.trim()?.lowercase()) {
+            "no" -> true
+            "yes" -> false
+            else -> null
+        }
+
+    /** Skar's "Length" is the side to side size; a wedge also lists its top depth, so the deeper of the two counts. */
+    private fun enclosure(variant: SkarVariant, table: SpecTable) = EnclosureSpecs(
         subSizeInches = subSize(table["Subwoofer Size"]) ?: skip("no sub size"),
         subCount = table["Fits How Many Subs", "Qty of Subwoofers"]?.toIntOrNull() ?: skip("no sub count"),
         boxType = boxType(table["Enclosure Type"]) ?: skip("box type not stated"),
         netCuFt = cubicFeet(table["Total Box Volume", "Internal Air Space of Enclosure"]) ?: skip("no box volume"),
         tuningHz = hertz(table["Tuning Frequency of Enclosure"]),
+        mountingDepthInches = inches(table["Subwoofer Maximum Mounting Depth"]),
+        widthInches = inches(table["Length"]),
+        heightInches = inches(table["Height"]),
+        depthInches = listOfNotNull(inches(table["Depth"]), inches(table["Depth 2 (Top) - Front to Back"])).maxOrNull(),
+        material = boxMaterial(table["Material Type"]),
+        shape = boxShape("${table["Subwoofer Direction"].orEmpty()} ${variant.displayTitle.orEmpty()}"),
+        vehicle = if (table["Fitment Type"].orEmpty().contains("vehicle", ignoreCase = true)) vehicleIn(variant.displayTitle) else null,
     )
+
+    /** "VS-2X12GM-2019-UP | 2019-Up Chevy Silverado Crew Cab Dual 12\" …" → the words before the sub count. */
+    private fun vehicleIn(title: String?): String? =
+        title?.substringAfter('|')?.split(Regex("""\b(?:single|dual|triple|quad)\b|\d\s*x\s*\d""", IGNORE_CASE))?.first()
+            ?.trim()?.trim('-', '|')?.removeSuffix("Compatible")?.trim()?.takeIf { it.length >= 4 }
 
     private fun wiringKit(table: SpecTable): PartSpecs {
         val gauge = gauge(table["Wiring Size"]) ?: skip("no wire gauge")
@@ -171,6 +218,7 @@ class SkarSource : Source {
     }
 
     private companion object {
+        const val NOT_SINGLE_OR_PAIR = "doesn't say if it's sold single or in pairs"
         const val SITE = "https://www.skaraudio.com"
 
         // Sitemap handles worth opening. Each page also lists the rest of its series.
@@ -189,7 +237,10 @@ private class NextData(val props: NextProps)
 private class NextProps(val pageProps: NextPageProps)
 
 @Serializable
-private class NextPageProps(val product: SkarProduct? = null)
+private class NextPageProps(val product: SkarProduct? = null, val reviewsFromDb: SkarReviews? = null)
+
+@Serializable
+private class SkarReviews(val count: Int? = null, val avgRating: Double? = null)
 
 @Serializable
 private class SkarProduct(val variants: List<SkarVariant> = emptyList())
@@ -197,6 +248,8 @@ private class SkarProduct(val variants: List<SkarVariant> = emptyList())
 @Serializable
 private class SkarVariant(
     val sku: String,
+    /** The listing's name, like "TX-T | 1-Inch 120 Watt Elite Series Silk Dome Tweeters (Pair)". */
+    val displayTitle: String? = null,
     val category: String? = null,
     val productPath: String? = null,
     val path: String? = null,

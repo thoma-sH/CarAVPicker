@@ -6,6 +6,7 @@ import com.caravpicker.core.domain.DinSize
 import com.caravpicker.core.domain.PowerRating
 import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SpeakerSize
+import com.caravpicker.core.domain.TweeterKind
 import com.caravpicker.core.domain.WireMaterial
 import kotlin.text.RegexOption.IGNORE_CASE
 
@@ -84,6 +85,14 @@ fun inches(text: String?): Double? {
 /** A subwoofer size in whole inches. 6.5" subs give null because the catalog only lists whole sizes. */
 fun subSize(text: String?): Int? = inches(text)?.takeIf { it % 1.0 == 0.0 }?.toInt()
 
+private val SUB_COUNTS = mapOf("single" to 1, "dual" to 2, "two" to 2, "triple" to 3, "three" to 3, "quad" to 4, "four" to 4)
+
+/** "Single 12\"", "Dual 10\"", "Three 10\"", "Quad" → how many subs a box holds. */
+fun subCount(text: String?): Int? {
+    val word = text?.let { Regex("""\b(single|dual|two|triple|three|quad|four)""", IGNORE_CASE).find(it) }?.groupValues?.get(1) ?: return null
+    return SUB_COUNTS.getValue(word.lowercase())
+}
+
 /** "6.5\"", "6-1/2\"", "6\" x 9\"", "6x9" → a size the catalog lists, or null. */
 fun speakerSize(text: String?): SpeakerSize? {
     if (text == null) return null
@@ -139,6 +148,39 @@ fun hertz(text: String?): Double? =
 fun preoutPairs(text: String?): Int? =
     text?.let { Regex("""(\d+)\s*-?\s*ch""", IGNORE_CASE).find(it) }?.let { (it.groupValues[1].toInt() + 1) / 2 }
 
+private const val PREOUTS = """pre[- ]?(?:amp\s*)?out(?:put)?s?\b"""
+private val COUNT_WORDS = mapOf("one" to 1, "two" to 2, "three" to 3, "four" to 4)
+
+/**
+ * Pairs of RCA preouts named in a head unit's description: "3 Preouts 5.0V", "three sets of
+ * true 4V preamp outputs", "4V/6CH Preamp Outputs", "Front, Rear, Sub Preouts". In "2 Preouts
+ * 2.5V & Subwoofer Out" the sub output counts as a third pair.
+ */
+fun preoutCount(text: String?): Int? {
+    if (text == null) return null
+    val counted = Regex(
+        """\b(\d|one|two|three|four)\s+(?:sets?\s+of\s+)?(?:true\s+)?(?:\d(?:\.\d+)?\s*-?\s*v(?:olts?)?\s+)?(?:rca\s+)?$PREOUTS""" +
+            """((?:\s*-?\s*\d(?:\.\d+)?\s*v)?\s*&\s*sub(?:woofer)?\s+out)?""",
+        IGNORE_CASE,
+    ).find(text)
+    if (counted != null) {
+        val count = counted.groupValues[1].lowercase().let { COUNT_WORDS[it] ?: it.toInt() }
+        return count + if (counted.groupValues[2].isEmpty()) 0 else 1
+    }
+    Regex("""(\d)\s*-?\s*ch\b[^.]{0,15}?$PREOUTS""", IGNORE_CASE).find(text)?.let { return (it.groupValues[1].toInt() + 1) / 2 }
+    val listed = Regex("""((?:front|rear|sub(?:woofer)?)(?:\s*(?:,|&|and)\s*(?:front|rear|sub(?:woofer)?))+)\s+$PREOUTS""", IGNORE_CASE)
+        .find(text) ?: return null
+    return Regex("""front|rear|sub""", IGNORE_CASE).findAll(listed.groupValues[1]).count()
+}
+
+/** "Preouts 5.0V", "Preouts - 2.5V", "true 4V preamp outputs", "5 Volt RCA Pre-outs", "4V/6CH Preamp Outputs" → volts. */
+fun preoutVolts(text: String?): Double? {
+    if (text == null) return null
+    val after = Regex("""$PREOUTS\s*-?\s*(\d(?:\.\d+)?)\s*v(?:olts?)?\b""", IGNORE_CASE).find(text)
+    val before = Regex("""(\d(?:\.\d+)?)\s*-?\s*v(?:olts?)?\b(?:\s*/\s*\d\s*ch)?\s+(?:rca\s+)?$PREOUTS""", IGNORE_CASE).find(text)
+    return (after ?: before)?.groupValues?.get(1)?.toDouble()
+}
+
 /** "4-Channel", "2CH", "Monoblock", "1" → channel count. */
 fun channelCount(text: String?): Int? {
     if (text == null) return null
@@ -188,15 +230,53 @@ fun ampClassInModel(model: String): AmpClass? =
  */
 fun speakerKind(text: String?): SpeakerKind? {
     if (text == null) return null
-    val speakerWords = Regex("""coax|speaker system|component (?:speaker|set)|mid[- ]?(?:range|bass)|loudspeaker""", IGNORE_CASE)
+    val speakerWords = Regex("""coax|speaker system|component (?:speaker|set)|mid[- ]?(?:range|bass)|loudspeaker|pro audio""", IGNORE_CASE)
     if (Regex("""tweeter|horn|driver""", IGNORE_CASE).containsMatchIn(text) && !speakerWords.containsMatchIn(text)) return null
     return when {
         Regex("""coax""", IGNORE_CASE).containsMatchIn(text) -> SpeakerKind.Coaxial
         Regex("""component""", IGNORE_CASE).containsMatchIn(text) -> SpeakerKind.Component
         Regex("""mid[- ]?(?:range|bass)""", IGNORE_CASE).containsMatchIn(text) -> SpeakerKind.Midrange
+        // A "pro audio speaker" or "pro audio driver" is a midrange, as long as it isn't a horn.
+        Regex("""pro audio""", IGNORE_CASE).containsMatchIn(text) &&
+            !Regex("""tweeter|horn|compression""", IGNORE_CASE).containsMatchIn(text) -> SpeakerKind.Midrange
         Regex("""\b(?:2|two|3|three)[- ]way\b""", IGNORE_CASE).containsMatchIn(text) -> SpeakerKind.Coaxial
         else -> null
     }
+}
+
+/**
+ * "Super Bullet Tweeter" → Bullet, "Super Tweeter" or a horn → Horn, "Silk Dome" → Dome. Null when
+ * the text doesn't say, or for a bare compression driver that still needs a horn.
+ */
+fun tweeterKind(text: String?): TweeterKind? = when {
+    text == null -> null
+    Regex("""\bdriver\b""", IGNORE_CASE).containsMatchIn(text) && !Regex("""tweeter""", IGNORE_CASE).containsMatchIn(text) -> null
+    Regex("""bullet""", IGNORE_CASE).containsMatchIn(text) -> TweeterKind.Bullet
+    Regex("""super\s*tweeter|horn|compression""", IGNORE_CASE).containsMatchIn(text) -> TweeterKind.Horn
+    Regex("""dome""", IGNORE_CASE).containsMatchIn(text) -> TweeterKind.Dome
+    else -> null
+}
+
+/**
+ * Whether a price is for one driver, from a short value or title: "Single", "Single Unit" and
+ * "each" say yes, "Pair" says no. Null when it says neither, or both.
+ */
+fun soldSingly(text: String?): Boolean? {
+    if (text == null) return null
+    soldSinglyInText(text)?.let { return it }
+    val single = Regex("""\bsingle\b|\beach\b""", IGNORE_CASE).containsMatchIn(text)
+    val pair = Regex("""\bpairs?\b""", IGNORE_CASE).containsMatchIn(text)
+    return if (single == pair) null else single
+}
+
+/**
+ * The same, from a long description, where only a plain statement counts: "sold individually"
+ * or "sold in pairs". Words like "each" turn up in marketing copy too often to trust there.
+ */
+fun soldSinglyInText(text: String?): Boolean? {
+    val match = text?.let { Regex("""sold\s+(individually|singly|as\s+a\s+single|as\s+a\s+pair|in\s+pairs?)""", IGNORE_CASE).find(it) }
+        ?: return null
+    return !match.groupValues[1].contains("pair", ignoreCase = true)
 }
 
 fun boxType(text: String?): BoxType? = when {
