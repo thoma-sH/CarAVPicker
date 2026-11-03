@@ -8,7 +8,6 @@ import com.caravpicker.core.domain.BoxShape
 import com.caravpicker.core.domain.EnclosureSpecs
 import com.caravpicker.core.domain.HeadUnitSpecs
 import com.caravpicker.core.domain.PartCategory
-import com.caravpicker.core.domain.PartSpecs
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SpeakerSpecs
@@ -26,13 +25,14 @@ sealed interface Facet {
 
 /**
  * Pick any of a part's values. A part with several values, like a head unit's features, has to
- * have every picked one when [matchAll] is set. Options are listed by [order], smallest first.
+ * have every picked one when [matchAll] is set. Options list in number order ("8\"" before
+ * "10\""), then alphabetically. [order] sets the order instead, for sizes like "Mono" and "4 ch".
  */
 class ChoiceFacet(
     override val key: String,
     @StringRes override val label: Int,
     val matchAll: Boolean = false,
-    val order: (Product) -> Double = { 0.0 },
+    val order: ((Product) -> Int)? = null,
     val values: (Product) -> List<String>,
 ) : Facet
 
@@ -50,7 +50,7 @@ class RangeFacet(
 fun PartCategory.facets(): List<Facet> {
     val price = RangeFacet("price", R.string.facet_price, "$", step = 1.0) { it.pairPriceCents / 100.0 }
     val brand = ChoiceFacet("brand", R.string.facet_brand) { listOf(it.brand) }
-    val size = ChoiceFacet("size", sizeLabel(), order = { it.specs.sizeOrder().toDouble() }) { listOf(it.specs.sizeLabel()) }
+    val size = ChoiceFacet("size", sizeLabel(), order = { it.specs.sizeOrder() }) { listOf(it.specs.sizeLabel()) }
     val rating = RangeFacet("rating", R.string.facet_rating, "★", step = 0.1) { it.rating?.stars }
     val store = ChoiceFacet("store", R.string.facet_store) { listOfNotNull(it.store?.displayName) }
     val specs = when (this) {
@@ -75,89 +75,89 @@ private fun PartCategory.sizeLabel(): Int = when (this) {
     else -> R.string.facet_size
 }
 
-private inline fun <reified S : PartSpecs> choice(
-    key: String,
-    @StringRes label: Int,
-    matchAll: Boolean = false,
-    crossinline order: (S) -> Double = { 0.0 },
-    crossinline values: (S) -> List<String>,
-) = ChoiceFacet(key, label, matchAll, order = { (it.specs as? S)?.let(order) ?: 0.0 }) { (it.specs as? S)?.let(values).orEmpty() }
-
-private inline fun <reified S : PartSpecs> range(key: String, @StringRes label: Int, unit: String, step: Double, crossinline value: (S) -> Double?) =
-    RangeFacet(key, label, unit, step) { (it.specs as? S)?.let(value) }
+// Each facet reads one spec. These return a part's specs when it's that kind of part, or null.
+private fun headUnit(part: Product) = part.specs as? HeadUnitSpecs
+private fun speaker(part: Product) = part.specs as? SpeakerSpecs
+private fun tweeter(part: Product) = part.specs as? TweeterSpecs
+private fun sub(part: Product) = part.specs as? SubwooferSpecs
+private fun amp(part: Product) = part.specs as? AmplifierSpecs
+private fun box(part: Product) = part.specs as? EnclosureSpecs
+private fun kit(part: Product) = part.specs as? WiringKitSpecs
+private fun big3(part: Product) = part.specs as? Big3KitSpecs
 
 private val headUnitFacets = listOf(
-    choice<HeadUnitSpecs>("features", R.string.facet_features, matchAll = true) { specs -> specs.features.sorted().map { it.label() } },
-    choice<HeadUnitSpecs>("preouts", R.string.facet_preouts, order = { it.preoutPairs.toDouble() }) { listOf(pairsLabel(it.preoutPairs)) },
-    range<HeadUnitSpecs>("preoutVolts", R.string.facet_preout_volts, "V", 0.1) { it.preoutVolts },
-    range<HeadUnitSpecs>("builtInPower", R.string.facet_built_in_power, "W", 1.0) { it.rmsWattsPerChannel?.toDouble() },
+    ChoiceFacet("features", R.string.facet_features, matchAll = true) { part ->
+        headUnit(part)?.features?.sorted()?.map { it.label() }.orEmpty()
+    },
+    ChoiceFacet("preouts", R.string.facet_preouts) { part -> listOfNotNull(headUnit(part)?.let { pairsLabel(it.preoutPairs) }) },
+    RangeFacet("preoutVolts", R.string.facet_preout_volts, "V", 0.1) { part -> headUnit(part)?.preoutVolts },
+    RangeFacet("builtInPower", R.string.facet_built_in_power, "W", 1.0) { part -> headUnit(part)?.rmsWattsPerChannel?.toDouble() },
 )
 
 private val speakerFacets = listOf(
-    choice<SpeakerSpecs>("kind", R.string.facet_type) { listOf(it.kind.label()) },
-    range<SpeakerSpecs>("rms", R.string.facet_rms, "W", 5.0) { it.rmsWatts.toDouble() },
-    choice<SpeakerSpecs>("impedance", R.string.facet_impedance, order = { it.ohms }) { listOf(it.ohms.ohmsLabel()) },
-    range<SpeakerSpecs>("sensitivity", R.string.facet_sensitivity, "dB", 0.5) { it.sensitivityDb },
-    range<SpeakerSpecs>("mountingDepth", R.string.facet_mounting_depth, "\"", 0.1) { it.mountingDepthInches },
-    choice<SpeakerSpecs>("soldAs", R.string.facet_sold_as) { listOf(soldAsLabel(it.soldSingly)) },
+    ChoiceFacet("kind", R.string.facet_type) { part -> listOfNotNull(speaker(part)?.kind?.label()) },
+    RangeFacet("rms", R.string.facet_rms, "W", 5.0) { part -> speaker(part)?.rmsWatts?.toDouble() },
+    ChoiceFacet("impedance", R.string.facet_impedance) { part -> listOfNotNull(speaker(part)?.ohms?.ohmsLabel()) },
+    RangeFacet("sensitivity", R.string.facet_sensitivity, "dB", 0.5) { part -> speaker(part)?.sensitivityDb },
+    RangeFacet("mountingDepth", R.string.facet_mounting_depth, "\"", 0.1) { part -> speaker(part)?.mountingDepthInches },
+    ChoiceFacet("soldAs", R.string.facet_sold_as) { part -> listOfNotNull(speaker(part)?.let { soldAsLabel(it.soldSingly) }) },
 )
 
 private val tweeterFacets = listOf(
-    choice<TweeterSpecs>("kind", R.string.facet_type) { listOf(it.kind.name) },
-    range<TweeterSpecs>("rms", R.string.facet_rms, "W", 5.0) { it.rmsWatts.toDouble() },
-    choice<TweeterSpecs>("impedance", R.string.facet_impedance, order = { it.ohms }) { listOf(it.ohms.ohmsLabel()) },
-    range<TweeterSpecs>("sensitivity", R.string.facet_sensitivity, "dB", 0.5) { it.sensitivityDb },
-    choice<TweeterSpecs>("soldAs", R.string.facet_sold_as) { listOf(soldAsLabel(it.soldSingly)) },
+    ChoiceFacet("kind", R.string.facet_type) { part -> listOfNotNull(tweeter(part)?.kind?.name) },
+    RangeFacet("rms", R.string.facet_rms, "W", 5.0) { part -> tweeter(part)?.rmsWatts?.toDouble() },
+    ChoiceFacet("impedance", R.string.facet_impedance) { part -> listOfNotNull(tweeter(part)?.ohms?.ohmsLabel()) },
+    RangeFacet("sensitivity", R.string.facet_sensitivity, "dB", 0.5) { part -> tweeter(part)?.sensitivityDb },
+    ChoiceFacet("soldAs", R.string.facet_sold_as) { part -> listOfNotNull(tweeter(part)?.let { soldAsLabel(it.soldSingly) }) },
 )
 
 private val subwooferFacets = listOf(
-    choice<SubwooferSpecs>("coil", R.string.facet_voice_coil, order = { it.voiceCoils * 10 + it.ohmsPerCoil }) { listOf(it.coilLabel()) },
-    range<SubwooferSpecs>("rms", R.string.facet_rms, "W", 25.0) { it.rmsWatts.toDouble() },
-    range<SubwooferSpecs>("mountingDepth", R.string.facet_mounting_depth, "\"", 0.1) { it.mountingDepthInches },
-    range<SubwooferSpecs>("sealedBox", R.string.facet_sealed_box, "ft³", 0.05) { it.sealedCuFt },
-    range<SubwooferSpecs>("portedBox", R.string.facet_ported_box, "ft³", 0.05) { it.portedCuFt },
+    ChoiceFacet("coil", R.string.facet_voice_coil) { part -> listOfNotNull(sub(part)?.coilLabel()) },
+    RangeFacet("rms", R.string.facet_rms, "W", 25.0) { part -> sub(part)?.rmsWatts?.toDouble() },
+    RangeFacet("mountingDepth", R.string.facet_mounting_depth, "\"", 0.1) { part -> sub(part)?.mountingDepthInches },
+    RangeFacet("sealedBox", R.string.facet_sealed_box, "ft³", 0.05) { part -> sub(part)?.sealedCuFt },
+    RangeFacet("portedBox", R.string.facet_ported_box, "ft³", 0.05) { part -> sub(part)?.portedCuFt },
 )
 
 private val amplifierFacets = listOf(
-    choice<AmplifierSpecs>("class", R.string.facet_class) { listOf(it.ampClass?.label()?.let { label -> "Class $label" } ?: NOT_STATED) },
-    range<AmplifierSpecs>("rms4", R.string.facet_rms_4, "W", 25.0) { it.rmsAt(4.0)?.toDouble() },
-    range<AmplifierSpecs>("rms2", R.string.facet_rms_2, "W", 25.0) { it.rmsAt(2.0)?.toDouble() },
-    range<AmplifierSpecs>("rms1", R.string.facet_rms_1, "W", 25.0) { it.rmsAt(1.0)?.toDouble() },
-    choice<AmplifierSpecs>("minimumLoad", R.string.facet_minimum_load, order = { it.minimumOhms }) { listOf(it.minimumOhms.ohmsLabel()) },
-    range<AmplifierSpecs>("fuse", R.string.facet_fuse, "A", 5.0) { it.fuseAmps?.toDouble() },
+    ChoiceFacet("class", R.string.facet_class) { part -> listOfNotNull(amp(part)?.let { classLabel(it) }) },
+    RangeFacet("rms4", R.string.facet_rms_4, "W", 25.0) { part -> amp(part)?.rmsAt(4.0)?.toDouble() },
+    RangeFacet("rms2", R.string.facet_rms_2, "W", 25.0) { part -> amp(part)?.rmsAt(2.0)?.toDouble() },
+    RangeFacet("rms1", R.string.facet_rms_1, "W", 25.0) { part -> amp(part)?.rmsAt(1.0)?.toDouble() },
+    ChoiceFacet("minimumLoad", R.string.facet_minimum_load) { part -> listOfNotNull(amp(part)?.minimumOhms?.ohmsLabel()) },
+    RangeFacet("fuse", R.string.facet_fuse, "A", 5.0) { part -> amp(part)?.fuseAmps?.toDouble() },
 )
 
 private val enclosureFacets = listOf(
-    choice<EnclosureSpecs>("subCount", R.string.facet_sub_count, order = { it.subCount.toDouble() }) { listOf(countLabel(it.subCount)) },
-    choice<EnclosureSpecs>("boxType", R.string.facet_box_type) { listOf(it.boxType.name) },
-    choice<EnclosureSpecs>("shape", R.string.facet_shape, order = { it.shape.ordinal.toDouble() }) { listOf(it.shape.label()) },
-    range<EnclosureSpecs>("netVolume", R.string.facet_net_volume, "ft³", 0.05) { it.netCuFt },
-    range<EnclosureSpecs>("volumePerSub", R.string.facet_volume_per_sub, "ft³", 0.05) { it.cuFtPerSub },
-    range<EnclosureSpecs>("tuning", R.string.facet_tuning, "Hz", 0.5) { it.tuningHz },
-    range<EnclosureSpecs>("portArea", R.string.facet_port_area, "sq in", 1.0) { it.portAreaSqIn },
-    // "Any sub" goes first, ahead of the brands a box can be cut for.
-    choice<EnclosureSpecs>("builtFor", R.string.facet_built_for, order = { if (it.builtFor == null) -1.0 else 0.0 }) {
-        listOf(it.builtFor?.brand ?: ANY_SUB)
+    ChoiceFacet("subCount", R.string.facet_sub_count) { part -> listOfNotNull(box(part)?.let { countLabel(it.subCount) }) },
+    ChoiceFacet("boxType", R.string.facet_box_type) { part -> listOfNotNull(box(part)?.boxType?.name) },
+    ChoiceFacet("shape", R.string.facet_shape) { part -> listOfNotNull(box(part)?.shape?.label()) },
+    RangeFacet("netVolume", R.string.facet_net_volume, "ft³", 0.05) { part -> box(part)?.netCuFt },
+    RangeFacet("volumePerSub", R.string.facet_volume_per_sub, "ft³", 0.05) { part -> box(part)?.cuFtPerSub },
+    RangeFacet("tuning", R.string.facet_tuning, "Hz", 0.5) { part -> box(part)?.tuningHz },
+    RangeFacet("portArea", R.string.facet_port_area, "sq in", 1.0) { part -> box(part)?.portAreaSqIn },
+    ChoiceFacet("builtFor", R.string.facet_built_for) { part -> listOfNotNull(box(part)?.let { it.builtFor?.brand ?: ANY_SUB }) },
+    ChoiceFacet("fit", R.string.facet_fit) { part ->
+        listOfNotNull(box(part)?.let { if (it.vehicle == null) UNIVERSAL else VEHICLE_SPECIFIC })
     },
-    choice<EnclosureSpecs>("fit", R.string.facet_fit) { listOf(if (it.vehicle == null) UNIVERSAL else VEHICLE_SPECIFIC) },
-    choice<EnclosureSpecs>("vehicle", R.string.facet_vehicle) { listOfNotNull(vehicleMake(it.vehicle)) },
-    choice<EnclosureSpecs>("material", R.string.facet_material) { listOfNotNull(it.material?.label()) },
-    range<EnclosureSpecs>("width", R.string.facet_width, "\"", 0.25) { it.widthInches },
-    range<EnclosureSpecs>("height", R.string.facet_height, "\"", 0.25) { it.heightInches },
-    range<EnclosureSpecs>("depth", R.string.facet_depth, "\"", 0.25) { it.depthInches },
-    range<EnclosureSpecs>("mountingDepth", R.string.facet_max_sub_depth, "\"", 0.1) { it.mountingDepthInches },
+    ChoiceFacet("vehicle", R.string.facet_vehicle) { part -> listOfNotNull(vehicleMake(box(part)?.vehicle)) },
+    ChoiceFacet("material", R.string.facet_material) { part -> listOfNotNull(box(part)?.material?.label()) },
+    RangeFacet("width", R.string.facet_width, "\"", 0.25) { part -> box(part)?.widthInches },
+    RangeFacet("height", R.string.facet_height, "\"", 0.25) { part -> box(part)?.heightInches },
+    RangeFacet("depth", R.string.facet_depth, "\"", 0.25) { part -> box(part)?.depthInches },
+    RangeFacet("mountingDepth", R.string.facet_max_sub_depth, "\"", 0.1) { part -> box(part)?.mountingDepthInches },
 )
 
 private val wiringKitFacets = listOf(
-    choice<WiringKitSpecs>("material", R.string.facet_material) { listOf(it.material.label()) },
-    range<WiringKitSpecs>("fuse", R.string.facet_fuse, "A", 5.0) { it.fuseAmps.toDouble() },
-    range<WiringKitSpecs>("length", R.string.facet_power_wire_length, "ft", 1.0) { it.powerLengthFeet?.toDouble() },
+    ChoiceFacet("material", R.string.facet_material) { part -> listOfNotNull(kit(part)?.material?.label()) },
+    RangeFacet("fuse", R.string.facet_fuse, "A", 5.0) { part -> kit(part)?.fuseAmps?.toDouble() },
+    RangeFacet("length", R.string.facet_power_wire_length, "ft", 1.0) { part -> kit(part)?.powerLengthFeet?.toDouble() },
 )
 
 private val big3Facets = listOf(
-    choice<Big3KitSpecs>("material", R.string.facet_material) { listOf(it.material.label()) },
-    range<Big3KitSpecs>("powerLength", R.string.facet_power_cable, "ft", 1.0) { it.powerCableFeet.toDouble() },
-    range<Big3KitSpecs>("groundLength", R.string.facet_ground_cable, "ft", 1.0) { it.groundCableFeet.toDouble() },
+    ChoiceFacet("material", R.string.facet_material) { part -> listOfNotNull(big3(part)?.material?.label()) },
+    RangeFacet("powerLength", R.string.facet_power_cable, "ft", 1.0) { part -> big3(part)?.powerCableFeet?.toDouble() },
+    RangeFacet("groundLength", R.string.facet_ground_cable, "ft", 1.0) { part -> big3(part)?.groundCableFeet?.toDouble() },
 )
 
 // Option names show in English, like the spec summaries.
@@ -168,7 +168,12 @@ private const val VEHICLE_SPECIFIC = "Vehicle-specific"
 
 private fun pairsLabel(pairs: Int) = if (pairs == 1) "1 pair" else "$pairs pairs"
 
-private fun countLabel(count: Int) = listOf("Single", "Dual", "Triple", "Quad").getOrElse(count - 1) { "$count subs" }
+private fun countLabel(count: Int) = if (count == 1) "1 sub" else "$count subs"
+
+private fun classLabel(specs: AmplifierSpecs): String {
+    val ampClass = specs.ampClass ?: return NOT_STATED
+    return "Class ${ampClass.label()}"
+}
 
 private fun soldAsLabel(single: Boolean) = if (single) "One at a time" else "Pair"
 

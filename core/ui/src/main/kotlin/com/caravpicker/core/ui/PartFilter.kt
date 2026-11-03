@@ -99,30 +99,48 @@ data class RangeState(
  * filters do, so picking it never leads to an empty list unless its count says 0.
  */
 fun facetStates(products: List<Product>, facets: List<Facet>, filter: PartFilter): List<FacetState> {
-    val searched = products.filter(filter::matchesQuery)
-    // passes[i][f]: product i gets past facet f. A product counts for facet f when it passes all the others.
-    val passes = searched.map { product -> BooleanArray(facets.size) { filter.passes(facets[it], product) } }
-    return facets.mapIndexedNotNull { index, facet ->
-        val others = searched.filterIndexed { i, _ -> passes[i].withIndex().all { (f, ok) -> ok || f == index } }
-        when (facet) {
-            is ChoiceFacet -> choiceState(facet, products, others, filter)
+    val searched = products.filter { filter.matchesQuery(it) }
+    // Parts that get past every facet. A facet with nothing picked counts from these.
+    val passingAll = searched.filter { filter.matches(it, facets) }
+    val states = mutableListOf<FacetState>()
+    for (facet in facets) {
+        val state = when (facet) {
+            is ChoiceFacet -> {
+                // A facet with picks counts its options against every other facet, but not itself.
+                val counted = if (filter.choices[facet.key].isNullOrEmpty()) {
+                    passingAll
+                } else {
+                    searched.filter { part -> facets.all { other -> other == facet || filter.passes(other, part) } }
+                }
+                choiceState(facet, products, counted, filter)
+            }
             is RangeFacet -> rangeState(facet, products, filter)
         }
+        if (state != null) states.add(state)
     }
+    return states
 }
 
-private fun choiceState(facet: ChoiceFacet, all: List<Product>, others: List<Product>, filter: PartFilter): ChoiceState? {
-    val order = mutableMapOf<String, Double>()
+private fun choiceState(facet: ChoiceFacet, all: List<Product>, counted: List<Product>, filter: PartFilter): ChoiceState? {
+    // Every option any part has, with the lowest order a part gives it.
+    val order = mutableMapOf<String, Int>()
     for (product in all) {
-        for (value in facet.values(product)) order[value] = minOf(order[value] ?: Double.MAX_VALUE, facet.order(product))
+        for (value in facet.values(product)) {
+            val rank = facet.order?.invoke(product) ?: 0
+            order[value] = minOf(order[value] ?: rank, rank)
+        }
     }
     if (order.size < 2) return null
-    val counts = others.flatMap(facet.values).groupingBy { it }.eachCount()
+
+    val counts = mutableMapOf<String, Int>()
+    for (product in counted) {
+        for (value in facet.values(product)) counts[value] = (counts[value] ?: 0) + 1
+    }
     val picked = filter.choices[facet.key].orEmpty()
-    val options = order.keys
-        .sortedWith(compareBy<String> { order.getValue(it) }.thenBy(NaturalOrder) { it })
-        .map { ChoiceOption(it, counts[it] ?: 0, it in picked) }
-    return ChoiceState(facet, options)
+    val sorted = order.keys.sortedWith(
+        compareBy<String>({ order[it] }, { leadingNumber(it) ?: Double.MAX_VALUE }, { it.lowercase() }),
+    )
+    return ChoiceState(facet, sorted.map { ChoiceOption(it, counts[it] ?: 0, it in picked) })
 }
 
 private fun rangeState(facet: RangeFacet, all: List<Product>, filter: PartFilter): RangeState? {
@@ -134,13 +152,5 @@ private fun rangeState(facet: RangeFacet, all: List<Product>, filter: PartFilter
     return RangeState(facet, bounds, filter.ranges[facet.key] ?: bounds)
 }
 
-/** Sorts "8\"" before "10\"" and "2 pairs" before "12 pairs" by reading leading numbers as numbers. */
-private object NaturalOrder : Comparator<String> {
-    private val number = Regex("""^\d+(?:\.\d+)?""")
-
-    override fun compare(a: String, b: String): Int {
-        val x = number.find(a)?.value?.toDouble()
-        val y = number.find(b)?.value?.toDouble()
-        return if (x != null && y != null && x != y) x.compareTo(y) else a.compareTo(b, ignoreCase = true)
-    }
-}
+/** "8\"" → 8.0 and "2 pairs" → 2.0, so 8" sorts before 10". Null when the option doesn't start with a number. */
+private fun leadingNumber(option: String): Double? = Regex("""^\d+(?:\.\d+)?""").find(option)?.value?.toDouble()
