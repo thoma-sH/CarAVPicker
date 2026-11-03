@@ -3,14 +3,17 @@ package com.caravpicker.tools.importer
 import com.caravpicker.core.domain.Catalog
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.domain.Store
+import com.caravpicker.tools.importer.sources.AmericanBassSource
 import com.caravpicker.tools.importer.sources.BassheadSupplySource
 import com.caravpicker.tools.importer.sources.CtSoundsSource
 import com.caravpicker.tools.importer.sources.Down4SoundSource
 import com.caravpicker.tools.importer.sources.Ds18Source
 import com.caravpicker.tools.importer.sources.GatelySource
 import com.caravpicker.tools.importer.sources.MassiveAudioSource
+import com.caravpicker.tools.importer.sources.OnlineCarStereoSource
 import com.caravpicker.tools.importer.sources.PioneerSource
 import com.caravpicker.tools.importer.sources.ProlineXSource
+import com.caravpicker.tools.importer.sources.PrvAudioSource
 import com.caravpicker.tools.importer.sources.SkarSource
 import com.caravpicker.tools.importer.sources.SoundSkinsSource
 import com.caravpicker.tools.importer.sources.SundownSource
@@ -51,7 +54,7 @@ fun main() {
     val sources = listOf(
         SkarSource(), SundownSource(), Ds18Source(), PioneerSource(), CtSoundsSource(), Down4SoundSource(),
         WorldWideStereoSource(), MassiveAudioSource(), GatelySource(), BassheadSupplySource(), ProlineXSource(),
-        SoundSkinsSource(), TruSpecSource(),
+        SoundSkinsSource(), TruSpecSource(), OnlineCarStereoSource(), AmericanBassSource(), PrvAudioSource(),
     )
     val results = sources.map { source ->
         println("Reading ${source.name}...")

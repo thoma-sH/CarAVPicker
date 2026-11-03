@@ -74,9 +74,9 @@ fun cubicFeet(text: String?): Double? =
     text?.let { Regex("""(\d*\.?\d+)\s*(?:cu\.?\s*f(?:ee)?t|cubic\s*f(?:ee)?t|ft3|ft³)""", IGNORE_CASE).find(it) }
         ?.groupValues?.get(1)?.toDouble()
 
-/** "7.61\"", "6-1/8\"", "15-Inch" → inches. */
+/** "7.61\"", "6-1/8\"", "15-Inch", "12″" → inches. */
 fun inches(text: String?): Double? {
-    val match = text?.let { Regex("""(\d+(?:\.\d+)?)(?:[- ](\d+)/(\d+))?\s*(?:["”]|''|-?inch(?:es)?\b|in\b)""", IGNORE_CASE).find(it) }
+    val match = text?.let { Regex("""(\d+(?:\.\d+)?)(?:[- ](\d+)/(\d+))?\s*(?:["”″]|''|-?inch(?:es)?\b|in\b)""", IGNORE_CASE).find(it) }
         ?: return null
     val (whole, numerator, denominator) = match.destructured
     return whole.toDouble() + if (numerator.isEmpty()) 0.0 else numerator.toDouble() / denominator.toDouble()

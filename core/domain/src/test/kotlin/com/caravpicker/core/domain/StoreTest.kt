@@ -63,6 +63,14 @@ class StoreTest {
     }
 
     @Test
+    fun prvAddsOnePartAtATime() {
+        // Checked 2026-11-02: the link puts the tweeters in the cart of whoever opens it.
+        val tweeter = part("https://prvaudio.com/products/tw700ti-cr/", "9826")
+        assertEquals("https://prvaudio.com/?add-to-cart=9826&quantity=2", Store.PrvAudio.addToCartUrl(tweeter, 2))
+        assertNull(Store.PrvAudio.checkoutUrl(listOf(BuildLine(tweeter, 2))))
+    }
+
+    @Test
     fun skarAndMissingIdsHaveNoCartLink() {
         assertNull(Store.Skar.addToCartUrl(part("https://www.skaraudio.com/products/evl", "EVL-12-D2")))
         assertNull(Store.Pioneer.addToCartUrl(part("https://usa.pioneer/products/x", null)))

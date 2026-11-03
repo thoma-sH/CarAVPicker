@@ -20,6 +20,9 @@ class SpecTable(rows: List<Pair<String, String>>) {
 
     val isEmpty: Boolean get() = rows.isEmpty()
 
+    /** Every row, with its label lowercased the way [get] compares them. */
+    val entries: Map<String, String> get() = rows
+
     /** The value of the first of [labels] that the table has. */
     operator fun get(vararg labels: String): String? =
         labels.firstNotNullOfOrNull { rows[normalizeLabel(it)] }

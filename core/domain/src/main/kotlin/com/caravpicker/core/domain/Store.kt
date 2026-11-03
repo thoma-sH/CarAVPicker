@@ -22,13 +22,15 @@ enum class Store(val displayName: String, val host: String) {
     SoundSkins("SoundSkins", "soundskinsglobal.com"),
     GpCarAudio("GP Car Audio", "gpcaraudio.com"),
     Abt("Abt", "www.abt.com"),
-    OnlineCarStereo("Online Car Stereo", "www.onlinecarstereo.com");
+    OnlineCarStereo("Online Car Stereo", "www.onlinecarstereo.com"),
+    AmericanBass("American Bass", "americanbassusa.com"),
+    PrvAudio("PRV Audio", "prvaudio.com");
 
     /** Skar's cart only works through its own site, so its parts link to their page instead. */
     val hasCartLinks: Boolean get() = this != Skar
 
     /** True when one link can open checkout with several parts already in the cart. */
-    val hasCheckoutLinks: Boolean get() = hasCartLinks && this !in setOf(Down4Sound, Abt, OnlineCarStereo)
+    val hasCheckoutLinks: Boolean get() = hasCartLinks && this !in setOf(Down4Sound, Abt, OnlineCarStereo, PrvAudio)
 
     /** A link that puts [quantity] of [product] in this store's cart, or null when there's no such link. */
     fun addToCartUrl(product: Product, quantity: Int = 1): String? {
@@ -38,6 +40,7 @@ enum class Store(val displayName: String, val host: String) {
                 product.cartOptions.entries.joinToString("") { (field, value) -> "&${encode(field)}=${encode(value)}" }
             Abt -> "https://$host/resources/pages/cart.php?action=add&product_id=$id&added_from=product&quantity=$quantity"
             OnlineCarStereo -> "https://$host/CarAudio/AddToCart.aspx?ProductID=$id&Qty=$quantity"
+            PrvAudio -> "https://$host/?add-to-cart=$id&quantity=$quantity"
             else -> "https://$host/cart/add?id=$id&quantity=$quantity"
         }
     }

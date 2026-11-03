@@ -62,6 +62,7 @@ class SpecTextTest {
         assertEquals(6.125, inches("6-1/8\"")!!, 0.001)
         assertEquals(11.19, inches("11.19” / 284mm")!!, 0.001)
         assertEquals(15.0, inches("15-Inch")!!, 0.001)
+        assertEquals(12.0, inches("Godzilla 12″ Car Subwoofer")!!, 0.001)
         assertEquals(12, subSize("12\""))
         assertNull(subSize("6.5\""))
     }
