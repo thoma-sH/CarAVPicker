@@ -36,7 +36,16 @@ class Http(cacheRoot: File) {
             .header("User-Agent", USER_AGENT)
             .timeout(Duration.ofSeconds(60))
             .build()
-        val response = send(request)
+        var response = send(request)
+        // A store that says it's busy (HTTP 429) gets a pause, then another try.
+        var tries = 1
+        while (response.statusCode() == 429 && tries < ATTEMPTS) {
+            val pause = response.headers().firstValue("Retry-After").orElse("").toLongOrNull() ?: BUSY_PAUSE_SECONDS
+            println("    $url: the store is busy, waiting $pause s")
+            Thread.sleep(pause * 1000)
+            response = send(request)
+            tries++
+        }
         lastRequestAt = System.currentTimeMillis()
         requestCount++
 
@@ -70,6 +79,7 @@ class Http(cacheRoot: File) {
         const val MIN_GAP_MILLIS = 1_000L
         const val ATTEMPTS = 3
         const val RETRY_PAUSE_MILLIS = 5_000L
+        const val BUSY_PAUSE_SECONDS = 60L
         const val USER_AGENT = "CarAVPickerImporter/1.0 (student project; refreshes a parts list about once a month)"
     }
 }
