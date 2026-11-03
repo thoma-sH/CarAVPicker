@@ -34,9 +34,9 @@ class CatalogFileTest {
         val minimums = mapOf(
             PartCategory.HeadUnit to 45,
             PartCategory.Speaker to 280,
-            PartCategory.Tweeter to 25,
-            PartCategory.Subwoofer to 200,
-            PartCategory.Amplifier to 90,
+            PartCategory.Tweeter to 40,
+            PartCategory.Subwoofer to 280,
+            PartCategory.Amplifier to 100,
             PartCategory.Enclosure to 1_700,
             PartCategory.WiringKit to 8,
             PartCategory.Electrical to 3,
@@ -60,6 +60,30 @@ class CatalogFileTest {
         mapOf("Kenwood" to 8, "Alpine" to 2, "Sony" to 2).forEach { (brand, minimum) ->
             val count = catalog.products.count { it.brand == brand && it.specs is HeadUnitSpecs }
             assertTrue("$brand has $count head units", count >= minimum)
+        }
+    }
+
+    @Test
+    fun newSubBrandsAreIn() {
+        // Online Car Stereo carries the brands that don't sell online themselves; American Bass and PRV sell direct.
+        mapOf("JL Audio" to 5, "Kicker" to 25, "Rockford Fosgate" to 8, "American Bass" to 50).forEach { (brand, minimum) ->
+            val count = catalog.products.count { it.brand == brand && it.specs is SubwooferSpecs }
+            assertTrue("$brand has $count subs", count >= minimum)
+        }
+        val prv = catalog.products.count { it.brand == "PRV Audio" && it.specs is TweeterSpecs }
+        assertTrue("PRV Audio has $prv tweeters", prv >= 15)
+    }
+
+    @Test
+    fun priceTablesArePlausible() {
+        val shared = catalog.products.filter { it.offers.isNotEmpty() }
+        assertTrue("${shared.size} parts at more than one store", shared.size >= 2)
+        shared.forEach { part ->
+            val stores = part.atEveryStore().map { it.store }
+            assertTrue("${part.id} lists a store twice or one the app doesn't know", null !in stores && stores.size == stores.toSet().size)
+            part.offers.forEach { offer ->
+                assertTrue(part.id, offer.priceCents >= part.priceCents && offer.sourceUrl.startsWith("https://"))
+            }
         }
     }
 
