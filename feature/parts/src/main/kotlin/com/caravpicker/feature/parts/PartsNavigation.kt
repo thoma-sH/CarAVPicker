@@ -46,12 +46,13 @@ fun NavGraphBuilder.partsScreens(
     }
     composable<PartListRoute> { entry ->
         val category = entry.toRoute<PartListRoute>().category
-        val viewModel = viewModel { PartListViewModel(repository, category) }
+        val viewModel = viewModel { PartListViewModel(repository, buildRepository, category) }
         val uiState by viewModel.uiState.collectAsStateWithLifecycle()
         PartListScreen(
             category = category,
             uiState = uiState,
             onFilterChange = viewModel::setFilter,
+            onOnlyBoxesThatFitChange = viewModel::setOnlyBoxesThatFit,
             onPartClick = { navController.navigate(PartDetailRoute(it.id)) },
             onBack = { navController.navigateUp() },
         )

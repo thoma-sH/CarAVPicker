@@ -1,6 +1,8 @@
 package com.caravpicker.feature.parts.list
 
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.calculateEndPadding
 import androidx.compose.foundation.layout.calculateStartPadding
@@ -12,6 +14,7 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
@@ -20,10 +23,13 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import com.caravpicker.core.domain.BuildSub
 import com.caravpicker.core.domain.PartCategory
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.ui.BackButton
@@ -38,6 +44,7 @@ import com.caravpicker.core.ui.formatCount
 import com.caravpicker.core.ui.theme.CarAVTheme
 import com.caravpicker.core.ui.title
 import com.caravpicker.feature.parts.PreviewParts
+import com.caravpicker.feature.parts.R
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -45,6 +52,7 @@ fun PartListScreen(
     category: PartCategory,
     uiState: PartListUiState,
     onFilterChange: (PartFilter) -> Unit,
+    onOnlyBoxesThatFitChange: (Boolean) -> Unit,
     onPartClick: (Product) -> Unit,
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
@@ -82,6 +90,11 @@ fun PartListScreen(
                     end = padding.calculateEndPadding(layoutDirection),
                 ),
             ) {
+                val buildSub = uiState.buildSub
+                if (buildSub != null) {
+                    FitsBuildRow(buildSub, uiState.onlyBoxesThatFit, onOnlyBoxesThatFitChange)
+                    HorizontalDivider()
+                }
                 FilterBar(uiState.filter, onFilterChange, onOpenFilters = { filtersOpen = true })
                 HorizontalDivider()
                 LazyColumn(state = listState, contentPadding = PaddingValues(bottom = padding.calculateBottomPadding())) {
@@ -105,6 +118,27 @@ fun PartListScreen(
     }
 }
 
+/** Like PCPartPicker's compatibility filter: on by default, so the box list starts with boxes for the build's sub. */
+@Composable
+private fun FitsBuildRow(sub: BuildSub, checked: Boolean, onCheckedChange: (Boolean) -> Unit) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(start = 16.dp, end = 16.dp, top = 4.dp, bottom = 4.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text(text = stringResource(R.string.fits_build_title), style = MaterialTheme.typography.titleMedium)
+            Text(
+                text = stringResource(R.string.fits_build_sub, sub.count, sub.product.name),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        Switch(checked = checked, onCheckedChange = onCheckedChange)
+    }
+}
+
 @Preview
 @Composable
 private fun PartListScreenPreview() {
@@ -114,6 +148,7 @@ private fun PartListScreenPreview() {
             category = PartCategory.Subwoofer,
             uiState = PartListUiState.Loaded(products, PartFilter(), facetStates(products, PartCategory.Subwoofer.facets(), PartFilter())),
             onFilterChange = {},
+            onOnlyBoxesThatFitChange = {},
             onPartClick = {},
             onBack = {},
         )

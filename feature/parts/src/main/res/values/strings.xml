@@ -36,6 +36,8 @@
     <string name="section_prices">Prices at %1$d stores</string>
     <string name="price_add_to_cart">Add to cart</string>
     <string name="price_open_page">View</string>
+    <string name="fits_build_title">Fits my build</string>
+    <string name="fits_build_sub">Boxes for %1$d × %2$s</string>
 
     <string name="section_specs">Specs</string>
     <string name="section_find_it_at">Find it at</string>
