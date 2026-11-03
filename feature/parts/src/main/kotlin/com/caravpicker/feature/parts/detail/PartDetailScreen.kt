@@ -21,6 +21,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -46,10 +47,12 @@ import com.caravpicker.core.domain.SubwooferSpecs
 import com.caravpicker.core.domain.TweeterKind
 import com.caravpicker.core.domain.TweeterSpecs
 import com.caravpicker.core.domain.WiringKitSpecs
+import com.caravpicker.core.domain.pricedPerDriver
 import com.caravpicker.core.domain.startingQuantity
 import com.caravpicker.core.ui.BackButton
 import com.caravpicker.core.ui.PartImage
 import com.caravpicker.core.ui.PriceText
+import com.caravpicker.core.ui.RatingText
 import com.caravpicker.core.ui.SectionHeader
 import com.caravpicker.core.ui.StarLabel
 import com.caravpicker.core.ui.awgLabel
@@ -145,6 +148,15 @@ private fun PartDetail(
         }
         BuyButtons(product, inBuild, onAddToBuild, onOpenBuild)
 
+        if (product.offers.isNotEmpty()) {
+            val listings = product.atEveryStore()
+            SectionHeader(stringResource(R.string.section_prices, listings.size))
+            listings.forEach { listing ->
+                PriceRow(listing)
+                HorizontalDivider()
+            }
+        }
+
         SectionHeader(stringResource(R.string.section_specs))
         specRows(product.specs).forEach { (label, value) ->
             SpecRow(label, value)
@@ -196,6 +208,29 @@ private fun BuyButtons(product: Product, inBuild: Int, onAddToBuild: () -> Unit,
                     store?.displayName ?: hostOf(product.sourceUrl),
                 ),
             )
+        }
+    }
+}
+
+/** One store's price for the part, the way PCPartPicker lists them: the store, its reviews, the price and a buy link. */
+@Composable
+private fun PriceRow(listing: Product) {
+    val context = LocalContext.current
+    val store = listing.store
+    val cartUrl = store?.addToCartUrl(listing, listing.startingQuantity)
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(start = 16.dp, end = 4.dp, top = 6.dp, bottom = 6.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text(text = store?.displayName ?: hostOf(listing.sourceUrl), style = MaterialTheme.typography.titleMedium)
+            listing.rating?.let { RatingText(it) }
+        }
+        PriceText(listing.priceCents, each = listing.specs.pricedPerDriver)
+        TextButton(onClick = { openStoreLink(context, cartUrl ?: listing.sourceUrl) }) {
+            Text(stringResource(if (cartUrl != null) R.string.price_add_to_cart else R.string.price_open_page))
         }
     }
 }

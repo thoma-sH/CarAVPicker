@@ -1,8 +1,10 @@
 package com.caravpicker.tools.importer
 
 import com.caravpicker.core.domain.Catalog
+import com.caravpicker.core.domain.Offer
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.domain.Store
+import com.caravpicker.core.domain.pricedPerDriver
 import com.caravpicker.tools.importer.sources.AmericanBassSource
 import com.caravpicker.tools.importer.sources.BassheadSupplySource
 import com.caravpicker.tools.importer.sources.CtSoundsSource
@@ -61,19 +63,38 @@ fun main() {
         source.load(http)
     }
 
-    val offered = (results.flatMap { it.products } + curated.products.map(::withCartIdFromUrl))
+    val listings = (results.flatMap { it.products } + curated.products.map(::withCartIdFromUrl))
         .map { part -> curated.renamedIds[part.id]?.let { part.copy(id = it) } ?: part }
-        .groupBy { it.id }
-        // Colors of one model share an id, and so do a speaker's single and pair listings: keep
-        // whichever is the cheapest way to buy a pair.
-        .map { (_, listings) -> listings.minBy { it.pairPriceCents } }
-    val rejected = offered.mapNotNull { part -> problemWith(part)?.let { part to it } }.toMap()
+    val rejected = listings.mapNotNull { part -> problemWith(part)?.let { part to it } }.toMap()
     val keep = curated.keepIds + curated.products.map { it.id }
     // Only parts that made the catalog get their review page read, which keeps the run short.
-    val catalog = select(offered - rejected.keys).map { withJudgeMeRating(it, http) }
+    val catalog = select(withOtherStores(listings - rejected.keys)).map { withJudgeMeRating(it, http) }
 
     CATALOG_FILE.writeText(catalogJson.encodeToString(Catalog(LocalDate.now().toString(), catalog)) + "\n")
     printReport(results, rejected, catalog, keep, http.requestCount)
+}
+
+/**
+ * Listings with the same id are one part. Colors of a model share an id, and so do a speaker's
+ * single and pair listings and the same part at two stores. The cheapest way to buy a pair
+ * becomes the part, and the cheapest listing at each other store goes in its price table.
+ */
+private fun withOtherStores(listings: List<Product>): List<Product> {
+    val parts = mutableListOf<Product>()
+    for (sameId in listings.groupBy { it.id }.values) {
+        val sorted = sameId.sortedBy { it.pairPriceCents }
+        val cheapest = sorted.first()
+        val offers = mutableListOf<Offer>()
+        val storesSeen = mutableSetOf(cheapest.store)
+        for (other in sorted.drop(1)) {
+            // A store selling singles can't share a price table with one selling pairs.
+            if (other.store in storesSeen || other.specs.pricedPerDriver != cheapest.specs.pricedPerDriver) continue
+            storesSeen.add(other.store)
+            offers.add(Offer(other.sourceUrl, other.priceCents, other.rating, other.cartId, other.cartOptions))
+        }
+        parts.add(cheapest.copy(offers = offers))
+    }
+    return parts
 }
 
 /** Abt and Online Car Stereo put the number their cart takes right in the page address. */
@@ -121,6 +142,7 @@ private fun printReport(
     }
     println()
     println("Catalog: ${catalog.size} parts, ${catalog.count { it.rating != null }} with store ratings")
+    println("    ${catalog.count { it.offers.isNotEmpty() }} parts sold at more than one store")
     catalog.groupBy { it.category }.forEach { (category, parts) ->
         val brands = parts.groupingBy { it.brand }.eachCount().entries.joinToString { "${it.key} ${it.value}" }
         println("    $category ${parts.size} ($brands)")

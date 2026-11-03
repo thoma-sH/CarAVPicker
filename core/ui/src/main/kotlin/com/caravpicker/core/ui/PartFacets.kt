@@ -52,7 +52,7 @@ fun PartCategory.facets(): List<Facet> {
     val brand = ChoiceFacet("brand", R.string.facet_brand) { listOf(it.brand) }
     val size = ChoiceFacet("size", sizeLabel(), order = { it.specs.sizeOrder() }) { listOf(it.specs.sizeLabel()) }
     val rating = RangeFacet("rating", R.string.facet_rating, "★", step = 0.1) { it.rating?.stars }
-    val store = ChoiceFacet("store", R.string.facet_store) { listOfNotNull(it.store?.displayName) }
+    val store = ChoiceFacet("store", R.string.facet_store) { part -> part.atEveryStore().mapNotNull { it.store?.displayName } }
     val specs = when (this) {
         PartCategory.HeadUnit -> headUnitFacets
         PartCategory.Speaker -> speakerFacets

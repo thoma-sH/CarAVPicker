@@ -71,6 +71,18 @@ class StoreTest {
     }
 
     @Test
+    fun thePriceTableListsEveryStoreCheapestFirst() {
+        val atPioneer = part("https://usa.pioneer/products/dmh-w4660nex", "111").copy(
+            priceCents = 70_000,
+            offers = listOf(Offer("https://www.onlinecarstereo.com/CarAudio/p_1_Pioneer_DMH-W4660NEX.aspx", 65_000, cartId = "1")),
+        )
+        val listings = atPioneer.atEveryStore()
+        assertEquals(listOf(Store.OnlineCarStereo, Store.Pioneer), listings.map { it.store })
+        assertEquals(listOf(65_000, 70_000), listings.map { it.priceCents })
+        assertEquals("1", listings[0].cartId)
+    }
+
+    @Test
     fun skarAndMissingIdsHaveNoCartLink() {
         assertNull(Store.Skar.addToCartUrl(part("https://www.skaraudio.com/products/evl", "EVL-12-D2")))
         assertNull(Store.Pioneer.addToCartUrl(part("https://usa.pioneer/products/x", null)))

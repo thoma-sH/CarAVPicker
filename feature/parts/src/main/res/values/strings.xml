@@ -33,6 +33,10 @@
         <item quantity="other">%1$d parts · %2$s</item>
     </plurals>
 
+    <string name="section_prices">Prices at %1$d stores</string>
+    <string name="price_add_to_cart">Add to cart</string>
+    <string name="price_open_page">View</string>
+
     <string name="section_specs">Specs</string>
     <string name="section_find_it_at">Find it at</string>
     <string name="specs_from">Specs from %1$s</string>

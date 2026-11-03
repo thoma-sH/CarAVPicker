@@ -7,6 +7,7 @@ import com.caravpicker.core.domain.DinSize
 import com.caravpicker.core.domain.EnclosureSpecs
 import com.caravpicker.core.domain.HeadUnitFeature
 import com.caravpicker.core.domain.HeadUnitSpecs
+import com.caravpicker.core.domain.Offer
 import com.caravpicker.core.domain.PartCategory
 import com.caravpicker.core.domain.PartSpecs
 import com.caravpicker.core.domain.PowerRating
@@ -95,6 +96,17 @@ class PartFilterTest {
         assertEquals(listOf(ChoiceOption("12\"", 1, false), ChoiceOption("15\"", 1, false)), sizes.options)
         val brands = states.first { it.facet.key == "brand" } as ChoiceState
         assertEquals(listOf(ChoiceOption("Skar Audio", 2, true), ChoiceOption("Sundown Audio", 1, false)), brands.options)
+    }
+
+    @Test
+    fun theStoreFilterKnowsEveryStoreThatSellsAPart() {
+        val atTwoStores = evl12.copy(
+            sourceUrl = "https://www.skaraudio.com/products/evl-12",
+            offers = listOf(Offer("https://www.onlinecarstereo.com/CarAudio/p_1_Skar_EVL-12.aspx", 9_000)),
+        )
+        val store = subFacets.first { it.key == "store" } as ChoiceFacet
+        assertTrue(PartFilter().toggled(store, "Online Car Stereo").matches(atTwoStores, subFacets))
+        assertTrue(PartFilter().toggled(store, "Skar Audio").matches(atTwoStores, subFacets))
     }
 
     @Test
