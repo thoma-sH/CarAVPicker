@@ -5,6 +5,9 @@
 /.idea/
 .DS_Store
 build/
+# The build list module and its package are named build too; only Gradle output stays ignored.
+!/feature/build/
+!**/src/**/build/
 /captures
 .externalNativeBuild/
 .cxx/
