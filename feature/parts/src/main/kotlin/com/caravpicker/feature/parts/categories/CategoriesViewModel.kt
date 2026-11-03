@@ -6,26 +6,35 @@ import com.caravpicker.core.domain.BuildRepository
 import com.caravpicker.core.domain.CatalogRepository
 import com.caravpicker.core.domain.PartCategory
 import com.caravpicker.core.domain.buildLines
-import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.combine
-import kotlinx.coroutines.flow.flow
-import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
 import java.time.LocalDate
 
-class CategoriesViewModel(catalogRepository: CatalogRepository, buildRepository: BuildRepository) : ViewModel() {
-    val uiState: StateFlow<CategoriesUiState> = combine(
-        flow { emit(catalogRepository.catalog()) },
-        buildRepository.quantities,
-    ) { catalog, quantities ->
-        val build = buildLines(quantities, catalog)
-        CategoriesUiState.Loaded(
-            partCounts = catalog.products.groupingBy { it.category }.eachCount(),
-            updatedOn = LocalDate.parse(catalog.updatedOn),
-            buildParts = build.size,
-            buildTotalCents = build.sumOf { it.totalCents },
-        )
-    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), CategoriesUiState.Loading)
+class CategoriesViewModel(
+    private val catalogRepository: CatalogRepository,
+    private val buildRepository: BuildRepository,
+) : ViewModel() {
+    private val _uiState = MutableStateFlow<CategoriesUiState>(CategoriesUiState.Loading)
+    val uiState: StateFlow<CategoriesUiState> = _uiState.asStateFlow()
+
+    init {
+        viewModelScope.launch {
+            val catalog = catalogRepository.catalog()
+            val partCounts = catalog.products.groupingBy { it.category }.eachCount()
+            // The build row on the home screen updates whenever a part is added or removed.
+            buildRepository.quantities.collect { quantities ->
+                val build = buildLines(quantities, catalog)
+                _uiState.value = CategoriesUiState.Loaded(
+                    partCounts = partCounts,
+                    updatedOn = LocalDate.parse(catalog.updatedOn),
+                    buildParts = build.size,
+                    buildTotalCents = build.sumOf { it.totalCents },
+                )
+            }
+        }
+    }
 }
 
 sealed interface CategoriesUiState {

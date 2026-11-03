@@ -4,19 +4,21 @@ import android.content.res.AssetManager
 import com.caravpicker.core.domain.Catalog
 import com.caravpicker.core.domain.CatalogRepository
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.sync.Mutex
-import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json
 
+/** Reads the catalog bundled with the app once, then keeps it in memory. */
 class AssetCatalogRepository(private val assets: AssetManager) : CatalogRepository {
-    private val mutex = Mutex()
     private var cached: Catalog? = null
 
-    override suspend fun catalog(): Catalog = mutex.withLock {
-        cached ?: withContext(Dispatchers.IO) {
+    override suspend fun catalog(): Catalog {
+        val saved = cached
+        if (saved != null) return saved
+        val catalog = withContext(Dispatchers.IO) {
             assets.open(CATALOG_FILE).bufferedReader().use { decodeCatalog(it.readText()) }
-        }.also { cached = it }
+        }
+        cached = catalog
+        return catalog
     }
 
     private companion object {

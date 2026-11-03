@@ -6,28 +6,37 @@ import com.caravpicker.core.domain.BuildRepository
 import com.caravpicker.core.domain.CatalogRepository
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.domain.startingQuantity
-import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.combine
-import kotlinx.coroutines.flow.flow
-import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 
 class PartDetailViewModel(
-    catalogRepository: CatalogRepository,
+    private val catalogRepository: CatalogRepository,
     private val buildRepository: BuildRepository,
     private val productId: String,
 ) : ViewModel() {
-    val uiState: StateFlow<PartDetailUiState> = combine(
-        flow { emit(catalogRepository.product(productId)) },
-        buildRepository.quantities,
-    ) { product, build ->
-        if (product == null) PartDetailUiState.NotFound else PartDetailUiState.Loaded(product, build[productId] ?: 0)
-    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), PartDetailUiState.Loading)
+    private val _uiState = MutableStateFlow<PartDetailUiState>(PartDetailUiState.Loading)
+    val uiState: StateFlow<PartDetailUiState> = _uiState.asStateFlow()
+
+    init {
+        viewModelScope.launch {
+            val product = catalogRepository.product(productId)
+            if (product == null) {
+                _uiState.value = PartDetailUiState.NotFound
+                return@launch
+            }
+            // Keeps the "in your build" button up to date.
+            buildRepository.quantities.collect { build ->
+                _uiState.value = PartDetailUiState.Loaded(product, build[productId] ?: 0)
+            }
+        }
+    }
 
     fun addToBuild() {
-        val product = (uiState.value as? PartDetailUiState.Loaded)?.product ?: return
-        viewModelScope.launch { buildRepository.setQuantity(productId, product.startingQuantity) }
+        val state = _uiState.value
+        if (state !is PartDetailUiState.Loaded) return
+        viewModelScope.launch { buildRepository.setQuantity(productId, state.product.startingQuantity) }
     }
 }
 
