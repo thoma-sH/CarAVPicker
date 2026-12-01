@@ -1,5 +1,5 @@
 {
-    "updatedOn": "2026-11-30",
+    "updatedOn": "2026-12-01",
     "products": [
         {
             "id": "alpine-hds-990",
@@ -6524,23 +6524,6 @@
             "tier": "Budget SQ"
         },
         {
-            "id": "jbl-stage3-48f",
-            "brand": "JBL",
-            "model": "Stage3 48F",
-            "priceCents": 6645,
-            "sourceUrl": "https://www.worldwidestereo.com/products/jbl-stage3-48f-4-rdquo-2-way-coaxial-speakers-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-STAGE348F-4-2-Way-Coaxial-Speakers-Pair-Image-01.jpg?v=1783517837&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "4",
-                "kind": "Coaxial",
-                "rmsWatts": 50,
-                "ohms": 4.0
-            },
-            "cartId": "52636900196663",
-            "tier": "Budget SQ"
-        },
-        {
             "id": "jbl-stage3-648f",
             "brand": "JBL",
             "model": "Stage3 648F",
@@ -8767,29 +8750,6 @@
                 "mountingDepthInches": 1.75
             },
             "cartId": "43808342999093",
-            "tier": "Budget SQ"
-        },
-        {
-            "id": "pioneer-ts-g1620f",
-            "brand": "Pioneer",
-            "model": "TS-G1620F",
-            "priceCents": 6000,
-            "sourceUrl": "https://usa.pioneer/products/ts-g1620f",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/d3d77f7c3ab293d5b05b189b19f2e31d1ccacd44_f34f5cc1-1a89-4e24-ab55-0215d886e887.jpg?v=1778087663&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Coaxial",
-                "rmsWatts": 40,
-                "ohms": 4.0,
-                "sensitivityDb": 89.0,
-                "mountingDepthInches": 1.625
-            },
-            "rating": {
-                "stars": 4.0,
-                "count": 1
-            },
-            "cartId": "43808342966325",
             "tier": "Budget SQ"
         },
         {
@@ -15305,28 +15265,25 @@
             "brand": "Kicker",
             "model": "44L7S102",
             "priceCents": 22496,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47976_Kicker_44L7S102.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/44L7S102_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/44l7s102-kicker-10-l7s-solo-baric-square-subwoofer-sub-600w-rms-2-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/517hPrCBfjL._AC_SL1382.jpg?v=1703790744&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 10,
                 "rmsWatts": 600,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 2.0,
-                "mountingDepthInches": 6.26,
-                "sealedCuFt": 1.0,
-                "portedCuFt": 2.25
+                "ohmsPerCoil": 2.0
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 1
-            },
-            "cartId": "47976",
+            "cartId": "53177345048744",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/44l7s102-kicker-10-l7s-solo-baric-square-subwoofer-sub-600w-rms-2-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47976_Kicker_44L7S102.aspx",
                     "priceCents": 22496,
-                    "cartId": "53177345048744"
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 1
+                    },
+                    "cartId": "47976"
                 }
             ],
             "tier": "Mid-level SPL"
@@ -15336,28 +15293,25 @@
             "brand": "Kicker",
             "model": "44L7S104",
             "priceCents": 22496,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47977_Kicker_44L7S104.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/44L7S104_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/44l7s104-kicker-10-l7s-solo-baric-square-subwoofer-sub-600w-rms-4-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/517hPrCBfjL._AC_SL1382.jpg?v=1703790744&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 10,
                 "rmsWatts": 600,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 4.0,
-                "mountingDepthInches": 6.25,
-                "sealedCuFt": 1.25,
-                "portedCuFt": 2.25
+                "ohmsPerCoil": 4.0
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 1
-            },
-            "cartId": "47977",
+            "cartId": "46192306061480",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/44l7s104-kicker-10-l7s-solo-baric-square-subwoofer-sub-600w-rms-4-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47977_Kicker_44L7S104.aspx",
                     "priceCents": 22496,
-                    "cartId": "46192306061480"
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 1
+                    },
+                    "cartId": "47977"
                 }
             ],
             "tier": "Mid-level SPL"
@@ -15384,28 +15338,25 @@
             "brand": "Kicker",
             "model": "44L7S124",
             "priceCents": 28496,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47975_Kicker_44L7S124.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/44L7S124_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/44l7s124-kicker-12-l7s-solo-baric-square-subwoofer-sub-750w-rms-4-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/51RsM1ZGAnL._AC_SL1382.jpg?v=1733352620&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 12,
                 "rmsWatts": 750,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 4.0,
-                "mountingDepthInches": 6.65,
-                "sealedCuFt": 1.25,
-                "portedCuFt": 1.75
+                "ohmsPerCoil": 4.0
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 2
-            },
-            "cartId": "47975",
+            "cartId": "50668154847400",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/44l7s124-kicker-12-l7s-solo-baric-square-subwoofer-sub-750w-rms-4-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47975_Kicker_44L7S124.aspx",
                     "priceCents": 28496,
-                    "cartId": "50668154847400"
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 2
+                    },
+                    "cartId": "47975"
                 }
             ],
             "tier": "Mid-level SPL"
@@ -15415,28 +15366,25 @@
             "brand": "Kicker",
             "model": "44L7S152",
             "priceCents": 35996,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47972_Kicker_44L7S152.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/44L7S152_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/44l7s152-kicker-15-l7s-solo-baric-square-subwoofer-sub-1000w-rms-2-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/61FGl8y0IWL._AC_SL1382.jpg?v=1703791709&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 15,
                 "rmsWatts": 1000,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 2.0,
-                "mountingDepthInches": 8.6875,
-                "sealedCuFt": 6.0,
-                "portedCuFt": 6.0
+                "ohmsPerCoil": 2.0
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 3
-            },
-            "cartId": "47972",
+            "cartId": "51691354194088",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/44l7s152-kicker-15-l7s-solo-baric-square-subwoofer-sub-1000w-rms-2-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47972_Kicker_44L7S152.aspx",
                     "priceCents": 35996,
-                    "cartId": "51691354194088"
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 3
+                    },
+                    "cartId": "47972"
                 }
             ],
             "tier": "Mid-level SPL"
@@ -15446,28 +15394,25 @@
             "brand": "Kicker",
             "model": "44L7S82",
             "priceCents": 16496,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47978_Kicker_44L7S82.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/44L7S82_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/44l7s82-kicker-8-l7s-solo-baric-square-subwoofer-sub-450w-rms-2-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/517QqGnB9FL._AC_SL1382.jpg?v=1716401214&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 8,
                 "rmsWatts": 450,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 2.0,
-                "mountingDepthInches": 4.76,
-                "sealedCuFt": 0.75,
-                "portedCuFt": 1.0
+                "ohmsPerCoil": 2.0
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 3
-            },
-            "cartId": "47978",
+            "cartId": "53177408356520",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/44l7s82-kicker-8-l7s-solo-baric-square-subwoofer-sub-450w-rms-2-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47978_Kicker_44L7S82.aspx",
                     "priceCents": 16496,
-                    "cartId": "53177408356520"
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 3
+                    },
+                    "cartId": "47978"
                 }
             ],
             "tier": "Mid-level SPL"
@@ -15477,28 +15422,25 @@
             "brand": "Kicker",
             "model": "44L7S84",
             "priceCents": 16496,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47979_Kicker_44L7S84.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/44L7S84_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/44l7s84-kicker-8-l7s-solo-baric-square-subwoofer-sub-450w-rms-4-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/517QqGnB9FL._AC_SL1382.jpg?v=1716401214&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 8,
                 "rmsWatts": 450,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 4.0,
-                "mountingDepthInches": 4.76,
-                "sealedCuFt": 0.75,
-                "portedCuFt": 1.0
+                "ohmsPerCoil": 4.0
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 4
-            },
-            "cartId": "47979",
+            "cartId": "48268268732584",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/44l7s84-kicker-8-l7s-solo-baric-square-subwoofer-sub-450w-rms-4-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47979_Kicker_44L7S84.aspx",
                     "priceCents": 16496,
-                    "cartId": "48268268732584"
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 4
+                    },
+                    "cartId": "47979"
                 }
             ],
             "tier": "Mid-level SPL"
@@ -15508,27 +15450,25 @@
             "brand": "Kicker",
             "model": "45L7R102",
             "priceCents": 17996,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_52551_Kicker_45L7R102.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/45L7R102_1.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/45l7r102-kicker-10-l7r-solo-baric-square-subwoofer-sub-500w-rms-2-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71I3s_UqE4L._AC_SL1500.jpg?v=1751320165&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 10,
                 "rmsWatts": 500,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 2.0,
-                "mountingDepthInches": 6.125,
-                "sealedCuFt": 0.66
+                "ohmsPerCoil": 2.0
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 1
-            },
-            "cartId": "52551",
+            "cartId": "53116161097896",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/45l7r102-kicker-10-l7r-solo-baric-square-subwoofer-sub-500w-rms-2-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_52551_Kicker_45L7R102.aspx",
                     "priceCents": 17996,
-                    "cartId": "53116161097896"
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 1
+                    },
+                    "cartId": "52551"
                 }
             ],
             "tier": "Mid-level SPL"
@@ -15538,27 +15478,25 @@
             "brand": "Kicker",
             "model": "45L7R104",
             "priceCents": 17996,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_52552_Kicker_45L7R104.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/45L7R104_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/45l7r104-kicker-10-l7r-solo-baric-square-subwoofer-sub-500w-rms-4-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71I3s_UqE4L._AC_SL1500.jpg?v=1751320165&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 10,
                 "rmsWatts": 500,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 4.0,
-                "mountingDepthInches": 6.125,
-                "sealedCuFt": 0.66
+                "ohmsPerCoil": 4.0
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 1
-            },
-            "cartId": "52552",
+            "cartId": "53115791671464",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/45l7r104-kicker-10-l7r-solo-baric-square-subwoofer-sub-500w-rms-4-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_52552_Kicker_45L7R104.aspx",
                     "priceCents": 17996,
-                    "cartId": "53115791671464"
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 1
+                    },
+                    "cartId": "52552"
                 }
             ],
             "tier": "Mid-level SPL"
@@ -15568,28 +15506,25 @@
             "brand": "Kicker",
             "model": "45L7R122",
             "priceCents": 20296,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_52549_Kicker_45L7R122.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/45L7R122_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/45l7r122-kicker-12-l7r-solo-baric-square-subwoofer-sub-600w-rms-2-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/61x_HSoz9bL._AC_SL1500.jpg?v=1721928048&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 12,
                 "rmsWatts": 600,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 2.0,
-                "mountingDepthInches": 6.875,
-                "sealedCuFt": 2.0,
-                "portedCuFt": 3.25
+                "ohmsPerCoil": 2.0
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 1
-            },
-            "cartId": "52549",
+            "cartId": "49099632804008",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/45l7r122-kicker-12-l7r-solo-baric-square-subwoofer-sub-600w-rms-2-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_52549_Kicker_45L7R122.aspx",
                     "priceCents": 20296,
-                    "cartId": "49099632804008"
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 1
+                    },
+                    "cartId": "52549"
                 }
             ],
             "tier": "Mid-level SPL"
@@ -15667,22 +15602,21 @@
             "brand": "Kicker",
             "model": "46L7T82",
             "priceCents": 16496,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_52677_Kicker_46L7T82.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/46L7T82_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/46l7t82-kicker-8-l7t-thin-solo-baric-square-subwoofer-sub-350w-rms-2-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71z6t-bg-KL._AC_SL1500.jpg?v=1751318655&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 8,
-                "rmsWatts": 300,
+                "rmsWatts": 350,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 2.0,
-                "mountingDepthInches": 2.75
+                "ohmsPerCoil": 2.0
             },
-            "cartId": "52677",
+            "cartId": "53114204029096",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/46l7t82-kicker-8-l7t-thin-solo-baric-square-subwoofer-sub-350w-rms-2-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_52677_Kicker_46L7T82.aspx",
                     "priceCents": 16496,
-                    "cartId": "53114204029096"
+                    "cartId": "52677"
                 }
             ],
             "tier": "Mid-level SPL"
@@ -15692,27 +15626,25 @@
             "brand": "Kicker",
             "model": "46L7T84",
             "priceCents": 16496,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_52678_Kicker_46L7T84.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/46L7T84_MAIN.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/46l7t84-kicker-8-l7t-thin-solo-baric-square-subwoofer-sub-350w-rms-4-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71z6t-bg-KL._AC_SL1500.jpg?v=1751318655&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 8,
                 "rmsWatts": 350,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 4.0,
-                "mountingDepthInches": 2.75,
-                "portedCuFt": 5.66
+                "ohmsPerCoil": 4.0
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 1
-            },
-            "cartId": "52678",
+            "cartId": "53114657243304",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/46l7t84-kicker-8-l7t-thin-solo-baric-square-subwoofer-sub-350w-rms-4-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_52678_Kicker_46L7T84.aspx",
                     "priceCents": 16496,
-                    "cartId": "53114657243304"
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 1
+                    },
+                    "cartId": "52678"
                 }
             ],
             "tier": "Mid-level SPL"
@@ -15756,26 +15688,25 @@
             "brand": "Kicker",
             "model": "48CWR122",
             "priceCents": 14296,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_78308_Kicker_48CWR122.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/48CWR122_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/48cwr122-kicker-12-compr-subwoofer-sub-500w-rms-2-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/48cwr122-kicker-12-compr-subwoofer-sub-500w-rms-2-ohm-dvc-pro-audio-center-1.jpg?v=1702667147&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 12,
                 "rmsWatts": 500,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 2.0,
-                "mountingDepthInches": 5.75
+                "ohmsPerCoil": 2.0
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 2
-            },
-            "cartId": "78308",
+            "cartId": "45869339672744",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/48cwr122-kicker-12-compr-subwoofer-sub-500w-rms-2-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_78308_Kicker_48CWR122.aspx",
                     "priceCents": 14296,
-                    "cartId": "45869339672744"
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 2
+                    },
+                    "cartId": "78308"
                 }
             ],
             "tier": "Budget SPL"
@@ -15939,26 +15870,25 @@
             "brand": "Kicker",
             "model": "48CWRT82",
             "priceCents": 14296,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_78305_Kicker_48CWRT82.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/48CWRT82_MAIN.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/48cwrt82-kicker-8-comprt-thin-profile-subwoofer-sub-300w-rms-2-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/48cwrt82-kicker-8-comprt-thin-profile-subwoofer-sub-300w-rms-2-ohm-dvcp-pro-audio-center-1.jpg?v=1702667218&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 8,
                 "rmsWatts": 300,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 1.0,
-                "mountingDepthInches": 2.6875
+                "ohmsPerCoil": 2.0
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 1
-            },
-            "cartId": "78305",
+            "cartId": "46000486940840",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/48cwrt82-kicker-8-comprt-thin-profile-subwoofer-sub-300w-rms-2-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_78305_Kicker_48CWRT82.aspx",
                     "priceCents": 14296,
-                    "cartId": "46000486940840"
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 1
+                    },
+                    "cartId": "78305"
                 }
             ],
             "tier": "Budget SPL"
@@ -16051,10 +15981,10 @@
         {
             "id": "kicker-49l7x151",
             "brand": "Kicker",
-            "model": "49L7X151 ",
+            "model": "49L7X151",
             "priceCents": 79999,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_89328_Kicker_49L7X151.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/49L7X151_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/49l7x151-kicker-solo-x-15-l7x-high-excursion-spl-competition-square-subwoofer-sub-2000w-rms-1-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71sim2sdH-L._AC_SL1500.jpg?v=1702928351&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 15,
@@ -16062,12 +15992,12 @@
                 "voiceCoils": 2,
                 "ohmsPerCoil": 1.0
             },
-            "cartId": "89328",
+            "cartId": "46071189569704",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/49l7x151-kicker-solo-x-15-l7x-high-excursion-spl-competition-square-subwoofer-sub-2000w-rms-1-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_89328_Kicker_49L7X151.aspx",
                     "priceCents": 79999,
-                    "cartId": "46071189569704"
+                    "cartId": "89328"
                 }
             ],
             "tier": "Competition SPL"
@@ -16128,22 +16058,21 @@
             "brand": "Kicker",
             "model": "49L7X81",
             "priceCents": 44999,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_96664_Kicker_49L7X81.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/49L7X81_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/49l7x81-kicker-solo-x-8-l7x-high-excursion-spl-competition-square-subwoofer-sub-w-rms-1-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/49L7X8FRLarge.jpg?v=1744758586&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 8,
                 "rmsWatts": 800,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 1.0,
-                "mountingDepthInches": 7.94
+                "ohmsPerCoil": 1.0
             },
-            "cartId": "96664",
+            "cartId": "52200629108904",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/49l7x81-kicker-solo-x-8-l7x-high-excursion-spl-competition-square-subwoofer-sub-w-rms-1-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_96664_Kicker_49L7X81.aspx",
                     "priceCents": 44999,
-                    "cartId": "52200629108904"
+                    "cartId": "96664"
                 }
             ],
             "tier": "Competition SPL"
@@ -16275,28 +16204,25 @@
             "brand": "Kicker",
             "model": "50CWCD84",
             "priceCents": 7496,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_92636_Kicker_50CWCD84.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/50CWCD84_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/50cwcd84-kicker-8-compc-subwoofer-sub-200w-rms-4-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/50cwcd84-kicker-8-compc-subwoofer-sub-200w-rms-4-ohm-dvc-pro-audio-center-1.jpg?v=1702667270&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 8,
                 "rmsWatts": 200,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 4.0,
-                "mountingDepthInches": 4.1875,
-                "sealedCuFt": 1.2,
-                "portedCuFt": 1.2
+                "ohmsPerCoil": 4.0
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 1
-            },
-            "cartId": "92636",
+            "cartId": "46011311063208",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/50cwcd84-kicker-8-compc-subwoofer-sub-200w-rms-4-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_92636_Kicker_50CWCD84.aspx",
                     "priceCents": 7496,
-                    "cartId": "46011311063208"
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 1
+                    },
+                    "cartId": "92636"
                 }
             ],
             "tier": "Budget SPL"
@@ -16360,28 +16286,25 @@
             "brand": "Kicker",
             "model": "50CWCS84",
             "priceCents": 7496,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_92635_Kicker_50CWCS84.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/50CWCS84_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/50cwcs84-kicker-8-compc-subwoofer-sub-200w-rms-4-ohm-svc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71GMy2m-HKL._AC_SL1500.jpg?v=1710429758&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 8,
                 "rmsWatts": 200,
                 "voiceCoils": 1,
-                "ohmsPerCoil": 4.0,
-                "mountingDepthInches": 4.1875,
-                "sealedCuFt": 1.2,
-                "portedCuFt": 1.2
+                "ohmsPerCoil": 4.0
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 1
-            },
-            "cartId": "92635",
+            "cartId": "47138341814440",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/50cwcs84-kicker-8-compc-subwoofer-sub-200w-rms-4-ohm-svc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_92635_Kicker_50CWCS84.aspx",
                     "priceCents": 7496,
-                    "cartId": "47138341814440"
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 1
+                    },
+                    "cartId": "92635"
                 }
             ],
             "tier": "Budget SPL"
@@ -16425,22 +16348,21 @@
             "brand": "Kicker",
             "model": "51CWQ104",
             "priceCents": 29999,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_92582_Kicker_51CWQ104.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/51CWQ104_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/51cwq104-kicker-10-compq-q-class-subwoofer-sub-800w-rms-4-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71v8siLkhnL._AC_SL1500.jpg?v=1721061640&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 10,
                 "rmsWatts": 800,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 4.0,
-                "mountingDepthInches": 6.375
+                "ohmsPerCoil": 4.0
             },
-            "cartId": "92582",
+            "cartId": "48978097537192",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/51cwq104-kicker-10-compq-q-class-subwoofer-sub-800w-rms-4-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_92582_Kicker_51CWQ104.aspx",
                     "priceCents": 29999,
-                    "cartId": "48978097537192"
+                    "cartId": "92582"
                 }
             ],
             "tier": "Mid-level SPL"
@@ -16450,22 +16372,21 @@
             "brand": "Kicker",
             "model": "51CWQ122",
             "priceCents": 34999,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_92579_Kicker_51CWQ122.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/51CWQ122_main.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/51cwq122-kicker-12-compq-q-class-subwoofer-sub-1000w-rms-2-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71KRKJ7CIvL._AC_SL1500_f57612c2-045a-4334-b855-2b85d478019a.jpg?v=1724172054&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 12,
                 "rmsWatts": 1000,
                 "voiceCoils": 2,
-                "ohmsPerCoil": 2.0,
-                "mountingDepthInches": 7.125
+                "ohmsPerCoil": 2.0
             },
-            "cartId": "92579",
+            "cartId": "49402721927336",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/51cwq122-kicker-12-compq-q-class-subwoofer-sub-1000w-rms-2-ohm-dvc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_92579_Kicker_51CWQ122.aspx",
                     "priceCents": 34999,
-                    "cartId": "49402721927336"
+                    "cartId": "92579"
                 }
             ],
             "tier": "Mid-level SPL"
@@ -16594,24 +16515,21 @@
             "brand": "Kicker",
             "model": "52CVT102",
             "priceCents": 17999,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_94778_Kicker_52CVT102.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/52CVT102_MAIN.jpg",
+            "sourceUrl": "https://proaudiocenter.com/products/52cvt102-kicker-10-compvt-cvt-thin-profile-subwoofer-sub-350w-rms-2-ohm-svc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/81dQK_mPmoL._AC_SL1500.jpg?v=1739474190&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 10,
-                "rmsWatts": 375,
+                "rmsWatts": 350,
                 "voiceCoils": 1,
-                "ohmsPerCoil": 2.0,
-                "mountingDepthInches": 4.25,
-                "sealedCuFt": 3.0,
-                "portedCuFt": 1.78
+                "ohmsPerCoil": 2.0
             },
-            "cartId": "94778",
+            "cartId": "53216740868264",
             "offers": [
                 {
-                    "sourceUrl": "https://proaudiocenter.com/products/52cvt102-kicker-10-compvt-cvt-thin-profile-subwoofer-sub-350w-rms-2-ohm-svc",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_94778_Kicker_52CVT102.aspx",
                     "priceCents": 17999,
-                    "cartId": "53216740868264"
+                    "cartId": "94778"
                 }
             ],
             "tier": "Budget SPL"
@@ -23013,17 +22931,6 @@
                 "dsp": true
             },
             "cartId": "51006461215041",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_51075_JL_Audio_VX4004i.aspx",
-                    "priceCents": 124999,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 2
-                    },
-                    "cartId": "51075"
-                }
-            ],
             "tier": "High-end SQ"
         },
         {
@@ -23818,7 +23725,7 @@
             },
             "rating": {
                 "stars": 5.0,
-                "count": 2
+                "count": 3
             },
             "cartId": "43808155926581",
             "tier": "Budget SQ"
@@ -24410,10 +24317,10 @@
         {
             "id": "rockford-fosgate-t500-1bdcp",
             "brand": "Rockford Fosgate",
-            "model": "T500-1BDCP",
+            "model": "T500-1bdCP",
             "priceCents": 54999,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_25824_Rockford_Fosgate_T500-1BDCP.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Rockford Fosgate _T500-1BDCP.jpg",
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-t500-1bdcp-mono-subwoofer-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-power-t500-1bdcp-mono-subwoofer-amplifier-500w-rms-9439383.png?v=1796066117&width=600",
             "specs": {
                 "type": "amplifier",
                 "channels": 1,
@@ -24426,20 +24333,24 @@
                     {
                         "ohms": 2.0,
                         "rmsWatts": 500
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 500
                     }
                 ],
                 "fuseAmps": 80
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 1
-            },
-            "cartId": "25824",
+            "cartId": "68452092510529",
             "offers": [
                 {
-                    "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-t500-1bdcp-mono-subwoofer-amplifier",
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_25824_Rockford_Fosgate_T500-1BDCP.aspx",
                     "priceCents": 54999,
-                    "cartId": "68452092510529"
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 1
+                    },
+                    "cartId": "25824"
                 }
             ],
             "tier": "High-end SQ"
@@ -24528,8 +24439,8 @@
                 "fuseAmps": 100
             },
             "rating": {
-                "stars": 4.6577,
-                "count": 2775
+                "stars": 4.6578,
+                "count": 2776
             },
             "tier": "Budget SPL"
         },
@@ -101319,7 +101230,7 @@
             "id": "knukonceptz-ultimate-battery-terminal-pair-with-top-post-adapters",
             "brand": "KnuKonceptz",
             "model": "Ultimate Battery Terminal Pair with Top Post Adapters",
-            "priceCents": 2499,
+            "priceCents": 3596,
             "sourceUrl": "https://www.knukonceptz.com/product/ultimate-battery-terminal-pair-with-top-post-adapters/",
             "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2024/05/UBT-840PNOEM-1000.jpg",
             "specs": {
