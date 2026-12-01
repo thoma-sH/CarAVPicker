@@ -33,21 +33,31 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import com.caravpicker.core.domain.AlternatorSpecs
 import com.caravpicker.core.domain.AmplifierSpecs
+import com.caravpicker.core.domain.BatterySpecs
 import com.caravpicker.core.domain.Big3KitSpecs
 import com.caravpicker.core.domain.BoxShape
+import com.caravpicker.core.domain.DistributionBlockSpecs
+import com.caravpicker.core.domain.DspSpecs
 import com.caravpicker.core.domain.EnclosureSpecs
+import com.caravpicker.core.domain.FuseKind
+import com.caravpicker.core.domain.FuseSpecs
 import com.caravpicker.core.domain.HeadUnitSpecs
+import com.caravpicker.core.domain.LineOutputConverterSpecs
 import com.caravpicker.core.domain.PartSpecs
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.domain.Retailer
 import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SpeakerSpecs
 import com.caravpicker.core.domain.SubwooferSpecs
+import com.caravpicker.core.domain.TerminalSpecs
 import com.caravpicker.core.domain.TweeterKind
 import com.caravpicker.core.domain.TweeterSpecs
+import com.caravpicker.core.domain.WireSpecs
 import com.caravpicker.core.domain.WiringKitSpecs
 import com.caravpicker.core.domain.pricedPerDriver
+import com.caravpicker.core.domain.soldByTheFoot
 import com.caravpicker.core.domain.startingQuantity
 import com.caravpicker.core.ui.BackButton
 import com.caravpicker.core.ui.PartImage
@@ -58,6 +68,7 @@ import com.caravpicker.core.ui.StarLabel
 import com.caravpicker.core.ui.awgLabel
 import com.caravpicker.core.ui.channelLabel
 import com.caravpicker.core.ui.coilLabel
+import com.caravpicker.core.ui.copperLabel
 import com.caravpicker.core.ui.formatCount
 import com.caravpicker.core.ui.formatStars
 import com.caravpicker.core.ui.label
@@ -121,16 +132,26 @@ private fun PartDetail(
                 .height(220.dp),
         )
         Column(Modifier.padding(horizontal = 16.dp)) {
-            Text(
-                text = product.brand.uppercase(),
-                style = MaterialTheme.typography.labelLarge,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    text = product.brand.uppercase(),
+                    style = MaterialTheme.typography.labelLarge,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                product.tier?.let { tier ->
+                    Text(
+                        text = "  ·  " + tier.label().uppercase(),
+                        style = MaterialTheme.typography.labelLarge,
+                        color = MaterialTheme.colorScheme.primary,
+                    )
+                }
+            }
             Text(text = product.model, style = MaterialTheme.typography.headlineMedium)
             PriceText(
                 priceCents = product.priceCents,
                 modifier = Modifier.padding(top = 4.dp),
                 style = MaterialTheme.typography.titleLarge,
+                perFoot = product.specs.soldByTheFoot,
             )
             product.rating?.let { rating ->
                 StarLabel(
@@ -161,6 +182,15 @@ private fun PartDetail(
         specRows(product.specs).forEach { (label, value) ->
             SpecRow(label, value)
             HorizontalDivider()
+        }
+
+        val alternator = product.specs as? AlternatorSpecs
+        if (alternator != null) {
+            SectionHeader(stringResource(R.string.section_listed_for))
+            alternator.fits.sortedBy { "${it.make} ${it.model}" }.forEach { fit ->
+                SpecRow("${fit.make} ${fit.model}", fit.detail)
+                HorizontalDivider()
+            }
         }
 
         SectionHeader(stringResource(R.string.section_find_it_at))
@@ -228,7 +258,7 @@ private fun PriceRow(listing: Product) {
             Text(text = store?.displayName ?: hostOf(listing.sourceUrl), style = MaterialTheme.typography.titleMedium)
             listing.rating?.let { RatingText(it) }
         }
-        PriceText(listing.priceCents, each = listing.specs.pricedPerDriver)
+        PriceText(listing.priceCents, each = listing.specs.pricedPerDriver, perFoot = listing.specs.soldByTheFoot)
         TextButton(onClick = { openStoreLink(context, cartUrl ?: listing.sourceUrl) }) {
             Text(stringResource(if (cartUrl != null) R.string.price_add_to_cart else R.string.price_open_page))
         }
@@ -348,7 +378,22 @@ private fun specRows(specs: PartSpecs): List<Pair<String, String>> = when (specs
             )
         }
         specs.fuseAmps?.let { add(stringResource(R.string.spec_fuse) to "$it A") }
+        if (specs.dsp) add(stringResource(R.string.spec_dsp) to stringResource(R.string.spec_built_in))
     }
+
+    is DspSpecs -> listOf(
+        stringResource(R.string.spec_inputs) to specs.inputs.toString(),
+        stringResource(R.string.spec_outputs) to specs.outputs.toString(),
+        stringResource(R.string.spec_speaker_level) to stringResource(if (specs.speakerLevelInputs) R.string.spec_yes else R.string.spec_no),
+        stringResource(R.string.spec_bluetooth) to stringResource(if (specs.bluetooth) R.string.spec_yes else R.string.spec_no),
+    )
+
+    is LineOutputConverterSpecs -> listOfNotNull(
+        stringResource(R.string.spec_channels) to specs.channels.toString(),
+        stringResource(R.string.spec_type) to stringResource(if (specs.active) R.string.spec_active else R.string.spec_passive),
+        specs.maxInputWatts?.let { stringResource(R.string.spec_max_input) to "$it W per channel" },
+        stringResource(R.string.spec_remote_turn_on) to stringResource(if (specs.remoteTurnOn) R.string.spec_yes else R.string.spec_no),
+    )
 
     is EnclosureSpecs -> listOfNotNull(
         stringResource(R.string.spec_fits) to "${specs.subCount} × ${specs.subSizeInches}\"",
@@ -377,6 +422,46 @@ private fun specRows(specs: PartSpecs): List<Pair<String, String>> = when (specs
         stringResource(R.string.spec_material) to specs.material.label(),
         stringResource(R.string.spec_power_cable) to "${specs.powerCableFeet} ft",
         stringResource(R.string.spec_ground_cable) to "${specs.groundCableFeet} ft",
+    )
+
+    is WireSpecs -> listOf(
+        stringResource(R.string.spec_gauge) to "${awgLabel(specs.gauge)} AWG",
+        stringResource(R.string.spec_use) to specs.use.label(),
+        stringResource(R.string.spec_copper) to specs.copperLabel(),
+        stringResource(R.string.spec_sold_as) to stringResource(R.string.spec_sold_by_foot),
+    )
+
+    is BatterySpecs -> listOfNotNull(
+        stringResource(R.string.spec_chemistry) to specs.chemistry.label(),
+        stringResource(R.string.spec_capacity) to "${specs.ampHours} Ah",
+        specs.groupSize?.let { stringResource(R.string.spec_group_size) to it },
+    )
+
+    is AlternatorSpecs -> listOf(
+        stringResource(R.string.spec_output) to "${specs.amps} A",
+    )
+
+    is FuseSpecs -> listOfNotNull(
+        stringResource(R.string.spec_type) to specs.kind.label(),
+        stringResource(R.string.spec_fuse_style) to specs.style.label(),
+        specs.amps?.let { stringResource(R.string.spec_rating) to "$it A" },
+        when {
+            specs.kind == FuseKind.Holder -> stringResource(R.string.spec_takes) to "${specs.count} × ${specs.style.label()}"
+            specs.count > 1 -> stringResource(R.string.spec_in_pack) to specs.count.toString()
+            else -> null
+        },
+    )
+
+    is DistributionBlockSpecs -> listOf(
+        stringResource(R.string.spec_input) to "${awgLabel(specs.inputGauge)} AWG",
+        stringResource(R.string.spec_outputs) to "${specs.outputs} × ${awgLabel(specs.outputGauge)} AWG",
+        stringResource(R.string.spec_fused) to stringResource(if (specs.fused) R.string.spec_yes else R.string.spec_no),
+    )
+
+    is TerminalSpecs -> listOfNotNull(
+        stringResource(R.string.spec_type) to specs.kind.label(),
+        specs.gauge?.let { stringResource(R.string.spec_wire_gauge) to "${awgLabel(it)} AWG" },
+        stringResource(R.string.spec_in_pack) to specs.count.toString(),
     )
 }
 

@@ -10,6 +10,7 @@ import androidx.navigation.toRoute
 import com.caravpicker.core.domain.BuildRepository
 import com.caravpicker.core.domain.CatalogRepository
 import com.caravpicker.core.domain.PartCategory
+import com.caravpicker.core.domain.VehicleRepository
 import com.caravpicker.feature.parts.categories.CategoriesScreen
 import com.caravpicker.feature.parts.categories.CategoriesViewModel
 import com.caravpicker.feature.parts.detail.PartDetailScreen
@@ -30,9 +31,12 @@ data class PartDetailRoute(val productId: String)
 fun NavGraphBuilder.partsScreens(
     repository: CatalogRepository,
     buildRepository: BuildRepository,
+    vehicleRepository: VehicleRepository,
     navController: NavController,
     onOpenBuild: () -> Unit,
+    onOpenVehicle: () -> Unit,
     onOpenLearn: () -> Unit,
+    onOpenHowWePick: () -> Unit,
 ) {
     composable<CategoriesRoute> {
         val viewModel = viewModel { CategoriesViewModel(repository, buildRepository) }
@@ -42,17 +46,19 @@ fun NavGraphBuilder.partsScreens(
             onCategoryClick = { navController.navigate(PartListRoute(it)) },
             onBuildClick = onOpenBuild,
             onLearnClick = onOpenLearn,
+            onHowWePickClick = onOpenHowWePick,
         )
     }
     composable<PartListRoute> { entry ->
         val category = entry.toRoute<PartListRoute>().category
-        val viewModel = viewModel { PartListViewModel(repository, buildRepository, category) }
+        val viewModel = viewModel { PartListViewModel(repository, buildRepository, vehicleRepository, category) }
         val uiState by viewModel.uiState.collectAsStateWithLifecycle()
         PartListScreen(
             category = category,
             uiState = uiState,
             onFilterChange = viewModel::setFilter,
-            onOnlyBoxesThatFitChange = viewModel::setOnlyBoxesThatFit,
+            onOnlyPartsThatFitChange = viewModel::setOnlyPartsThatFit,
+            onSetVehicle = onOpenVehicle,
             onPartClick = { navController.navigate(PartDetailRoute(it.id)) },
             onBack = { navController.navigateUp() },
         )

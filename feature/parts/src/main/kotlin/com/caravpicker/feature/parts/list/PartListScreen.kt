@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
@@ -32,6 +33,9 @@ import androidx.compose.ui.unit.dp
 import com.caravpicker.core.domain.BuildSub
 import com.caravpicker.core.domain.PartCategory
 import com.caravpicker.core.domain.Product
+import com.caravpicker.core.domain.RadioFit
+import com.caravpicker.core.domain.Vehicle
+import com.caravpicker.core.domain.VehicleInfo
 import com.caravpicker.core.ui.BackButton
 import com.caravpicker.core.ui.FilterBar
 import com.caravpicker.core.ui.NoMatches
@@ -52,7 +56,8 @@ fun PartListScreen(
     category: PartCategory,
     uiState: PartListUiState,
     onFilterChange: (PartFilter) -> Unit,
-    onOnlyBoxesThatFitChange: (Boolean) -> Unit,
+    onOnlyPartsThatFitChange: (Boolean) -> Unit,
+    onSetVehicle: () -> Unit,
     onPartClick: (Product) -> Unit,
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
@@ -64,7 +69,7 @@ fun PartListScreen(
                 title = { Text(category.title().uppercase()) },
                 navigationIcon = { BackButton(onClick = onBack) },
                 actions = {
-                    if (uiState is PartListUiState.Loaded) {
+                    if (uiState is PartListUiState.Loaded && !uiState.needsVehicle) {
                         Text(
                             text = formatCount(uiState.products.size),
                             modifier = Modifier.padding(end = 16.dp),
@@ -90,16 +95,20 @@ fun PartListScreen(
                     end = padding.calculateEndPadding(layoutDirection),
                 ),
             ) {
-                val buildSub = uiState.buildSub
-                if (buildSub != null) {
-                    FitsBuildRow(buildSub, uiState.onlyBoxesThatFit, onOnlyBoxesThatFitChange)
+                if (uiState.needsVehicle) {
+                    SetVehiclePrompt(onClick = onSetVehicle)
+                    return@Column
+                }
+                val matchedTo = matchedTo(category, uiState.buildSub, uiState.vehicle, uiState.vehicleInfo)
+                if (matchedTo != null) {
+                    FitsBuildRow(matchedTo, uiState.onlyPartsThatFit, onOnlyPartsThatFitChange)
                     HorizontalDivider()
                 }
                 FilterBar(uiState.filter, onFilterChange, onOpenFilters = { filtersOpen = true })
                 HorizontalDivider()
                 LazyColumn(state = listState, contentPadding = PaddingValues(bottom = padding.calculateBottomPadding())) {
                     if (uiState.products.isEmpty()) item { NoMatches() }
-                    items(uiState.products, key = { it.id }) { product ->
+                    items(uiState.products, key = { it.id }, contentType = { "part" }) { product ->
                         PartRow(product = product, onClick = { onPartClick(product) })
                         HorizontalDivider()
                     }
@@ -118,9 +127,30 @@ fun PartListScreen(
     }
 }
 
-/** Like PCPartPicker's compatibility filter: on by default, so the box list starts with boxes for the build's sub. */
+/**
+ * What the list is matched to: the build's sub and the car for boxes, the car for alternators,
+ * and the sizes the car takes for speakers and head units. Null when there's nothing to match,
+ * so the switch stays hidden.
+ */
 @Composable
-private fun FitsBuildRow(sub: BuildSub, checked: Boolean, onCheckedChange: (Boolean) -> Unit) {
+private fun matchedTo(category: PartCategory, sub: BuildSub?, vehicle: Vehicle?, info: VehicleInfo?): String? {
+    val subText = sub?.let { stringResource(R.string.fits_build_sub, it.count, it.product.name) }
+    return when (category) {
+        PartCategory.Enclosure -> listOfNotNull(subText, vehicle?.name).joinToString(" · ").ifEmpty { null }
+        PartCategory.Alternator -> vehicle?.let { stringResource(R.string.fits_vehicle, it.name) }
+        PartCategory.Speaker -> {
+            val sizes = listOfNotNull(info?.frontSpeaker, info?.rearSpeaker).distinct().joinToString(", ") { it.label }
+            if (vehicle == null || sizes.isEmpty()) null else stringResource(R.string.fits_sizes, sizes, vehicle.name)
+        }
+        PartCategory.HeadUnit ->
+            if (vehicle != null && info?.radio == RadioFit.SingleDin) stringResource(R.string.fits_single_din, vehicle.name) else null
+        else -> null
+    }
+}
+
+/** Like PCPartPicker's compatibility filter: on by default, so the list starts with parts that fit the build. */
+@Composable
+private fun FitsBuildRow(matchedTo: String, checked: Boolean, onCheckedChange: (Boolean) -> Unit) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -130,12 +160,29 @@ private fun FitsBuildRow(sub: BuildSub, checked: Boolean, onCheckedChange: (Bool
         Column(Modifier.weight(1f)) {
             Text(text = stringResource(R.string.fits_build_title), style = MaterialTheme.typography.titleMedium)
             Text(
-                text = stringResource(R.string.fits_build_sub, sub.count, sub.product.name),
+                text = matchedTo,
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
         Switch(checked = checked, onCheckedChange = onCheckedChange)
+    }
+}
+
+/** Alternators are made per vehicle, so the list asks for the car before it shows any. */
+@Composable
+private fun SetVehiclePrompt(onClick: () -> Unit) {
+    Column(Modifier.padding(start = 16.dp, end = 16.dp, top = 24.dp)) {
+        Text(text = stringResource(R.string.set_vehicle_title), style = MaterialTheme.typography.headlineSmall)
+        Text(
+            text = stringResource(R.string.set_vehicle_sub),
+            modifier = Modifier.padding(top = 8.dp, bottom = 16.dp),
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+        Button(onClick = onClick, modifier = Modifier.fillMaxWidth()) {
+            Text(stringResource(R.string.set_vehicle_button))
+        }
     }
 }
 
@@ -148,7 +195,8 @@ private fun PartListScreenPreview() {
             category = PartCategory.Subwoofer,
             uiState = PartListUiState.Loaded(products, PartFilter(), facetStates(products, PartCategory.Subwoofer.facets(), PartFilter())),
             onFilterChange = {},
-            onOnlyBoxesThatFitChange = {},
+            onOnlyPartsThatFitChange = {},
+            onSetVehicle = {},
             onPartClick = {},
             onBack = {},
         )

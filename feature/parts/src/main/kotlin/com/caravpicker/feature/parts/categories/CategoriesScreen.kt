@@ -52,6 +52,7 @@ fun CategoriesScreen(
     onCategoryClick: (PartCategory) -> Unit,
     onBuildClick: () -> Unit,
     onLearnClick: () -> Unit,
+    onHowWePickClick: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     Scaffold(
@@ -102,6 +103,13 @@ fun CategoriesScreen(
                         title = stringResource(R.string.home_short_course),
                         trailing = pluralStringResource(R.plurals.home_read_count, LearnTopic.entries.size, LearnTopic.entries.size),
                         onClick = onLearnClick,
+                    )
+                    HorizontalDivider()
+                    CategoryRow(
+                        icon = null,
+                        title = LearnTopic.HowWePick.title(),
+                        trailing = stringResource(R.string.home_quick_read),
+                        onClick = onHowWePickClick,
                     )
                     HorizontalDivider()
                 }
@@ -162,6 +170,7 @@ private fun CategoriesScreenPreview() {
             onCategoryClick = {},
             onBuildClick = {},
             onLearnClick = {},
+            onHowWePickClick = {},
         )
     }
 }

@@ -2,6 +2,7 @@
     <string name="home_title">CarAV Picker</string>
     <string name="home_learn">Learn</string>
     <string name="home_short_course">The short course</string>
+    <string name="home_quick_read">2 min read</string>
     <plurals name="home_read_count">
         <item quantity="one">%d read</item>
         <item quantity="other">%d reads</item>
@@ -38,6 +39,12 @@
     <string name="price_open_page">View</string>
     <string name="fits_build_title">Fits my build</string>
     <string name="fits_build_sub">Boxes for %1$d × %2$s</string>
+    <string name="fits_vehicle">Listed for a %1$s</string>
+    <string name="set_vehicle_title">Set your vehicle</string>
+    <string name="set_vehicle_sub">A high-output alternator is made for one car and engine. Pick yours, and this list shows the ones that bolt in.</string>
+    <string name="set_vehicle_button">Set my vehicle</string>
+    <string name="fits_sizes">%1$s for a %2$s</string>
+    <string name="fits_single_din">Single-DIN for a %1$s</string>
 
     <string name="section_specs">Specs</string>
     <string name="section_find_it_at">Find it at</string>
@@ -55,6 +62,10 @@
     <string name="spec_sensitivity_at_volts">%1$s dB at %2$s V</string>
     <string name="spec_mounting_depth">Mounting depth</string>
     <string name="spec_sold_as">Sold as</string>
+    <string name="spec_sold_by_foot">By the foot</string>
+    <string name="spec_gauge">Gauge</string>
+    <string name="spec_use">Use</string>
+    <string name="spec_copper">Copper</string>
     <string name="spec_sold_single">One at a time</string>
     <string name="spec_sold_pair">A pair</string>
     <string name="spec_kind_coaxial">Coaxial</string>
@@ -86,4 +97,29 @@
     <string name="spec_wire">Wire</string>
     <string name="spec_power_cable">Power cable</string>
     <string name="spec_ground_cable">Ground cable</string>
+    <string name="spec_tier">Tier</string>
+    <string name="spec_chemistry">Chemistry</string>
+    <string name="spec_capacity">Capacity</string>
+    <string name="spec_group_size">Group size</string>
+    <string name="spec_output">Output</string>
+    <string name="spec_fuse_style">Style</string>
+    <string name="spec_rating">Rating</string>
+    <string name="spec_in_pack">In the pack</string>
+    <string name="spec_takes">Takes</string>
+    <string name="spec_input">Input</string>
+    <string name="spec_outputs">Outputs</string>
+    <string name="spec_fused">Fused outputs</string>
+    <string name="spec_yes">Yes</string>
+    <string name="spec_no">No</string>
+    <string name="spec_dsp">DSP</string>
+    <string name="spec_built_in">Built in</string>
+    <string name="spec_inputs">Inputs</string>
+    <string name="spec_speaker_level">Takes speaker wires</string>
+    <string name="spec_bluetooth">Bluetooth</string>
+    <string name="spec_active">Active (needs 12 V power)</string>
+    <string name="spec_passive">Passive (no power needed)</string>
+    <string name="spec_max_input">Most power in</string>
+    <string name="spec_remote_turn_on">Makes a remote turn-on</string>
+    <string name="spec_wire_gauge">Wire gauge</string>
+    <string name="section_listed_for">Listed for</string>
 </resources>
