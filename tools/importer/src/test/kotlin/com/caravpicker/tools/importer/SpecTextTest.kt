@@ -5,9 +5,11 @@ import com.caravpicker.core.domain.PowerRating
 import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SpeakerSize
 import com.caravpicker.core.domain.TweeterKind
+import com.caravpicker.core.domain.WireUse
 import com.caravpicker.tools.importer.sources.speakerModelName
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertThrows
 import org.junit.Test
 
 // Every string here was copied from a real store page.
@@ -85,6 +87,25 @@ class SpecTextTest {
         assertEquals(120, amps("40A x 3"))
         assertEquals(100, amps("100 Amp"))
         assertEquals(setOf(100, 150), fuseRatings("Mini ANL Fuse Holder with 100 Amp Fuse … Mini ANL-150A"))
+    }
+
+    @Test
+    fun thickGaugesAreStoredBelowZero() {
+        assertEquals(-1, gauge("Sky High Car Audio OFC 2/0 XL Gauge - By the Foot"))
+        assertEquals(-3, gauge("Sky High Car Audio Tinned OFC 4/0 XL Gauge - By the Foot"))
+        assertEquals(0, gauge("DOWN4SOUND | 1/0 TINNED OFC WIRE (BLUE) | BY THE FOOT"))
+        assertEquals(14, gauge("DOWN4SOUND | 14G OFC SPEAKER WIRE (BLUE/CLEAR) | BY THE FOOT"))
+    }
+
+    @Test
+    fun wireUseAndCopper() {
+        assertEquals(WireUse.Speaker, wireUse("Kord Ultra Flex Oxygen Free Copper Speaker Wire"))
+        assertEquals(WireUse.Remote, wireUse("Kolossus Kable 18 Gauge Blue Primary / Remote Wire"))
+        assertEquals(WireUse.PowerGround, wireUse("Kolossus Flex Tinned OFC Battery Power/Ground Wire"))
+        assertNull(wireUse("Sky High Car Audio OFC 4 Gauge - By the Foot"))
+        requireOfc("Kolossus Flex Tinned OFC Battery Power/Ground Wire")
+        val cca = assertThrows(SkipException::class.java) { requireOfc("KCA Kandy Kable CCA Battery Power / Ground Wire") }
+        assertEquals(CCA_LEFT_OUT, cca.reason)
     }
 
     @Test
@@ -234,6 +255,11 @@ class SpecTextTest {
         assertEquals(3, preoutCount("16-band EQ 4V/6CH Preamp Outputs Subwoofer Controls"))
         assertEquals(3, preoutCount("The JBL Legend 700 features 6ch/ 4-volt preamp outputs (Front/Rear/Subwoofer)."))
         assertEquals(3, preoutCount("Short Chassis Design Front, Rear, Sub Preouts - 2.5V Rear Camera Input"))
+        assertEquals(3, preoutCount("Camera Input: 2 RCA USB Input: 1 4V Pre-Outs: 3 Built-in Amplifier: 16W RMS x 4"))
+        assertEquals(3, preoutCount("Max Power Output: 50 W x 4-ch 4 ohm RCA Preamp Outputs: 6-ch RCA Preout Voltage: 2V RMS"))
+        assertEquals(3, preoutCount("camera input outputs: 6-channel preamp outputs (4-volt front, rear, subwoofer)"))
+        assertEquals(3, preoutCount("Line Output Terminals 2Preouts + Sub WF (Mono) Pre-output Level/Impedance 2.5V"))
+        assertEquals(3, preoutCount("dedicated front, rear, and subwoofer pre-outs provide the flexibility"))
         // A voltage isn't a count, and "subwoofer via pre-out" doesn't say how many.
         assertNull(preoutCount("Higher resolution 5 Volt RCA Pre-outs"))
         assertNull(preoutCount("each of the 5 addressable channels (4 speakers + subwoofer via pre-out)"))
@@ -247,6 +273,8 @@ class SpecTextTest {
         assertEquals(5.0, preoutVolts("5 Volt RCA Pre-outs")!!, 0.0)
         assertEquals(4.0, preoutVolts("4V/6CH Preamp Outputs")!!, 0.0)
         assertEquals(4.0, preoutVolts("6ch/ 4-volt preamp outputs")!!, 0.0)
+        assertEquals(5.0, preoutVolts("Output frequency band: 20 to 88,000Hz Preout level (V): 5V / 10kOhms")!!, 0.0)
+        assertEquals(4.0, preoutVolts("4.0V High-Voltage 3 Pre-Outs Equipped with three RCA terminals")!!, 0.0)
         assertNull(preoutVolts("Three pre-outs mean you can hook up external amplifiers"))
     }
 

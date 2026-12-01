@@ -10,7 +10,9 @@ import com.caravpicker.core.domain.SpeakerSpecs
 import com.caravpicker.core.domain.StoreRating
 import com.caravpicker.core.domain.SubwooferSpecs
 import com.caravpicker.core.domain.TweeterSpecs
+import com.caravpicker.core.domain.WireMaterial
 import com.caravpicker.core.domain.WiringKitSpecs
+import com.caravpicker.tools.importer.CCA_LEFT_OUT
 import com.caravpicker.tools.importer.Http
 import com.caravpicker.tools.importer.Source
 import com.caravpicker.tools.importer.SourceResult
@@ -41,6 +43,7 @@ import com.caravpicker.tools.importer.voiceCoils
 import com.caravpicker.tools.importer.watts
 import com.caravpicker.tools.importer.wattsPerSpeaker
 import com.caravpicker.tools.importer.wireMaterial
+import kotlin.text.RegexOption.IGNORE_CASE
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonArray
@@ -49,7 +52,6 @@ import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.contentOrNull
 import org.jsoup.Jsoup
-import kotlin.text.RegexOption.IGNORE_CASE
 
 /**
  * Skar's product pages embed their data as JSON, and every page carries all the sizes and
@@ -188,6 +190,7 @@ class SkarSource : Source {
     private fun wiringKit(table: SpecTable): PartSpecs {
         val gauge = gauge(table["Wiring Size"]) ?: skip("no wire gauge")
         val material = wireMaterial(table["Wiring Type"]) ?: skip("wire material not stated")
+        if (material == WireMaterial.Cca) skip(CCA_LEFT_OUT)
         if (table["Type"].orEmpty().contains("big 3", ignoreCase = true)) {
             return Big3KitSpecs(
                 gauge = gauge,

@@ -145,7 +145,8 @@ data class DspSpecs(
 @SerialName("lineOutputConverter")
 data class LineOutputConverterSpecs(
     val channels: Int,
-    val active: Boolean,
+    /** Null when the maker doesn't say which kind it is. */
+    val active: Boolean?,
     /** The most speaker power per channel it takes, when the maker gives it. */
     val maxInputWatts: Int? = null,
     /** True when it makes the amp's remote turn-on signal, which a factory radio doesn't have. */

@@ -18,19 +18,19 @@ import com.caravpicker.tools.importer.amps
 import com.caravpicker.tools.importer.cents
 import com.caravpicker.tools.importer.classField
 import com.caravpicker.tools.importer.cubicFeet
+import com.caravpicker.tools.importer.imageOf
 import com.caravpicker.tools.importer.inches
 import com.caravpicker.tools.importer.ldRating
 import com.caravpicker.tools.importer.ohms
 import com.caravpicker.tools.importer.preoutPairs
+import com.caravpicker.tools.importer.productData
 import com.caravpicker.tools.importer.productId
 import com.caravpicker.tools.importer.skip
-import com.caravpicker.tools.importer.storeJson
 import com.caravpicker.tools.importer.subSize
+import com.caravpicker.tools.importer.text
 import com.caravpicker.tools.importer.volts
 import com.caravpicker.tools.importer.watts
-import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject
-import kotlinx.serialization.json.JsonPrimitive
 import org.jsoup.Jsoup
 import org.jsoup.nodes.Document
 
@@ -198,22 +198,6 @@ class OnlineCarStereoSource : Source {
         }
         return SpecTable(rows)
     }
-
-    private fun productData(page: Document): JsonObject? {
-        for (script in page.select("script[type=application/ld+json]")) {
-            val data = runCatching { storeJson.parseToJsonElement(script.data()) }.getOrNull() as? JsonObject ?: continue
-            if (data.text("@type") == "Product") return data
-        }
-        return null
-    }
-
-    private fun imageOf(data: JsonObject): String? = when (val image = data["image"]) {
-        is JsonArray -> (image.firstOrNull() as? JsonPrimitive)?.content
-        is JsonPrimitive -> image.content
-        else -> null
-    }
-
-    private fun JsonObject.text(key: String): String? = (this[key] as? JsonPrimitive)?.content
 
     private companion object {
         const val SITE = "https://www.onlinecarstereo.com"

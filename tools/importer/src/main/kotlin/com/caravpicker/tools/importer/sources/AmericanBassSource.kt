@@ -2,10 +2,13 @@ package com.caravpicker.tools.importer.sources
 
 import com.caravpicker.core.domain.AmpClass
 import com.caravpicker.core.domain.AmplifierSpecs
+import com.caravpicker.core.domain.BatterySpecs
 import com.caravpicker.core.domain.PartCategory
 import com.caravpicker.core.domain.PartSpecs
 import com.caravpicker.core.domain.PowerRating
 import com.caravpicker.core.domain.Product
+import com.caravpicker.core.domain.SpeakerKind
+import com.caravpicker.core.domain.SpeakerSpecs
 import com.caravpicker.core.domain.SubwooferSpecs
 import com.caravpicker.core.domain.TweeterSpecs
 import com.caravpicker.tools.importer.AMP_LOADS
@@ -17,7 +20,9 @@ import com.caravpicker.tools.importer.SourceResult
 import com.caravpicker.tools.importer.SpecTable
 import com.caravpicker.tools.importer.VoiceCoils
 import com.caravpicker.tools.importer.ampClass
+import com.caravpicker.tools.importer.ampHours
 import com.caravpicker.tools.importer.amps
+import com.caravpicker.tools.importer.batteryChemistry
 import com.caravpicker.tools.importer.inches
 import com.caravpicker.tools.importer.number
 import com.caravpicker.tools.importer.ohms
@@ -27,6 +32,7 @@ import com.caravpicker.tools.importer.productId
 import com.caravpicker.tools.importer.shopifyProducts
 import com.caravpicker.tools.importer.skip
 import com.caravpicker.tools.importer.soldSingly
+import com.caravpicker.tools.importer.speakerSize
 import com.caravpicker.tools.importer.tableRows
 import com.caravpicker.tools.importer.tweeterKind
 import com.caravpicker.tools.importer.variantUrl
@@ -34,7 +40,7 @@ import com.caravpicker.tools.importer.watts
 import kotlin.text.RegexOption.IGNORE_CASE
 
 /**
- * American Bass makes subwoofers, tweeters and amps, including its VFL amp line. Each product
+ * American Bass makes subwoofers, speakers, tweeters, batteries and amps, including its VFL amp line. Each product
  * description ends in a spec table. A sub's title says the coils ("Dual Voice Coil 1 Ohm or 2 Ohm")
  * and each variant is one impedance. The store also resells Basshead Supply boxes, which come
  * from Basshead itself, so only American Bass and VFL products are read.
@@ -50,6 +56,8 @@ class AmericanBassSource : Source {
                 "Subwoofer" -> PartCategory.Subwoofer
                 "Amplifiers" -> PartCategory.Amplifier
                 "Tweeters" -> PartCategory.Tweeter
+                "Full Range Speakers", "Midrange Speakers" -> PartCategory.Speaker
+                "Batteries" -> PartCategory.Battery
                 else -> continue
             }
             for (variant in product.variants) {
@@ -78,6 +86,19 @@ class AmericanBassSource : Source {
             PartCategory.Amplifier -> {
                 model = ampModel(product.title)
                 specs = amplifier(product, model, table)
+            }
+            PartCategory.Speaker -> {
+                // "Falcon Series 8" Midrange Speaker | 300 Watts" → "Falcon Series 8 Midrange".
+                model = product.title.substringBefore("|").replace(Regex("""["″”]|\s*(?:Car )?Speakers?\s*$"""), "").trim()
+                specs = speaker(product, table)
+            }
+            PartCategory.Battery -> {
+                // "ST-750 American Bass Audio Stealth 750 | 75Ah AGM Battery | ..." → "ST-750".
+                model = product.title.substringBefore(' ')
+                specs = BatterySpecs(
+                    chemistry = batteryChemistry(product.title) ?: skip("battery chemistry not stated"),
+                    ampHours = ampHours(product.title) ?: skip("amp hours not stated"),
+                )
             }
             else -> {
                 model = speakerModelName(product.title) ?: skip("no model code in the title")
@@ -155,6 +176,21 @@ class AmericanBassSource : Source {
         )
     }
 
+    /**
+     * Midrange and full range speakers. A full range speaker has its tweeter built in, which the
+     * app calls coaxial. A title that ends in "(Pair)" is priced for two.
+     */
+    private fun speaker(product: ShopifyProduct, table: SpecTable) = SpeakerSpecs(
+        size = speakerSize(product.title.substringBefore("|")) ?: skip("not a size the app lists"),
+        kind = if (product.productType == "Midrange Speakers") SpeakerKind.Midrange else SpeakerKind.Coaxial,
+        rmsWatts = watts(table["RMS POWER", "RMS Power Handling"]) ?: skip("no RMS rating"),
+        ohms = number(table["IMPEDANCE (OHMS)", "IMPEDANCE", "Nominal Impedance"]) ?: skip("no impedance"),
+        sensitivityDb = number(table["SENSITIVITY DB", "Sensitivity"]),
+        // A few rows give the depth in millimeters, which would read as several feet.
+        mountingDepthInches = number(table["MOUNTING DEPTH (IN)"])?.takeIf { it < 12 },
+        soldSingly = !product.title.contains("(Pair)", ignoreCase = true),
+    )
+
     /** Many tweeter pages only give a max power, which isn't enough to match an amp, so those are skipped. */
     private fun tweeter(product: ShopifyProduct, table: SpecTable) = TweeterSpecs(
         kind = tweeterKind(product.title) ?: skip("tweeter type not stated"),
@@ -168,7 +204,8 @@ class AmericanBassSource : Source {
 
     private companion object {
         const val STORE = "https://americanbassusa.com"
-        val VENDORS = setOf("American Bass", "VFL")
+        // Stealth Energy is the name on American Bass's batteries.
+        val VENDORS = setOf("American Bass", "VFL", "Stealth Energy")
 
         // The series, then the size with an inch mark: "Godzilla 12″ Car Subwoofer".
         val SUB_TITLE = Regex("""^(.*?)\s*(\d+)\s*["″”]""")

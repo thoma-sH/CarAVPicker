@@ -390,7 +390,7 @@ private fun specRows(specs: PartSpecs): List<Pair<String, String>> = when (specs
 
     is LineOutputConverterSpecs -> listOfNotNull(
         stringResource(R.string.spec_channels) to specs.channels.toString(),
-        stringResource(R.string.spec_type) to stringResource(if (specs.active) R.string.spec_active else R.string.spec_passive),
+        specs.active?.let { stringResource(R.string.spec_type) to stringResource(if (it) R.string.spec_active else R.string.spec_passive) },
         specs.maxInputWatts?.let { stringResource(R.string.spec_max_input) to "$it W per channel" },
         stringResource(R.string.spec_remote_turn_on) to stringResource(if (specs.remoteTurnOn) R.string.spec_yes else R.string.spec_no),
     )

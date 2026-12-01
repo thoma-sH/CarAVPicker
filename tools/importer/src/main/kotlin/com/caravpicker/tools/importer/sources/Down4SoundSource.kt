@@ -1,6 +1,7 @@
 package com.caravpicker.tools.importer.sources
 
 import com.caravpicker.core.domain.AmplifierSpecs
+import com.caravpicker.core.domain.BatterySpecs
 import com.caravpicker.core.domain.Big3KitSpecs
 import com.caravpicker.core.domain.BoxType
 import com.caravpicker.core.domain.EnclosureSpecs
@@ -11,6 +12,9 @@ import com.caravpicker.core.domain.SpeakerSpecs
 import com.caravpicker.core.domain.StoreRating
 import com.caravpicker.core.domain.SubwooferSpecs
 import com.caravpicker.core.domain.TweeterSpecs
+import com.caravpicker.core.domain.WireMaterial
+import com.caravpicker.core.domain.WireSpecs
+import com.caravpicker.core.domain.WireUse
 import com.caravpicker.core.domain.WiringKitSpecs
 import com.caravpicker.tools.importer.Http
 import com.caravpicker.tools.importer.Source
@@ -36,8 +40,10 @@ import com.caravpicker.tools.importer.number
 import com.caravpicker.tools.importer.ohms
 import com.caravpicker.tools.importer.plainText
 import com.caravpicker.tools.importer.portArea
+import com.caravpicker.tools.importer.powerSpecs
 import com.caravpicker.tools.importer.productId
 import com.caravpicker.tools.importer.ratingsInText
+import com.caravpicker.tools.importer.requireOfc
 import com.caravpicker.tools.importer.skip
 import com.caravpicker.tools.importer.soldSingly
 import com.caravpicker.tools.importer.soldSinglyInText
@@ -51,7 +57,7 @@ import com.caravpicker.tools.importer.tweeterKind
 import com.caravpicker.tools.importer.voiceCoils
 import com.caravpicker.tools.importer.watts
 import com.caravpicker.tools.importer.wattsPerSpeaker
-import com.caravpicker.tools.importer.wireMaterial
+import com.caravpicker.tools.importer.wireUse
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
@@ -62,8 +68,9 @@ import org.jsoup.nodes.Document
 import kotlin.text.RegexOption.IGNORE_CASE
 
 /**
- * Down4Sound's shop lists its own amps, subwoofers, Pro-Fab boxes, Big 3 kits, wiring kits, pro
- * audio mids and tweeters.
+ * Down4Sound's shop lists its own amps, subwoofers, Pro-Fab boxes, Big 3 kits, wiring kits, wire
+ * by the foot, pro audio mids and tweeters, plus its batteries, fuses, fuse holders, distribution
+ * blocks and terminals.
  * Each color is its own page, so the importer opens one page per model, trying the next color
  * when one is sold out. Speaker specs sit in the page's "Additional Information" rows.
  */
@@ -95,7 +102,7 @@ class Down4SoundSource : Source {
                     ("subwoofer" in slug && !isBox(slug) && NOT_SUBS.none { it in slug }) ||
                     (SPEAKERS.any { it in slug } && NOT_SPEAKERS.none { it in slug })
                 // Some prefab box pages don't start with the brand ("2-15-inch-diy-subwoofer-box-flatpack-kit").
-                (ownBrand && wanted || isBox(slug)) && UNWANTED.none { it in slug }
+                (ownBrand && wanted || isBox(slug) || isPowerPart(slug)) && UNWANTED.none { it in slug }
             }
             .distinct()
             .toList()
@@ -141,9 +148,13 @@ class Down4SoundSource : Source {
         val speakerType = listing.fields["Speaker Type"].orEmpty()
         val category = listing.fields["Category Type"].orEmpty().lowercase()
         val slug = listing.url.lowercase()
-        val isSpeaker = speakerType.isNotEmpty() || "speaker" in category || "tweeter" in category || SPEAKER_CODE.containsMatchIn(slug) ||
+        val isWire = "BY THE FOOT" in listing.name.uppercase()
+        val isSpeaker = !isWire && speakerType.isNotEmpty() || "speaker" in category || "tweeter" in category || SPEAKER_CODE.containsMatchIn(slug) ||
             "super-horn" in slug
+        val power = isPowerPart(slug)
         val specs: PartSpecs = when {
+            power -> powerSpecs(listing.name, listing.text)
+            isWire -> wire(listing)
             isBox(slug) -> enclosure(listing)
             "subwoofer" in slug && !isSpeaker -> subwoofer(listing)
             isSpeaker && Regex("""tweeter|horn""", IGNORE_CASE).containsMatchIn("$speakerType ${listing.name}") -> tweeter(listing)
@@ -152,7 +163,12 @@ class Down4SoundSource : Source {
             "KIT" in listing.name.uppercase() -> wiringKit(listing)
             else -> amplifier(listing)
         }
-        val model = if (isSpeaker) speakerModel(listing, specs) else listing.code
+        val model = when {
+            power -> powerModel(listing, specs)
+            isSpeaker -> speakerModel(listing, specs)
+            isWire -> wireModel(listing)
+            else -> listing.code
+        }
         return Product(
             id = productId("down4sound", model),
             brand = name,
@@ -300,21 +316,62 @@ class Down4SoundSource : Source {
         )
     }
 
-    private fun big3Kit(listing: Listing) = Big3KitSpecs(
-        gauge = gauge(listing.name) ?: gauge(listing.text) ?: skip("no wire gauge"),
-        material = wireMaterial(listing.name) ?: skip("wire material not stated"),
-        powerCableFeet = cableFeet(listing.text, "power") ?: skip("no power cable length"),
-        groundCableFeet = cableFeet(listing.text, "ground") ?: skip("no ground cable length"),
-    )
+    private fun big3Kit(listing: Listing): Big3KitSpecs {
+        requireOfc(listing.name)
+        return Big3KitSpecs(
+            gauge = gauge(listing.name) ?: gauge(listing.text) ?: skip("no wire gauge"),
+            material = WireMaterial.Ofc,
+            powerCableFeet = cableFeet(listing.text, "power") ?: skip("no power cable length"),
+            groundCableFeet = cableFeet(listing.text, "ground") ?: skip("no ground cable length"),
+        )
+    }
 
     private fun wiringKit(listing: Listing): WiringKitSpecs {
+        requireOfc(listing.name)
         val fuses = fuseRatings(listing.text)
         return WiringKitSpecs(
             powerGauge = gauge(listing.name) ?: gauge(listing.text) ?: skip("no wire gauge"),
-            material = wireMaterial(listing.name) ?: skip("wire material not stated"),
+            material = WireMaterial.Ofc,
             fuseAmps = fuses.singleOrNull() ?: skip(if (fuses.isEmpty()) "no fuse rating" else "names two different fuses"),
             powerLengthFeet = cableFeet(listing.text, "power"),
         )
+    }
+
+    /** "DOWN4SOUND | 1/0 TINNED OFC WIRE (BLUE) | BY THE FOOT", "14G OFC SPEAKER WIRE", "16 GAUGE TINNED OFC PRIMARY WIRE". */
+    private fun wire(listing: Listing): WireSpecs {
+        requireOfc(listing.name)
+        val gauge = gauge(listing.name) ?: skip("no wire gauge")
+        return WireSpecs(
+            gauge = gauge,
+            // Plain "OFC wire" 8 gauge or thicker is power and ground wire.
+            use = wireUse(listing.name) ?: if (gauge <= 8) WireUse.PowerGround else skip("wire use not stated"),
+            tinned = "TINNED" in listing.name.uppercase(),
+        )
+    }
+
+    /** "DOWN4SOUND | 1/0 TINNED OFC WIRE (BLUE) | BY THE FOOT" → "1/0 Tinned OFC Wire", without the color. */
+    private fun wireModel(listing: Listing): String {
+        val middle = listing.name.split('|').getOrNull(1) ?: return listing.code
+        return middle.replace(Regex("""\(.*?\)"""), "").split(' ')
+            .filter { it.isNotBlank() && it.lowercase() !in COLOR_WORDS }
+            .joinToString(" ") { word -> if (word.length > 3 && word.all(Char::isLetter)) word.lowercase().replaceFirstChar(Char::uppercase) else word }
+    }
+
+    /**
+     * "DOWN4SOUND | ANL 2 WAY FUSE HOLDER" → "ANL 2 Way Fuse Holder". A fuse page's range of ratings,
+     * like "( 150A - 500A )", and the "- EACH" of single terminals come off. A battery keeps only
+     * its name: "D4S LTO 6.0 - 12V LITHIUM BATTERY" → "D4S LTO 6.0".
+     */
+    private fun powerModel(listing: Listing, specs: PartSpecs): String {
+        var name = listing.name.split('|').drop(1).joinToString(" ")
+            .replace(Regex("""\(\s*\d+\s*[aw]?\s*-\s*\d+\s*[aw]\s*\)""", IGNORE_CASE), "")
+            .replace(Regex("""-\s*each\b""", IGNORE_CASE), "")
+            .replace("(", "").replace(")", "")
+        if (specs is BatterySpecs) name = name.trim().substringBefore(" - ")
+        return name.split(' ').filter { it.isNotBlank() && it != "-" }.joinToString(" ") { word ->
+            val plainWord = word.length > 2 && word.all { it.isLetter() || it == '-' }
+            if (plainWord && word !in ACRONYMS) word.lowercase().replaceFirstChar(Char::uppercase) else word
+        }
     }
 
     private class Listing(
@@ -337,8 +394,19 @@ class Down4SoundSource : Source {
         const val COLORS_TRIED = 3
         const val NOT_SINGLE_OR_PAIR = "doesn't say if it's sold single or in pairs"
         val NO_CHOICE = Regex("""^\s*(?:no|none)\b""", IGNORE_CASE)
-        val WANTED = listOf("amplifier", "big-3", "install-kit")
+        val WANTED = listOf("amplifier", "big-3", "install-kit", "by-the-foot")
         val UNWANTED = listOf("pigtail", "fan", "tuning", "used", "bass-max", "diaphragm")
+
+        // D4S's own power and install parts. Some pages put the brand mid-slug, like
+        // "4-spot-d4s-battery-distro-block". Chargers, power supplies and battery buss bars are left out.
+        val POWER_PARTS = listOf("battery", "fuse", "distribution-block", "distro-block", "ring-terminal", "ferrules", "heat-shrink")
+        val NOT_POWER_PARTS = listOf("charger", "power-supply", "isolator", "buss-bar", "monitoring")
+        val ACRONYMS = setOf("ANL", "AWG", "SAE", "LTO", "LED")
+
+        fun isPowerPart(slug: String): Boolean {
+            val ownBrand = "down4sound-" in slug || "d4s-" in slug || "down-4-sound" in slug
+            return ownBrand && POWER_PARTS.any { it in slug } && NOT_POWER_PARTS.none { it in slug }
+        }
 
         // Pro audio mids whose pages are named by part number, like "D4S-MND654".
         val SPEAKER_CODE = Regex("""^d4s-(?:mnd|mrn|pro|sf)\d""")
@@ -367,7 +435,7 @@ class Down4SoundSource : Source {
             "grill", "adapter", "baffle", "spacer", "terminal",
         )
         val COLOR_WORDS = setOf(
-            "black", "white", "silver", "gloss", "blue", "green", "red", "orange", "purple", "teal", "gray", "grey",
+            "black", "white", "silver", "gloss", "blue", "green", "red", "orange", "purple", "teal", "gray", "grey", "yellow",
             "camo", "pink", "titanium", "mexican", "lime", "clear", "elite", "dip", "power", "ground",
             "pair", "single",
         )

@@ -25,11 +25,8 @@
     "skar-vs-1x12honciv",
     "skar-vs-1x12toycam",
     "ds18-ofckit0",
-    "ds18-ampkit0",
-    "ds18-ampkit4",
     "skar-skar4anl-ofc",
     "down4sound-big3-0ga-ofc",
-    "down4sound-big3-0ga-cca",
     "skar-skbig3-0ga",
     "skar-skbig3-4ga"
   ],
@@ -40,8 +37,7 @@
     "sundown-lcs-v2-12-d4": "sundown-lcs-12-v2-d4",
     "sundown-sfb-1000d": "sundown-sfb-1000d-v2",
     "skar-vs-1x12honciv-2016-2021-sdn": "skar-vs-1x12honciv",
-    "down4sound-big3ofc": "down4sound-big3-0ga-ofc",
-    "down4sound-big3cca": "down4sound-big3-0ga-cca"
+    "down4sound-big3ofc": "down4sound-big3-0ga-ofc"
   },
   "products": [
     {

@@ -172,7 +172,7 @@ private val dspFacets = listOf(
 )
 
 private val converterFacets = listOf(
-    ChoiceFacet("kind", R.string.facet_type) { part -> listOfNotNull(converter(part)?.let { if (it.active) "Active" else "Passive" }) },
+    ChoiceFacet("kind", R.string.facet_type) { part -> listOfNotNull(converter(part)?.let { activeLabel(it.active) }) },
     RangeFacet("maxInput", R.string.facet_max_input, "W", 5.0) { part -> converter(part)?.maxInputWatts?.toDouble() },
     ChoiceFacet("remote", R.string.facet_remote_turn_on) { part -> listOfNotNull(converter(part)?.let { if (it.remoteTurnOn) "Yes" else "No" }) },
 )
@@ -246,6 +246,12 @@ private const val NOT_STATED = "Not stated"
 private const val ANY_SUB = "Any sub"
 private const val UNIVERSAL = "Universal"
 private const val VEHICLE_SPECIFIC = "Vehicle-specific"
+
+private fun activeLabel(active: Boolean?) = when (active) {
+    true -> "Active"
+    false -> "Passive"
+    null -> NOT_STATED
+}
 
 private fun pairsLabel(pairs: Int) = if (pairs == 1) "1 pair" else "$pairs pairs"
 

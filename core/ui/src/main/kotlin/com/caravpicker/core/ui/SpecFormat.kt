@@ -61,7 +61,7 @@ fun PartSpecs.summary(): String = when (this) {
 
     is LineOutputConverterSpecs -> listOfNotNull(
         "$channels ch",
-        if (active) "Active" else "Passive",
+        active?.let { if (it) "Active" else "Passive" },
         maxInputWatts?.let { "$it W in" },
     ).joinToString(SEPARATOR)
 

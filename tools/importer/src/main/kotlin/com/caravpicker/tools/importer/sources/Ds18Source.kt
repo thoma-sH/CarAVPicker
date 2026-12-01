@@ -3,11 +3,13 @@ package com.caravpicker.tools.importer.sources
 import com.caravpicker.core.domain.AmplifierSpecs
 import com.caravpicker.core.domain.PartSpecs
 import com.caravpicker.core.domain.Product
-import com.caravpicker.core.domain.SpeakerSpecs
 import com.caravpicker.core.domain.SpeakerKind
+import com.caravpicker.core.domain.SpeakerSpecs
 import com.caravpicker.core.domain.SubwooferSpecs
 import com.caravpicker.core.domain.TweeterSpecs
+import com.caravpicker.core.domain.WireMaterial
 import com.caravpicker.core.domain.WiringKitSpecs
+import com.caravpicker.tools.importer.CCA_LEFT_OUT
 import com.caravpicker.tools.importer.Http
 import com.caravpicker.tools.importer.ShopifyProduct
 import com.caravpicker.tools.importer.ShopifyVariant
@@ -157,9 +159,11 @@ class Ds18Source : Source {
     private fun wiringKit(product: ShopifyProduct): WiringKitSpecs {
         val text = plainText(product.bodyHtml)
         val fuses = fuseRatings(text)
+        val material = wireMaterial(tag(product, "wire type_")) ?: wireMaterial(product.title) ?: skip("wire material not stated")
+        if (material == WireMaterial.Cca) skip(CCA_LEFT_OUT)
         return WiringKitSpecs(
             powerGauge = gauge(tag(product, "application and design_")) ?: gauge(product.title) ?: skip("no wire gauge"),
-            material = wireMaterial(tag(product, "wire type_")) ?: wireMaterial(product.title) ?: skip("wire material not stated"),
+            material = material,
             fuseAmps = fuses.singleOrNull() ?: skip(if (fuses.isEmpty()) "no fuse rating" else "names two different fuses"),
             powerLengthFeet = cableFeet(text, "power"),
         )

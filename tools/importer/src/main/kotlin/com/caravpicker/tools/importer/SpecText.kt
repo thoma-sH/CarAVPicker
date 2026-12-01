@@ -3,11 +3,13 @@ package com.caravpicker.tools.importer
 import com.caravpicker.core.domain.AmpClass
 import com.caravpicker.core.domain.BoxType
 import com.caravpicker.core.domain.DinSize
+import com.caravpicker.core.domain.HeadUnitFeature
 import com.caravpicker.core.domain.PowerRating
 import com.caravpicker.core.domain.SpeakerKind
 import com.caravpicker.core.domain.SpeakerSize
 import com.caravpicker.core.domain.TweeterKind
 import com.caravpicker.core.domain.WireMaterial
+import com.caravpicker.core.domain.WireUse
 import kotlin.text.RegexOption.IGNORE_CASE
 
 // Small parsers for the spec strings stores print, like "1,200 Watts x 1 Channel" or "Dual 2 Ω".
@@ -101,10 +103,15 @@ fun speakerSize(text: String?): SpeakerSize? {
     return SpeakerSize.entries.firstOrNull { it.label.removeSuffix("\"") == key }
 }
 
-/** "1/0 GA", "0-GA", "4 Gauge", "8AWG" → wire gauge, with 1/0 as 0. */
+/** "1/0 GA", "0-GA", "4 Gauge", "8AWG", "14G", or a bare "2/0" → wire gauge, with 1/0 as 0. */
 fun gauge(text: String?): Int? {
-    val match = text?.let { Regex("""(1/0|\d+)\s*-?\s*(?:ga|gauge|awg)\b""", IGNORE_CASE).find(it) } ?: return null
-    return if (match.groupValues[1] == "1/0") 0 else match.groupValues[1].toInt()
+    if (text == null) return null
+    val match = Regex("""([1-4]/0|\d+)\s*(?:xl\s*)?-?\s*(?:ga|gauge|awg|g)\b""", IGNORE_CASE).find(text)
+        ?: Regex("""\b([1-4]/0)\b""").find(text)
+        ?: return null
+    val number = match.groupValues[1]
+    // 1/0 is stored as 0 and 2/0 as -1, so a smaller number is always a thicker wire.
+    return if (number.endsWith("/0")) 1 - number.first().digitToInt() else number.toInt()
 }
 
 /** "100 Amp", "150A", "2 x 25A (50A)", "40A x 3" → total fuse rating in amps. */
@@ -154,13 +161,18 @@ private val COUNT_WORDS = mapOf("one" to 1, "two" to 2, "three" to 3, "four" to 
 /**
  * Pairs of RCA preouts named in a head unit's description: "3 Preouts 5.0V", "three sets of
  * true 4V preamp outputs", "4V/6CH Preamp Outputs", "Front, Rear, Sub Preouts". In "2 Preouts
- * 2.5V & Subwoofer Out" the sub output counts as a third pair.
+ * 2.5V & Subwoofer Out" or "2Preouts + Sub WF" the sub output counts as a third pair. A spec
+ * line like "Pre-Outs: 3" or "Preamp Outputs: 6-ch" is read first, since it's the surest.
  */
 fun preoutCount(text: String?): Int? {
     if (text == null) return null
+    Regex("""$PREOUTS\s*:\s*(\d)\s*-?\s*ch""", IGNORE_CASE).find(text)?.let { return (it.groupValues[1].toInt() + 1) / 2 }
+    // The (?!\.\d) keeps "Preout: 2.5V" from reading as 2.
+    Regex("""$PREOUTS\s*:\s*(\d)\b(?!\.\d)""", IGNORE_CASE).find(text)?.let { return it.groupValues[1].toInt() }
+    Regex("""(\d)\s*-?\s*channel\s+$PREOUTS""", IGNORE_CASE).find(text)?.let { return (it.groupValues[1].toInt() + 1) / 2 }
     val counted = Regex(
-        """\b(\d|one|two|three|four)\s+(?:sets?\s+of\s+)?(?:true\s+)?(?:\d(?:\.\d+)?\s*-?\s*v(?:olts?)?\s+)?(?:rca\s+)?$PREOUTS""" +
-            """((?:\s*-?\s*\d(?:\.\d+)?\s*v)?\s*&\s*sub(?:woofer)?\s+out)?""",
+        """\b(\d|one|two|three|four)\s*(?:sets?\s+of\s+)?(?:true\s+)?(?:\d(?:\.\d+)?\s*-?\s*v(?:olts?)?\s+)?(?:rca\s+)?$PREOUTS""" +
+            """((?:\s*-?\s*\d(?:\.\d+)?\s*v)?\s*(?:\([^)]*\))?\s*[&+]\s*sub(?:woofer)?\s*(?:out|wf))?""",
         IGNORE_CASE,
     ).find(text)
     if (counted != null) {
@@ -168,17 +180,22 @@ fun preoutCount(text: String?): Int? {
         return count + if (counted.groupValues[2].isEmpty()) 0 else 1
     }
     Regex("""(\d)\s*-?\s*ch\b[^.]{0,15}?$PREOUTS""", IGNORE_CASE).find(text)?.let { return (it.groupValues[1].toInt() + 1) / 2 }
-    val listed = Regex("""((?:front|rear|sub(?:woofer)?)(?:\s*(?:,|&|and)\s*(?:front|rear|sub(?:woofer)?))+)\s+$PREOUTS""", IGNORE_CASE)
+    val listed = Regex("""((?:front|rear|sub(?:woofer)?)(?:\s*(?:,?\s*and|,|&)\s*(?:front|rear|sub(?:woofer)?))+)\s+$PREOUTS""", IGNORE_CASE)
         .find(text) ?: return null
     return Regex("""front|rear|sub""", IGNORE_CASE).findAll(listed.groupValues[1]).count()
 }
 
-/** "Preouts 5.0V", "Preouts - 2.5V", "true 4V preamp outputs", "5 Volt RCA Pre-outs", "4V/6CH Preamp Outputs" → volts. */
+/**
+ * "Preouts 5.0V", "Preouts - 2.5V", "true 4V preamp outputs", "5 Volt RCA Pre-outs", "4V/6CH Preamp
+ * Outputs", "Preout level (V): 5V", or JVC's "4.0V High-Voltage 3 Pre-Outs" → volts.
+ */
 fun preoutVolts(text: String?): Double? {
     if (text == null) return null
     val after = Regex("""$PREOUTS\s*-?\s*(\d(?:\.\d+)?)\s*v(?:olts?)?\b""", IGNORE_CASE).find(text)
     val before = Regex("""(\d(?:\.\d+)?)\s*-?\s*v(?:olts?)?\b(?:\s*/\s*\d\s*ch)?\s+(?:rca\s+)?$PREOUTS""", IGNORE_CASE).find(text)
-    return (after ?: before)?.groupValues?.get(1)?.toDouble()
+    val level = Regex("""$PREOUTS\s*(?:level|voltage)\D{0,25}?(\d(?:\.\d+)?)\s*v\b""", IGNORE_CASE).find(text)
+    val highVoltage = Regex("""(\d(?:\.\d+)?)\s*v\s+high[- ]voltage\s+\d\s+$PREOUTS""", IGNORE_CASE).find(text)
+    return (after ?: before ?: level ?: highVoltage)?.groupValues?.get(1)?.toDouble()
 }
 
 /** "4-Channel", "2CH", "Monoblock", "1" → channel count. */
@@ -286,6 +303,39 @@ fun boxType(text: String?): BoxType? = when {
     Regex("""sealed""", IGNORE_CASE).containsMatchIn(text) -> BoxType.Sealed
     else -> null
 }
+
+/** Stops reading a wire unless it's OFC. CCA is left out on purpose, so it gets its own reason. */
+fun requireOfc(text: String?) {
+    when (wireMaterial(text)) {
+        WireMaterial.Ofc -> Unit
+        WireMaterial.Cca -> skip(CCA_LEFT_OUT)
+        null -> skip("wire material not stated")
+    }
+}
+
+const val CCA_LEFT_OUT = "CCA wire isn't listed"
+
+/** "Speaker Wire", "Primary / Remote Wire", "Power/Ground Wire". Null when the name doesn't say. */
+fun wireUse(text: String?): WireUse? = when {
+    text == null -> null
+    Regex("""speaker""", IGNORE_CASE).containsMatchIn(text) -> WireUse.Speaker
+    Regex("""remote|primary|turn-on""", IGNORE_CASE).containsMatchIn(text) -> WireUse.Remote
+    Regex("""power|ground|battery""", IGNORE_CASE).containsMatchIn(text) -> WireUse.PowerGround
+    else -> null
+}
+
+/** Wired CarPlay or Android Auto is assumed wherever it's named, since the wireless units take a cable too. */
+fun headUnitFeatures(text: String): Set<HeadUnitFeature> = buildSet {
+    if (Regex("""carplay""", IGNORE_CASE).containsMatchIn(text)) add(HeadUnitFeature.CarPlay)
+    if (Regex("""wireless\s+(?:apple\s+)?carplay""", IGNORE_CASE).containsMatchIn(text)) add(HeadUnitFeature.WirelessCarPlay)
+    if (Regex("""android\s+auto""", IGNORE_CASE).containsMatchIn(text)) add(HeadUnitFeature.AndroidAuto)
+    if (WIRELESS_ANDROID_AUTO.containsMatchIn(text)) add(HeadUnitFeature.WirelessAndroidAuto)
+    if (Regex("""bluetooth""", IGNORE_CASE).containsMatchIn(text)) add(HeadUnitFeature.Bluetooth)
+}
+
+// "Wireless Android Auto", or "Wireless Apple CarPlay & Android Auto" where one "wireless" covers both.
+private val WIRELESS_ANDROID_AUTO =
+    Regex("""wireless\s+(?:apple\s+carplay\W{0,3}\s*(?:and|&|/)\s*)?android\s+auto""", IGNORE_CASE)
 
 /** "OFC", "oxygen free copper", "CCA", "copper clad aluminum". Null when the text names both or neither. */
 fun wireMaterial(text: String?): WireMaterial? {

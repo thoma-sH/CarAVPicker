@@ -1,6 +1,5 @@
 package com.caravpicker.tools.importer.sources
 
-import com.caravpicker.core.domain.HeadUnitFeature
 import com.caravpicker.core.domain.HeadUnitSpecs
 import com.caravpicker.core.domain.PartSpecs
 import com.caravpicker.core.domain.Product
@@ -13,6 +12,7 @@ import com.caravpicker.tools.importer.ShopifyVariant
 import com.caravpicker.tools.importer.Source
 import com.caravpicker.tools.importer.SourceResult
 import com.caravpicker.tools.importer.dinSize
+import com.caravpicker.tools.importer.headUnitFeatures
 import com.caravpicker.tools.importer.inches
 import com.caravpicker.tools.importer.ohms
 import com.caravpicker.tools.importer.photoUrl
@@ -87,17 +87,8 @@ class WorldWideStereoSource : Source {
             preoutPairs = preoutCount(text) ?: skip("preouts not listed"),
             preoutVolts = preoutVolts(text),
             rmsWattsPerChannel = tags["RmsPowerOutputPerChannel"]?.first()?.toIntOrNull(),
-            features = features("${product.title} $text ${tags["Features"].orEmpty().joinToString(" ")}"),
+            features = headUnitFeatures("${product.title} $text ${tags["Features"].orEmpty().joinToString(" ")}"),
         )
-    }
-
-    /** Wired CarPlay or Android Auto is assumed wherever it's named, since the wireless units take a cable too. */
-    private fun features(text: String): Set<HeadUnitFeature> = buildSet {
-        if (Regex("""carplay""", IGNORE_CASE).containsMatchIn(text)) add(HeadUnitFeature.CarPlay)
-        if (Regex("""wireless\s+(?:apple\s+)?carplay""", IGNORE_CASE).containsMatchIn(text)) add(HeadUnitFeature.WirelessCarPlay)
-        if (Regex("""android\s+auto""", IGNORE_CASE).containsMatchIn(text)) add(HeadUnitFeature.AndroidAuto)
-        if (WIRELESS_ANDROID_AUTO.containsMatchIn(text)) add(HeadUnitFeature.WirelessAndroidAuto)
-        if (Regex("""bluetooth""", IGNORE_CASE).containsMatchIn(text)) add(HeadUnitFeature.Bluetooth)
     }
 
     private fun speaker(product: ShopifyProduct, tags: Map<String, List<String>>): SpeakerSpecs {
@@ -132,10 +123,6 @@ class WorldWideStereoSource : Source {
             "Kenwood" to "Kenwood",
             "Sony Mobile" to "Sony",
         )
-
-        // "Wireless Android Auto", or "Wireless Apple CarPlay & Android Auto" where one "wireless" covers both.
-        val WIRELESS_ANDROID_AUTO =
-            Regex("""wireless\s+(?:apple\s+carplay\W{0,3}\s*(?:and|&|/)\s*)?android\s+auto""", IGNORE_CASE)
     }
 }
 

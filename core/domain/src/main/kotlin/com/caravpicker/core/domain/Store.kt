@@ -24,23 +24,35 @@ enum class Store(val displayName: String, val host: String) {
     Abt("Abt", "www.abt.com"),
     OnlineCarStereo("Online Car Stereo", "www.onlinecarstereo.com"),
     AmericanBass("American Bass", "americanbassusa.com"),
-    PrvAudio("PRV Audio", "prvaudio.com");
+    PrvAudio("PRV Audio", "prvaudio.com"),
+    SkyHigh("Sky High Car Audio", "skyhighcaraudio.com"),
+    KnuKonceptz("KnuKonceptz", "www.knukonceptz.com"),
+    CarToys("Car Toys", "www.cartoys.com"),
+    ProAudioCenter("Pro Audio Center", "proaudiocenter.com"),
+    DcPower("DC Power", "dcpowerinc.com"),
+    Mechman("Mechman", "www.mechman.com"),
+    XsPower("XS Power", "4xspower.com"),
+    AudioControl("AudioControl", "www.audiocontrol.com"),
+    Nvx("NVX", "nvx.com"),
+    Stetsom("Stetsom", "stetsomusa.com"),
+    Taramps("Taramps", "www.tarampsusa.com"),
+    Scosche("Scosche", "www.scosche.com");
 
     /** Skar's cart only works through its own site, so its parts link to their page instead. */
     val hasCartLinks: Boolean get() = this != Skar
 
     /** True when one link can open checkout with several parts already in the cart. */
-    val hasCheckoutLinks: Boolean get() = hasCartLinks && this !in setOf(Down4Sound, Abt, OnlineCarStereo, PrvAudio)
+    val hasCheckoutLinks: Boolean get() = hasCartLinks && this !in setOf(Down4Sound, Abt, OnlineCarStereo, PrvAudio, SkyHigh, KnuKonceptz, Mechman)
 
     /** A link that puts [quantity] of [product] in this store's cart, or null when there's no such link. */
     fun addToCartUrl(product: Product, quantity: Int = 1): String? {
         val id = product.cartId?.takeIf { hasCartLinks } ?: return null
         return when (this) {
-            Down4Sound -> "https://$host/cart.php?action=add&product_id=$id&qty=$quantity" +
+            Down4Sound, SkyHigh -> "https://$host/cart.php?action=add&product_id=$id&qty=$quantity" +
                 product.cartOptions.entries.joinToString("") { (field, value) -> "&${encode(field)}=${encode(value)}" }
             Abt -> "https://$host/resources/pages/cart.php?action=add&product_id=$id&added_from=product&quantity=$quantity"
             OnlineCarStereo -> "https://$host/CarAudio/AddToCart.aspx?ProductID=$id&Qty=$quantity"
-            PrvAudio -> "https://$host/?add-to-cart=$id&quantity=$quantity"
+            PrvAudio, KnuKonceptz -> "https://$host/?add-to-cart=$id&quantity=$quantity"
             else -> "https://$host/cart/add?id=$id&quantity=$quantity"
         }
     }
