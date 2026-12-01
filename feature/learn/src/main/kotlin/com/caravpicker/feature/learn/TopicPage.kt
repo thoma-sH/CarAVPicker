@@ -35,6 +35,20 @@ internal class Passage(
 )
 
 internal fun LearnTopic.page(): TopicPage = when (this) {
+    LearnTopic.HowWePick -> TopicPage(
+        section = R.string.section_our_picks,
+        hook = R.string.pick_hook,
+        lead = R.string.pick_lead,
+        passages = listOf(
+            Passage(R.string.pick_1_title, R.string.pick_1_body),
+            Passage(R.string.pick_2_title, R.string.pick_2_body),
+            Passage(R.string.pick_3_title, R.string.pick_3_body),
+            Passage(R.string.pick_4_title, R.string.pick_4_body),
+            Passage(R.string.pick_5_title, R.string.pick_5_body),
+        ),
+        takeaway = R.array.pick_takeaway,
+        related = listOf(LearnTopic.RmsVsPeak, LearnTopic.Big3),
+    )
     LearnTopic.SqVsSpl -> TopicPage(
         section = R.string.section_your_build,
         hook = R.string.sq_hook,
@@ -136,6 +150,8 @@ internal fun TopicArt(
     focus: Focus = Focus.Balanced,
 ) {
     when (topic) {
+        // Honest ratings are the heart of it, so it shares the RMS page's drawing.
+        LearnTopic.HowWePick -> PowerBarsArt(modifier)
         LearnTopic.SqVsSpl -> FocusArt(focus, modifier)
         LearnTopic.Soundstage -> SoundstageArt(kind, modifier)
         LearnTopic.Power -> HeadroomArt(power, modifier)

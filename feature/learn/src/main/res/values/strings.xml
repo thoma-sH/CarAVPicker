@@ -1,11 +1,12 @@
 <resources>
     <string name="learn_label">Learn</string>
     <string name="learn_title">The short course</string>
-    <string name="learn_lead">Seven quick reads on the choices that change how your car sounds, in plain words. About two minutes each.</string>
+    <string name="learn_lead">Eight quick reads in plain words: how the parts here are picked, then the choices that change how your car sounds. About two minutes each.</string>
     <string name="keep_reading">Keep reading</string>
     <string name="try_it">Try it</string>
     <string name="topic_number">%1$02d · %2$s</string>
 
+    <string name="section_our_picks">Our picks</string>
     <string name="section_your_build">Your build</string>
     <string name="section_speakers">Speakers</string>
     <string name="section_power">Power</string>
@@ -19,6 +20,25 @@
     <string name="sq">SQ</string>
     <string name="both">Both</string>
     <string name="spl">SPL</string>
+
+    <!-- How we pick parts -->
+    <string name="pick_hook">Why some brands are here and others aren\'t, and the bias behind it.</string>
+    <string name="pick_lead">Every part in this app was picked on purpose. We list brands whose specs hold up and whose gear lasts, and we leave the rest out. That\'s a bias, and we\'d rather say so up front.</string>
+    <string name="pick_1_title">Honest ratings get a brand in</string>
+    <string name="pick_1_body">A brand makes the list when its RMS ratings match what the gear really does. Sundown, Skar, JL Audio, Kicker, Rockford Fosgate and Down4Sound are known for power numbers that hold up on a test bench. For head units, that\'s the big five: Pioneer, Kenwood, Alpine, Sony and JVC.</string>
+    <string name="pick_2_title">Peak-watt brands are left out</string>
+    <string name="pick_2_body">Some brands sell on giant peak numbers. A box that says 3,000 W can hold an amp that makes a few hundred watts of real power. We leave those brands out, however cheap they are, because the numbers make it too easy to buy the wrong part. BOSS and Rockville are two you won\'t find here.</string>
+    <string name="pick_3_title">OFC wire only</string>
+    <string name="pick_3_body">Every wire and wiring kit here is oxygen-free copper, or OFC. CCA, copper-clad aluminum, costs less but carries less current for its size. A 4 gauge CCA run acts more like 6 gauge copper, runs warmer and can starve your amp. Most wire here is sold by the foot, so you buy just the run you need.</string>
+    <string name="pick_4_title">No guessing, no paid spots</string>
+    <string name="pick_4_body">Parts come from the brands\' own stores and from dealers, and they have to be in stock. If a store doesn\'t list a spec we need, like a sub\'s RMS rating or a head unit\'s preouts, we leave the part out instead of guessing. Star ratings are shown the way each store has them. No brand or store pays to be listed, and the app earns nothing when you buy.</string>
+    <string name="pick_5_title">The bias, said plainly</string>
+    <string name="pick_5_body">This keeps the list smaller than a big store\'s, and a brand you like may be missing. Missing doesn\'t always mean bad: some good brands just don\'t publish the specs we need. Wherever you shop, the same checks work: real RMS numbers, a price that makes sense for that power, and OFC wire.</string>
+    <string-array name="pick_takeaway">
+        <item>Brands are picked for honest RMS ratings and gear that lasts.</item>
+        <item>Peak-watt brands and CCA wire are left out.</item>
+        <item>Parts with missing specs are skipped, not guessed, and no one pays to be listed.</item>
+    </string-array>
 
     <!-- SQ or SPL? -->
     <string name="sq_hook">Clean and accurate, or as loud as it gets, and what each one asks of your car.</string>
