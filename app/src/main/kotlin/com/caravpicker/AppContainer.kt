@@ -19,7 +19,8 @@ class AppContainer(context: Context) {
     val vehicleRepository: VehicleRepository = AssetVehicleRepository(context.assets)
 
     private companion object {
-        // Where the daily import job publishes the catalog. Left blank, the app keeps its bundled copy.
-        const val CATALOG_URL = ""
+        // Where the daily import job publishes the catalog. Left blank, the app would keep its bundled copy.
+        const val CATALOG_URL =
+            "https://raw.githubusercontent.com/thoma-sH/CarAVPicker/master/core/data/src/main/assets/catalog.json"
     }
 }
