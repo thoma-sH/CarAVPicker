@@ -14,6 +14,8 @@ import com.caravpicker.core.domain.SpeakerSize
 import com.caravpicker.core.domain.SpeakerSpecs
 import com.caravpicker.core.domain.SubwooferSpecs
 import com.caravpicker.core.domain.WireMaterial
+import com.caravpicker.core.domain.WireSpecs
+import com.caravpicker.core.domain.WireUse
 import com.caravpicker.core.domain.WiringKitSpecs
 import org.junit.Assert.assertEquals
 import org.junit.Test
@@ -77,6 +79,13 @@ class SpecSummaryTest {
     fun big3KitShowsGaugeAndCableLengths() {
         val kit = Big3KitSpecs(gauge = 0, material = WireMaterial.Ofc, powerCableFeet = 6, groundCableFeet = 8)
         assertEquals("1/0 AWG OFC · 6 ft power, 8 ft ground", kit.summary())
+    }
+
+    @Test
+    fun wireShowsGaugeCopperAndUse() {
+        assertEquals("2/0 AWG Tinned OFC · Power/ground", WireSpecs(gauge = -1, use = WireUse.PowerGround, tinned = true).summary())
+        assertEquals("12 AWG OFC · Speaker", WireSpecs(gauge = 12, use = WireUse.Speaker).summary())
+        assertEquals("4/0 AWG", WireSpecs(gauge = -3, use = WireUse.PowerGround).sizeLabel())
     }
 
     @Test

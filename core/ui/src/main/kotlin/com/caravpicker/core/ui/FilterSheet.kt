@@ -206,7 +206,7 @@ internal fun formatValue(value: Double, facet: RangeFacet): String {
     }.format(value)
     return when (facet.unit) {
         "$" -> "$$number"
-        "\"", "★" -> "$number${facet.unit}"
+        "", "\"", "★" -> "$number${facet.unit}"
         else -> "$number ${facet.unit}"
     }
 }

@@ -9,19 +9,30 @@ import androidx.compose.ui.text.TextStyle
 import java.text.NumberFormat
 import java.util.Locale
 
-fun formatPrice(priceCents: Int): String =
-    NumberFormat.getCurrencyInstance(Locale.US).format(priceCents / 100.0)
+// Making a NumberFormat is slow, and every row of a list shows a price, so one is made and reused.
+private val dollars = NumberFormat.getCurrencyInstance(Locale.US)
 
-/** A price in amber. [each] marks a speaker or tweeter priced per driver instead of per pair. */
+fun formatPrice(priceCents: Int): String = dollars.format(priceCents / 100.0)
+
+/**
+ * A price in amber. [each] marks a speaker or tweeter priced per driver instead of per pair, and
+ * [perFoot] marks wire sold by the foot.
+ */
 @Composable
 fun PriceText(
     priceCents: Int,
     modifier: Modifier = Modifier,
     style: TextStyle = MaterialTheme.typography.titleMedium,
     each: Boolean = false,
+    perFoot: Boolean = false,
 ) {
+    val text = when {
+        perFoot -> stringResource(R.string.price_per_foot, formatPrice(priceCents))
+        each -> stringResource(R.string.price_each, formatPrice(priceCents))
+        else -> formatPrice(priceCents)
+    }
     Text(
-        text = if (each) stringResource(R.string.price_each, formatPrice(priceCents)) else formatPrice(priceCents),
+        text = text,
         modifier = modifier,
         style = style.copy(fontFeatureSettings = "tnum"),
         color = MaterialTheme.colorScheme.primary,

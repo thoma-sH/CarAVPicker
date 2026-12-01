@@ -5,15 +5,25 @@
     <string name="category_tweeter">Tweeters</string>
     <string name="category_subwoofer">Subwoofers</string>
     <string name="category_amplifier">Amplifiers</string>
+    <string name="category_dsp">Signal processors</string>
+    <string name="category_line_output_converter">Line output converters</string>
     <string name="category_enclosure">Enclosures</string>
     <string name="category_wiring_kit">Amp wiring kits</string>
+    <string name="category_wire">Wire by the foot</string>
     <string name="category_electrical">Big 3 kits</string>
+    <string name="category_battery">Batteries</string>
+    <string name="category_alternator">Alternators</string>
+    <string name="category_fuse">Fuses &amp; holders</string>
+    <string name="category_distribution_block">Distribution blocks</string>
+    <string name="category_terminal">Terminals &amp; heat shrink</string>
     <string name="category_section_audio">Audio</string>
-    <string name="category_section_power">Power &amp; install</string>
+    <string name="category_section_power">Power</string>
+    <string name="category_section_install">Install</string>
 
     <string name="search_parts">Search by brand or model</string>
     <string name="clear_search">Clear search</string>
     <string name="price_each">%1$s each</string>
+    <string name="price_per_foot">%1$s / ft</string>
     <string name="no_matches">No parts match. Loosen a filter or clear the search.</string>
     <string name="sort_by">Sort: %1$s</string>
     <string name="sort_price_low">Price, low to high</string>
@@ -72,6 +82,8 @@
     <string name="facet_fit">Fit</string>
     <string name="facet_vehicle">Vehicle</string>
     <string name="facet_material">Material</string>
+    <string name="facet_use">Use</string>
+    <string name="facet_copper">Copper</string>
     <string name="facet_width">Outside width</string>
     <string name="facet_height">Outside height</string>
     <string name="facet_depth">Outside depth</string>
@@ -79,9 +91,30 @@
     <string name="facet_power_wire_length">Power wire length</string>
     <string name="facet_power_cable">Power cable</string>
     <string name="facet_ground_cable">Ground cable</string>
+    <string name="facet_tier">Tier</string>
+    <string name="facet_chemistry">Chemistry</string>
+    <string name="facet_amp_hours">Capacity</string>
+    <string name="facet_group_size">Group size</string>
+    <string name="facet_output">Output</string>
+    <string name="facet_make">Make</string>
+    <string name="facet_fuse_style">Fuse style</string>
+    <string name="facet_kind">Kind</string>
+    <string name="facet_amps">Rating</string>
+    <string name="facet_input_gauge">Input gauge</string>
+    <string name="facet_outputs">Outputs</string>
+    <string name="facet_output_gauge">Output gauge</string>
+    <string name="facet_fused">Fused</string>
+    <string name="facet_pack">Pack</string>
+    <string name="facet_dsp">DSP</string>
+    <string name="facet_inputs">Inputs</string>
+    <string name="facet_input_type">Input type</string>
+    <string name="facet_bluetooth">Bluetooth</string>
+    <string name="facet_max_input">Most power in per channel</string>
+    <string name="facet_remote_turn_on">Makes a remote turn-on</string>
 
     <string name="the_short_version">The short version</string>
 
+    <string name="topic_how_we_pick">How we pick parts</string>
     <string name="topic_soundstage">Where the music comes from</string>
     <string name="topic_power">Do you need an amp?</string>
     <string name="topic_sensitivity">How loud from one watt</string>

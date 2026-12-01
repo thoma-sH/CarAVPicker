@@ -21,6 +21,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.caravpicker.core.domain.Product
 import com.caravpicker.core.domain.pricedPerDriver
+import com.caravpicker.core.domain.soldByTheFoot
 
 @Composable
 fun SectionHeader(title: String, modifier: Modifier = Modifier) {
@@ -41,7 +42,7 @@ fun PartRow(product: Product, onClick: () -> Unit, modifier: Modifier = Modifier
             .padding(horizontal = 16.dp, vertical = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        PartImage(product, Modifier.size(56.dp))
+        PartImage(product, Modifier.size(56.dp), thumbnail = true)
         Spacer(Modifier.width(12.dp))
         Column(Modifier.weight(1f)) {
             Text(
@@ -60,7 +61,7 @@ fun PartRow(product: Product, onClick: () -> Unit, modifier: Modifier = Modifier
         }
         Spacer(Modifier.width(16.dp))
         Column(horizontalAlignment = Alignment.End) {
-            PriceText(product.priceCents, each = product.specs.pricedPerDriver)
+            PriceText(product.priceCents, each = product.specs.pricedPerDriver, perFoot = product.specs.soldByTheFoot)
             product.rating?.let { RatingText(it, Modifier.padding(top = 2.dp)) }
         }
     }
