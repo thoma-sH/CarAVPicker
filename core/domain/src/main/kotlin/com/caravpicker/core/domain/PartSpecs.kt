@@ -105,6 +105,8 @@ data class AmplifierSpecs(
     val ampClass: AmpClass?,
     val ratings: List<PowerRating>,
     val fuseAmps: Int? = null,
+    /** True when the amp has a DSP built in, so it needs no separate one. */
+    val dsp: Boolean = false,
 ) : PartSpecs {
     override val category get() = PartCategory.Amplifier
 
@@ -118,6 +120,39 @@ data class AmplifierSpecs(
 data class PowerRating(val ohms: Double, val rmsWatts: Int)
 
 enum class AmpClass { AB, D }
+
+/**
+ * A digital signal processor sits between the radio and the amps. It splits the signal into
+ * [outputs] channels and sets the crossover, EQ and time delay of each one.
+ */
+@Serializable
+@SerialName("dsp")
+data class DspSpecs(
+    val inputs: Int,
+    val outputs: Int,
+    /** True when it takes a factory radio's speaker wires, so it needs no line output converter. */
+    val speakerLevelInputs: Boolean,
+    val bluetooth: Boolean = false,
+) : PartSpecs {
+    override val category get() = PartCategory.Dsp
+}
+
+/**
+ * A line output converter (LOC) turns a factory radio's speaker wires into the RCA signal an
+ * amp takes. An active one needs 12 V power and can do more, like bring back rolled-off bass.
+ */
+@Serializable
+@SerialName("lineOutputConverter")
+data class LineOutputConverterSpecs(
+    val channels: Int,
+    val active: Boolean,
+    /** The most speaker power per channel it takes, when the maker gives it. */
+    val maxInputWatts: Int? = null,
+    /** True when it makes the amp's remote turn-on signal, which a factory radio doesn't have. */
+    val remoteTurnOn: Boolean = false,
+) : PartSpecs {
+    override val category get() = PartCategory.LineOutputConverter
+}
 
 @Serializable
 @SerialName("enclosure")
@@ -184,8 +219,119 @@ data class Big3KitSpecs(
     override val category get() = PartCategory.Electrical
 }
 
+/**
+ * Wire sold by the foot: the price is for one foot, and a build counts it in feet. Every wire in
+ * the catalog is OFC, so only whether the copper is tinned is kept.
+ */
+@Serializable
+@SerialName("wire")
+data class WireSpecs(
+    /** AWG. 0 means 1/0, -1 means 2/0 and -3 means 4/0, so a smaller number is always thicker. */
+    val gauge: Int,
+    val use: WireUse,
+    /** Tinned copper holds up better against corrosion. */
+    val tinned: Boolean = false,
+) : PartSpecs {
+    override val category get() = PartCategory.Wire
+}
+
+enum class WireUse { PowerGround, Speaker, Remote }
+
+/** CCA is aluminum with a thin copper coat. The importer reads it only to leave it out. */
 @Serializable
 enum class WireMaterial {
     @SerialName("OFC") Ofc,
     @SerialName("CCA") Cca,
 }
+
+val PartSpecs.soldByTheFoot: Boolean get() = this is WireSpecs
+
+@Serializable
+@SerialName("battery")
+data class BatterySpecs(
+    val chemistry: BatteryChemistry,
+    val ampHours: Int,
+    /** BCI group size, like "31" or "D34", when the maker gives one. */
+    val groupSize: String? = null,
+) : PartSpecs {
+    override val category get() = PartCategory.Battery
+}
+
+@Serializable
+enum class BatteryChemistry {
+    @SerialName("AGM") Agm,
+    Lithium,
+    @SerialName("Sodium-ion") SodiumIon,
+}
+
+/**
+ * High-output alternators are made per vehicle, so one part number is listed for many of them.
+ * The catalog keeps the part number once, with every vehicle in [fits].
+ */
+@Serializable
+@SerialName("alternator")
+data class AlternatorSpecs(
+    /** Rated output once the engine is above idle. */
+    val amps: Int,
+    val fits: List<VehicleFit>,
+) : PartSpecs {
+    override val category get() = PartCategory.Alternator
+}
+
+/** A vehicle an alternator is listed for. [detail] keeps the years or engine when the store gives them. */
+@Serializable
+data class VehicleFit(val make: String, val model: String, val detail: String = "")
+
+/** A fuse, or a holder or block that takes fuses. */
+@Serializable
+@SerialName("fuse")
+data class FuseSpecs(
+    val kind: FuseKind,
+    val style: FuseStyle,
+    /** The fuse's rating. Holders are sold without a fuse in them, so they have none. */
+    val amps: Int? = null,
+    /** Fuses in the pack, or how many fuses a holder takes. */
+    val count: Int = 1,
+) : PartSpecs {
+    override val category get() = PartCategory.Fuse
+}
+
+enum class FuseKind { Fuse, Holder }
+
+@Serializable
+enum class FuseStyle {
+    @SerialName("ANL") Anl,
+    @SerialName("Mini ANL") MiniAnl,
+    @SerialName("MANL") Manl,
+    @SerialName("AGU") Agu,
+}
+
+/** Splits one big power or ground wire into several smaller ones, one per amp. */
+@Serializable
+@SerialName("distributionBlock")
+data class DistributionBlockSpecs(
+    /** AWG of the input. 0 means 1/0. */
+    val inputGauge: Int,
+    val outputs: Int,
+    /** AWG of the biggest output. */
+    val outputGauge: Int,
+    /** True when each output has its own fuse. */
+    val fused: Boolean,
+) : PartSpecs {
+    override val category get() = PartCategory.DistributionBlock
+}
+
+/** Ring terminals, ferrules, battery terminals and heat shrink: the small parts that finish each wire. */
+@Serializable
+@SerialName("terminal")
+data class TerminalSpecs(
+    val kind: TerminalKind,
+    /** AWG of the wire it takes, when it's made for one gauge. */
+    val gauge: Int? = null,
+    /** Pieces in the pack. */
+    val count: Int = 1,
+) : PartSpecs {
+    override val category get() = PartCategory.Terminal
+}
+
+enum class TerminalKind { RingTerminal, Ferrule, BatteryTerminal, HeatShrink }

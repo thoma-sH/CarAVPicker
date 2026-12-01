@@ -1,5 +1,6 @@
 package com.caravpicker.core.domain
 
+import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 @Serializable
@@ -27,6 +28,8 @@ data class Product(
     val cartOptions: Map<String, String> = emptyMap(),
     /** Other stores that sell the same part. The fields above are the cheapest store's. */
     val offers: List<Offer> = emptyList(),
+    /** Where the part sits from budget to competition. Set by hand in the importer's tiers file. */
+    val tier: Tier? = null,
 ) {
     val category: PartCategory get() = specs.category
     val name: String get() = "$brand $model"
@@ -56,6 +59,20 @@ data class Product(
 
 @Serializable
 data class StoreRating(val stars: Double, val count: Int)
+
+/**
+ * Sound quality (SQ) parts aim for clean, accurate sound; SPL parts aim for loud bass. The
+ * budget and mid-level tiers have both, the top tier is high-end SQ or competition SPL.
+ */
+@Serializable
+enum class Tier {
+    @SerialName("Budget SQ") BudgetSq,
+    @SerialName("Budget SPL") BudgetSpl,
+    @SerialName("Mid-level SQ") MidSq,
+    @SerialName("Mid-level SPL") MidSpl,
+    @SerialName("High-end SQ") HighEndSq,
+    @SerialName("Competition SPL") CompetitionSpl,
+}
 
 /** Another store's listing of a part: its page, price, reviews and cart id. */
 @Serializable
