@@ -1,0 +1,38 @@
+# Reruns the importer every day and commits the new catalog. The app downloads that file
+# (see CatalogUpdater), so prices, stock and ratings stay current without a new app version.
+name: Update catalog
+
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 25
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Read the stores
+        run: bash ./gradlew :tools:importer:run
+      - name: Check the new catalog
+        run: bash ./gradlew :core:data:testDebugUnitTest --tests "*CatalogFileTest"
+      - name: Commit it
+        run: |
+          if git diff --quiet core/data/src/main/assets/catalog.json; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "catalog-bot"
+          git config user.email "catalog-bot@users.noreply.github.com"
+          git add core/data/src/main/assets/catalog.json
+          git commit -m "Refresh the catalog"
+          git push
