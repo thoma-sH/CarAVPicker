@@ -12,6 +12,7 @@ import com.caravpicker.tools.importer.sources.AudioControlSource
 import com.caravpicker.tools.importer.sources.BassheadSupplySource
 import com.caravpicker.tools.importer.sources.CtSoundsSource
 import com.caravpicker.tools.importer.sources.DcPowerSource
+import com.caravpicker.tools.importer.sources.DealerAmpSource
 import com.caravpicker.tools.importer.sources.Down4SoundSignalSource
 import com.caravpicker.tools.importer.sources.Down4SoundSource
 import com.caravpicker.tools.importer.sources.Ds18Source
@@ -103,7 +104,7 @@ fun main(args: Array<String>) {
         SignalSource("Scosche", "https://www.scosche.com", brand = "Scosche", modelIn = ModelIn.Sku),
         SignalSource("Massive Audio", "https://www.massiveaudio.com", brand = "Massive Audio"),
         SignalSource("CT Sounds", "https://www.ctsounds.com", brand = "CT Sounds"),
-        SignalSource("Car Toys", "https://www.cartoys.com"),
+        SignalSource("Car Toys", "https://www.cartoys.com"), DealerAmpSource(),
         SignalSource("Pro Audio Center", "https://proaudiocenter.com"), TitleDealerSource(), Down4SoundSignalSource(),
     )
     // With names on the command line, only those stores are read, and the parts go to a file in

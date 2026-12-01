@@ -127,5 +127,11 @@
   {"brand": "NVX", "category": "Amplifier", "model": "^NDA", "tier": "Budget SPL"},
   {"brand": "NVX", "category": "Amplifier", "model": "^VAD", "tier": "Mid-level SPL"},
   {"brand": "NVX", "category": "Amplifier", "model": "^XQA", "tier": "Mid-level SQ"},
-  {"brand": "NVX", "category": "Amplifier", "model": "^XCA", "tier": "Competition SPL"}
+  {"brand": "NVX", "category": "Amplifier", "model": "^XCA", "tier": "Competition SPL"},
+  {"brand": "JL Audio", "category": "Amplifier", "model": "^JX", "tier": "Budget SQ"},
+  {"brand": "JL Audio", "category": "Amplifier", "model": "^XD", "tier": "Mid-level SQ"},
+  {"brand": "JL Audio", "category": "Amplifier", "model": "^HD", "tier": "High-end SQ"},
+  {"brand": "Rockford Fosgate", "category": "Amplifier", "model": "^R[0-9]", "tier": "Budget SQ"},
+  {"brand": "Audison", "category": "Amplifier", "model": "^SR", "tier": "Mid-level SQ"},
+  {"brand": "Audison", "category": "Amplifier", "model": ".", "tier": "High-end SQ"}
 ]
