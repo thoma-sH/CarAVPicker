@@ -379,7 +379,9 @@ private fun StoreOrderBlock(
         val checkoutUrl = order.checkoutUrl
         val note = when {
             checkoutUrl != null -> pluralStringResource(R.plurals.build_checkout_note, order.lines.size, order.lines.size, store.displayName)
-            store.hasCartLinks -> stringResource(R.string.build_one_per_link, store.displayName)
+            // Some stores have cart links, but not for parts that need a choice like a color first.
+            order.lines.any { store.addToCartUrl(it.product, it.quantity) != null } ->
+                stringResource(R.string.build_one_per_link, store.displayName)
             else -> stringResource(R.string.build_page_only, store.displayName)
         }
         Text(

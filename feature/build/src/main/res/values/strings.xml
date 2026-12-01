@@ -38,7 +38,7 @@
     </plurals>
     <string name="build_check_out_at">Check out at %1$s</string>
     <string name="build_one_per_link">%1$s adds one part per link. Each link opens the cart with that part in it.</string>
-    <string name="build_page_only">%1$s only fills its cart on its own site, so these open each part\'s page. Add it to the cart there.</string>
+    <string name="build_page_only">These open the page for each part at %1$s. Add it to the cart there.</string>
     <string name="build_add_to_cart">Add to cart</string>
     <string name="build_open_page">Open page</string>
 
