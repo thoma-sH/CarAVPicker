@@ -35,4 +35,6 @@ jobs:
           git config user.email "catalog-bot@users.noreply.github.com"
           git add core/data/src/main/assets/catalog.json
           git commit -m "Refresh the catalog"
+          # Someone may have pushed while the stores were being read.
+          git pull --rebase
           git push
