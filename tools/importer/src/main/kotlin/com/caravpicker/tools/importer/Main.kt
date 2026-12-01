@@ -122,12 +122,24 @@ fun main(args: Array<String>) {
         }
     }
 
-    val listings = (results.flatMap { it.products } + curated.products.map(::withCartIdFromUrl))
+    // A store that refused this run keeps the parts it had in the last catalog, at their last
+    // prices, so one bad day doesn't empty its shelf. The next run reads them fresh again.
+    val last = lastCatalog()
+    val keptFromLast = if (tryOut || last == null) {
+        emptyList()
+    } else {
+        last.products.filter { URI(it.sourceUrl).host in http.refusedHosts }
+    }
+    for (host in http.refusedHosts) {
+        println("$host refused this run: ${keptFromLast.count { URI(it.sourceUrl).host == host }} parts kept from the last catalog")
+    }
+
+    val listings = (results.flatMap { it.products } + keptFromLast + curated.products.map(::withCartIdFromUrl))
         .map { part -> curated.renamedIds[part.id]?.let { part.copy(id = it) } ?: part }
     val cars = listedCars()
     val rejected = listings.mapNotNull { part -> (problemWith(part) ?: carProblem(part, cars))?.let { part to it } }.toMap()
     val keep = curated.keepIds + curated.products.map { it.id }
-    val lastRatings = lastRatings()
+    val lastRatings = lastRatings(last)
     // Stores whose review pages stayed busy. Their other parts don't ask again.
     val busyHosts = mutableSetOf<String>()
     // Only parts that made the catalog get their review page read, which keeps the run short.
@@ -220,16 +232,21 @@ private fun withJudgeMeRating(part: Product, http: Http, lastRatings: Map<String
     return part.copy(rating = judgeMeRating(page))
 }
 
-/** Each part's store rating in the catalog this run replaces, by part id. */
-private fun lastRatings(): Map<String, StoreRating> {
-    val ratings = mutableMapOf<String, StoreRating>()
-    if (!CATALOG_FILE.exists()) return ratings
-    val last = try {
+/** The catalog this run replaces, or null when there isn't one or it can't be read. */
+private fun lastCatalog(): Catalog? {
+    if (!CATALOG_FILE.exists()) return null
+    return try {
         storeJson.decodeFromString<Catalog>(CATALOG_FILE.readText())
     } catch (e: SerializationException) {
-        println("The last catalog couldn't be read, so no ratings carry over: ${e.message}")
-        return ratings
+        println("The last catalog couldn't be read, so nothing carries over from it: ${e.message}")
+        null
     }
+}
+
+/** Each part's store rating in the last catalog, by part id. */
+private fun lastRatings(last: Catalog?): Map<String, StoreRating> {
+    val ratings = mutableMapOf<String, StoreRating>()
+    if (last == null) return ratings
     for (part in last.products) {
         part.rating?.let { ratings[part.id] = it }
     }

@@ -25,6 +25,9 @@ class Http(cacheRoot: File) {
     /** Stores that refused HTTP/1.1; they get HTTP/2 from then on. */
     private val http2Hosts = mutableSetOf<String>()
 
+    /** Stores that turned a request down this run with an error like 403, even after the retries. */
+    val refusedHosts = mutableSetOf<String>()
+
     /** Pages fetched from the network this run; cached pages don't count. */
     var requestCount = 0
         private set
@@ -63,7 +66,10 @@ class Http(cacheRoot: File) {
         when (response.statusCode()) {
             200 -> Unit
             404, 410 -> skip("page is gone (HTTP ${response.statusCode()})")
-            else -> error("HTTP ${response.statusCode()} from $url")
+            else -> {
+                refusedHosts.add(host)
+                error("HTTP ${response.statusCode()} from $url")
+            }
         }
         return response.body().also { cached.writeText(it) }
     }
@@ -99,6 +105,6 @@ class Http(cacheRoot: File) {
         const val RETRY_PAUSE_MILLIS = 5_000L
         const val BUSY_PAUSE_SECONDS = 60L
         const val BUSY_TRIES = 6
-        const val USER_AGENT = "CarAVPickerImporter/1.0 (student project; refreshes a parts list about once a month)"
+        const val USER_AGENT = "CarAVPickerImporter/1.0 (student project; refreshes a parts list once a day)"
     }
 }
