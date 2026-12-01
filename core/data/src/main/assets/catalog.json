@@ -20757,6 +20757,84 @@
             "tier": "Budget SPL"
         },
         {
+            "id": "audison-forza-af-m4d",
+            "brand": "Audison",
+            "model": "Forza AF M4D",
+            "priceCents": 99999,
+            "sourceUrl": "https://www.cartoys.com/products/audison-af-m4d-4-channel-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/audison-forza-af-m4d-4-channel-class-d-amplifier-1040w-rms-2623544.jpg?v=1796066166&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 4,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 160
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 260
+                    }
+                ],
+                "fuseAmps": 60
+            },
+            "cartId": "68452084711745",
+            "tier": "High-end SQ"
+        },
+        {
+            "id": "audison-sr-4-500-2",
+            "brand": "Audison",
+            "model": "SR 4.500.2",
+            "priceCents": 49999,
+            "sourceUrl": "https://www.cartoys.com/products/audison-sr-4-500-2-4-channel-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/audison-sr-45002-4-channel-class-d-amplifier-880w-total-2039311.jpg?v=1796066174&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 4,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 130
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 220
+                    }
+                ],
+                "fuseAmps": 50
+            },
+            "cartId": "68452078944577",
+            "tier": "Mid-level SQ"
+        },
+        {
+            "id": "audison-voce-av-due",
+            "brand": "Audison",
+            "model": "Voce AV due",
+            "priceCents": 189999,
+            "sourceUrl": "https://www.cartoys.com/products/audison-av-due-2-channel-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/audison-voce-av-due-2-channel-class-ab-amplifier-450w-x-2-rms-6629217.png?v=1796066119&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 2,
+                "ampClass": "AB",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 260
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 450
+                    }
+                ],
+                "fuseAmps": 60
+            },
+            "cartId": "68452087923009",
+            "tier": "High-end SQ"
+        },
+        {
             "id": "ctsounds-atv2-125-4d",
             "brand": "CT Sounds",
             "model": "ATv2-125.4d",
@@ -22593,6 +22671,237 @@
             "tier": "Mid-level SPL"
         },
         {
+            "id": "jl-audio-hd1200-1",
+            "brand": "JL Audio",
+            "model": "HD1200/1",
+            "priceCents": 149999,
+            "sourceUrl": "https://www.cartoys.com/products/jl-audio-98250",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/jl-audio-hd12001-monoblock-class-d-wide-range-amplifier-351744.jpg?v=1724535654&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 1200
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 1200
+                    }
+                ]
+            },
+            "cartId": "51017702375745",
+            "tier": "High-end SQ"
+        },
+        {
+            "id": "jl-audio-hd600-4",
+            "brand": "JL Audio",
+            "model": "HD600/4",
+            "priceCents": 109999,
+            "sourceUrl": "https://www.cartoys.com/products/jl-audio-98221",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/jl-audio-hd6004-4-channel-full-range-class-d-amplifier-611321.jpg?v=1724535657&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 4,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 150
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 150
+                    }
+                ]
+            },
+            "cartId": "45048956289345",
+            "tier": "High-end SQ"
+        },
+        {
+            "id": "jl-audio-hd750-1",
+            "brand": "JL Audio",
+            "model": "HD750/1",
+            "priceCents": 99999,
+            "sourceUrl": "https://www.cartoys.com/products/jl-audio-98220",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/jl-audio-hd7501-monoblock-class-d-amplifier-562424.jpg?v=1724535653&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 750
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 750
+                    }
+                ]
+            },
+            "cartId": "45048958157121",
+            "tier": "High-end SQ"
+        },
+        {
+            "id": "jl-audio-jd1000-1",
+            "brand": "JL Audio",
+            "model": "JD1000/1",
+            "priceCents": 39999,
+            "sourceUrl": "https://www.cartoys.com/products/jl-audio-jd1000-1-mono-subwoofer-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/jl-audio-jd10001-mono-subwoofer-amplifier-1000w-rms-x-1-at-2-ohms-2206574.jpg?v=1796066297&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 600
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 1000
+                    }
+                ],
+                "fuseAmps": 80
+            },
+            "cartId": "68452065083713",
+            "tier": "Mid-level SQ"
+        },
+        {
+            "id": "jl-audio-jd400-4",
+            "brand": "JL Audio",
+            "model": "JD400/4",
+            "priceCents": 27999,
+            "sourceUrl": "https://www.cartoys.com/products/jl-audio-jd400-4",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/jl-audio-jd4004-400-watt-4-channel-full-range-class-d-amplifier-379907.jpg?v=1724535653&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 4,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 75
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 100
+                    }
+                ]
+            },
+            "cartId": "51017691169089",
+            "tier": "Mid-level SQ"
+        },
+        {
+            "id": "jl-audio-jd500-1",
+            "brand": "JL Audio",
+            "model": "JD500/1",
+            "priceCents": 27999,
+            "sourceUrl": "https://www.cartoys.com/products/jl-audio-jd-500-1",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/jl-audio-jd5001-monoblock-class-d-subwoofer-500-watt-amplifier-936142.jpg?v=1738091329&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 250
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 500
+                    }
+                ]
+            },
+            "cartId": "51017688449345",
+            "tier": "Mid-level SQ"
+        },
+        {
+            "id": "jl-audio-jx500-1d",
+            "brand": "JL Audio",
+            "model": "JX500/1D",
+            "priceCents": 22999,
+            "sourceUrl": "https://www.cartoys.com/products/jl-audio-99400",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/products/jl-audio-jx5001d-monoblock-class-d-subwoofer-amplifier-500-watts-5740035.jpg?v=1796069469&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 300
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 500
+                    }
+                ]
+            },
+            "cartId": "51017688252737",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "jl-audio-rd1000-1",
+            "brand": "JL Audio",
+            "model": "RD1000/1",
+            "priceCents": 55999,
+            "sourceUrl": "https://www.cartoys.com/products/jl-audio-rd1000-1-mono-subwoofer-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/jl-audio-rd10001-mono-subwoofer-amplifier-1000w-x-1-rms-at-2-ohms-5610000.jpg?v=1796066350&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 600
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 1000
+                    }
+                ]
+            },
+            "cartId": "68452059906369",
+            "tier": "Mid-level SQ"
+        },
+        {
+            "id": "jl-audio-rd1500-1",
+            "brand": "JL Audio",
+            "model": "RD1500/1",
+            "priceCents": 69999,
+            "sourceUrl": "https://www.cartoys.com/products/jl-audio-98643",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/products/jl-audio-rd15001-monoblock-class-d-subwoofer-amplifier-1500-w-2834591.jpg?v=1796069469&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 750
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 1500
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 1500
+                    }
+                ],
+                "fuseAmps": 150
+            },
+            "cartId": "51017660498241",
+            "tier": "Mid-level SQ"
+        },
+        {
             "id": "jl-audio-rd400-4",
             "brand": "JL Audio",
             "model": "RD400/4",
@@ -22620,15 +22929,73 @@
                 "count": 5
             },
             "cartId": "45871",
+            "offers": [
+                {
+                    "sourceUrl": "https://www.cartoys.com/products/jl-audio-rd400-4-4-channel-amplifier",
+                    "priceCents": 35999,
+                    "cartId": "68452060430657"
+                }
+            ],
             "tier": "Mid-level SQ"
+        },
+        {
+            "id": "jl-audio-rd500-1",
+            "brand": "JL Audio",
+            "model": "RD500/1",
+            "priceCents": 39999,
+            "sourceUrl": "https://www.cartoys.com/products/jl-audio-rd500-1-mono-subwoofer-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/jl-audio-rd5001-mono-subwoofer-amplifier-500w-rms-x-1-1184563.jpg?v=1796066350&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 250
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 500
+                    }
+                ]
+            },
+            "cartId": "68452060135745",
+            "tier": "Mid-level SQ"
+        },
+        {
+            "id": "jl-audio-vx1000-1i",
+            "brand": "JL Audio",
+            "model": "VX1000/1i",
+            "priceCents": 139999,
+            "sourceUrl": "https://www.cartoys.com/products/jl-audio-vx1000-1i",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/jl-audio-vx10001i-monoblock-amplifier-with-integrated-dsp-369820.jpg?v=1724535710&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 600
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 1000
+                    }
+                ],
+                "dsp": true
+            },
+            "cartId": "51006461313345",
+            "tier": "High-end SQ"
         },
         {
             "id": "jl-audio-vx400-4i",
             "brand": "JL Audio",
             "model": "VX400/4i",
-            "priceCents": 124999,
-            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_51075_JL_Audio_VX4004i.aspx",
-            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/VX4004i_1.jpg",
+            "priceCents": 119999,
+            "sourceUrl": "https://www.cartoys.com/products/jl-audio-98636",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/jl-audio-vx4004i-4-channel-class-d-amplifier-with-integrated-dsp-697694.jpg?v=1724535708&width=600",
             "specs": {
                 "type": "amplifier",
                 "channels": 4,
@@ -22643,14 +23010,98 @@
                         "rmsWatts": 100
                     }
                 ],
-                "fuseAmps": 40
+                "dsp": true
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 2
-            },
-            "cartId": "51075",
+            "cartId": "51006461215041",
+            "offers": [
+                {
+                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_51075_JL_Audio_VX4004i.aspx",
+                    "priceCents": 124999,
+                    "rating": {
+                        "stars": 5.0,
+                        "count": 2
+                    },
+                    "cartId": "51075"
+                }
+            ],
             "tier": "High-end SQ"
+        },
+        {
+            "id": "jl-audio-vx600-1i",
+            "brand": "JL Audio",
+            "model": "VX600/1i",
+            "priceCents": 99999,
+            "sourceUrl": "https://www.cartoys.com/products/jl-audio-98638",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/jl-audio-vx6001i-monoblock-class-d-amplifier-with-integrated-dsp-622667.jpg?v=1724535708&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 400
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 600
+                    }
+                ],
+                "dsp": true
+            },
+            "cartId": "45049572491585",
+            "tier": "High-end SQ"
+        },
+        {
+            "id": "jl-audio-vx600-6i",
+            "brand": "JL Audio",
+            "model": "VX600/6i",
+            "priceCents": 149999,
+            "sourceUrl": "https://www.cartoys.com/products/jl-audio-98639",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/jl-audio-vx6006i-6-channel-reference-grade-amplifier-with-integrated-dsp-354650.jpg?v=1724535705&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 6,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 75
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 100
+                    }
+                ],
+                "dsp": true
+            },
+            "cartId": "51006461247809",
+            "tier": "High-end SQ"
+        },
+        {
+            "id": "jl-audio-xd600-1v2",
+            "brand": "JL Audio",
+            "model": "XD600/1v2",
+            "priceCents": 62999,
+            "sourceUrl": "https://www.cartoys.com/products/jl-audio-98604",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/jl-audio-xd6001v2-monoblock-class-d-subwoofer-amplifier-576427.jpg?v=1724535708&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 400
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 600
+                    }
+                ]
+            },
+            "cartId": "51006460494145",
+            "tier": "Mid-level SQ"
         },
         {
             "id": "jl-audio-xdm200-2",
@@ -23505,6 +23956,92 @@
             "tier": "Budget SQ"
         },
         {
+            "id": "rockford-fosgate-p1000x1bd",
+            "brand": "Rockford Fosgate",
+            "model": "P1000X1bd",
+            "priceCents": 54999,
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-p1000x1bd-mono-subwoofer-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-punch-p1000x1bd-mono-subwoofer-amplifier-1000w-rms-6098372.png?v=1796066112&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": null,
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 300
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 500
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 1000
+                    }
+                ],
+                "fuseAmps": 140
+            },
+            "cartId": "68452098146625",
+            "tier": "Mid-level SQ"
+        },
+        {
+            "id": "rockford-fosgate-p500x1bd",
+            "brand": "Rockford Fosgate",
+            "model": "P500X1bd",
+            "priceCents": 42999,
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-p500x1bd-mono-subwoofer-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-punch-p500x1bd-mono-subwoofer-amplifier-500w-rms-5064957.png?v=1796066112&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": null,
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 150
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 300
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 500
+                    }
+                ],
+                "fuseAmps": 80
+            },
+            "cartId": "68452097818945",
+            "tier": "Mid-level SQ"
+        },
+        {
+            "id": "rockford-fosgate-p600x4",
+            "brand": "Rockford Fosgate",
+            "model": "P600X4",
+            "priceCents": 50999,
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-p600x4-4-channel-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-punch-p600x4-4-channel-amplifier-600w-rms-2059271.png?v=1796066112&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 4,
+                "ampClass": "AB",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 75
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 150
+                    }
+                ],
+                "fuseAmps": 100
+            },
+            "cartId": "68452098310465",
+            "tier": "Mid-level SQ"
+        },
+        {
             "id": "rockford-fosgate-pbr300x1",
             "brand": "Rockford Fosgate",
             "model": "PBR300X1",
@@ -23565,6 +24102,36 @@
             "tier": "Budget SQ"
         },
         {
+            "id": "rockford-fosgate-r2-1200x1",
+            "brand": "Rockford Fosgate",
+            "model": "R2-1200X1",
+            "priceCents": 44999,
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-r2-1200x1-mono-subwoofer-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-prime-r2-1200x1-mono-subwoofer-amplifier-1200w-rms-9068741.png?v=1796066112&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 400
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 800
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 1200
+                    }
+                ],
+                "fuseAmps": 200
+            },
+            "cartId": "68452097360193",
+            "tier": "Budget SQ"
+        },
+        {
             "id": "rockford-fosgate-r2-200x2",
             "brand": "Rockford Fosgate",
             "model": "R2-200X2",
@@ -23595,6 +24162,252 @@
             "tier": "Budget SQ"
         },
         {
+            "id": "rockford-fosgate-r2-250x1",
+            "brand": "Rockford Fosgate",
+            "model": "R2-250X1",
+            "priceCents": 24999,
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-r2-250x1-mono-subwoofer-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-prime-r2-250x1-mono-subwoofer-amplifier-250w-rms-1195444.png?v=1796066112&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 150
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 250
+                    }
+                ],
+                "fuseAmps": 50
+            },
+            "cartId": "68452097655105",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "rockford-fosgate-r2-300x4",
+            "brand": "Rockford Fosgate",
+            "model": "R2-300X4",
+            "priceCents": 30999,
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-r2-300x4-4-channel-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-prime-r2-300x4-4-channel-amplifier-300w-rms-4174572.png?v=1796066111&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 4,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 50
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 75
+                    }
+                ],
+                "fuseAmps": 60
+            },
+            "cartId": "68452096901441",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "rockford-fosgate-r2-500x1",
+            "brand": "Rockford Fosgate",
+            "model": "R2-500X1",
+            "priceCents": 30999,
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-r2-500x1-mono-subwoofer-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-prime-r2-500x1-mono-subwoofer-amplifier-500w-rms-4033224.png?v=1796066113&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 300
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 500
+                    }
+                ],
+                "fuseAmps": 80
+            },
+            "cartId": "68452096770369",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "rockford-fosgate-r2-500x4",
+            "brand": "Rockford Fosgate",
+            "model": "R2-500X4",
+            "priceCents": 35999,
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-r2-500x4-4-channel-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-prime-r2-500x4-4-channel-amplifier-500w-rms-4856058.png?v=1796066110&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 4,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 75
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 125
+                    }
+                ],
+                "fuseAmps": 80
+            },
+            "cartId": "68452097491265",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "rockford-fosgate-r2-750x1",
+            "brand": "Rockford Fosgate",
+            "model": "R2-750X1",
+            "priceCents": 37999,
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-r2-750x1-mono-subwoofer-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-prime-r2-750x1-mono-subwoofer-amplifier-750w-rms-6313987.png?v=1796066113&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 250
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 500
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 750
+                    }
+                ],
+                "fuseAmps": 120
+            },
+            "cartId": "68452097163585",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "rockford-fosgate-r300x4",
+            "brand": "Rockford Fosgate",
+            "model": "R300X4",
+            "priceCents": 19799,
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-r300x4-4-channel-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-prime-r300x4-4-channel-amplifier-300w-rms-6149291.png?v=1796066114&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 4,
+                "ampClass": "AB",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 50
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 75
+                    }
+                ],
+                "fuseAmps": 50
+            },
+            "cartId": "68452096639297",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "rockford-fosgate-t1000-1bdcp",
+            "brand": "Rockford Fosgate",
+            "model": "T1000-1bdCP",
+            "priceCents": 65999,
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-t1000-1bdcp-mono-subwoofer-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-power-t1000-1bdcp-mono-subwoofer-amplifier-1000w-rms-9400411.png?v=1796066115&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": null,
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 700
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 1000
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 1000
+                    }
+                ],
+                "fuseAmps": 150
+            },
+            "cartId": "68452092674369",
+            "tier": "High-end SQ"
+        },
+        {
+            "id": "rockford-fosgate-t1000-4ad",
+            "brand": "Rockford Fosgate",
+            "model": "T1000-4ad",
+            "priceCents": 109999,
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-t1000-4ad-4-channel-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-power-t1000-4ad-4-channel-amplifier-1000w-rms-3332235.png?v=1796066113&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 4,
+                "ampClass": null,
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 250
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 250
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 250
+                    }
+                ],
+                "fuseAmps": 150
+            },
+            "cartId": "68452093428033",
+            "tier": "High-end SQ"
+        },
+        {
+            "id": "rockford-fosgate-t400x4ad",
+            "brand": "Rockford Fosgate",
+            "model": "T400X4ad",
+            "priceCents": 56999,
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-t400x4ad-4-channel-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-power-t400x4ad-4-channel-amplifier-400w-rms-6780734.png?v=1796066115&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 4,
+                "ampClass": null,
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 100
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 100
+                    }
+                ],
+                "fuseAmps": 60
+            },
+            "cartId": "68452092805441",
+            "tier": "High-end SQ"
+        },
+        {
             "id": "rockford-fosgate-t500-1bdcp",
             "brand": "Rockford Fosgate",
             "model": "T500-1BDCP",
@@ -23622,6 +24435,69 @@
                 "count": 1
             },
             "cartId": "25824",
+            "offers": [
+                {
+                    "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-t500-1bdcp-mono-subwoofer-amplifier",
+                    "priceCents": 54999,
+                    "cartId": "68452092510529"
+                }
+            ],
+            "tier": "High-end SQ"
+        },
+        {
+            "id": "rockford-fosgate-t600-4",
+            "brand": "Rockford Fosgate",
+            "model": "T600-4",
+            "priceCents": 65999,
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-t600-4-4-channel-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-power-t600-4-4-channel-amplifier-600w-rms-1520608.png?v=1796066114&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 4,
+                "ampClass": "AB",
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 100
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 150
+                    }
+                ],
+                "fuseAmps": 80
+            },
+            "cartId": "68452093002049",
+            "tier": "High-end SQ"
+        },
+        {
+            "id": "rockford-fosgate-t750x1bd",
+            "brand": "Rockford Fosgate",
+            "model": "T750X1bd",
+            "priceCents": 54999,
+            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-t750x1bd-mono-subwoofer-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-power-t750x1bd-mono-subwoofer-amplifier-750w-rms-6739449.png?v=1796066115&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": null,
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 500
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 750
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 750
+                    }
+                ],
+                "fuseAmps": 100
+            },
+            "cartId": "68452093296961",
             "tier": "High-end SQ"
         },
         {
