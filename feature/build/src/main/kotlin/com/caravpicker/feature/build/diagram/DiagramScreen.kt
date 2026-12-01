@@ -215,7 +215,20 @@ private fun AmpBranch(line: BuildLine, parts: BuildParts) {
         title = quantityName(line),
         detail = listOfNotNull(amp.channelLabel(), classText).joinToString(" · "),
     )
-    if (amp.channels == 1) {
+    // A five-channel amp drives both, so its speakers are listed first and its subs after.
+    if (amp.channels > 1) {
+        val speaker = parts.speakers.firstOrNull()?.product?.specs as? SpeakerSpecs
+        val perChannel = speaker?.let { amp.rmsAt(it.ohms) }
+        FlowLink(
+            if (speaker != null && perChannel != null) {
+                stringResource(R.string.flow_per_channel, perChannel, amp.speakerChannels, speaker.ohms.ohmsLabel())
+            } else {
+                null
+            },
+        )
+        SpeakersNode(parts.speakers)
+    }
+    if (amp.runsSubs) {
         val sub = parts.sub
         val wiring = sub?.let { subWiring(amp, it.specs, it.count) }
         FlowLink(
@@ -226,17 +239,6 @@ private fun AmpBranch(line: BuildLine, parts: BuildParts) {
             },
         )
         SubsNode(parts)
-    } else {
-        val speaker = parts.speakers.firstOrNull()?.product?.specs as? SpeakerSpecs
-        val perChannel = speaker?.let { amp.rmsAt(it.ohms) }
-        FlowLink(
-            if (speaker != null && perChannel != null) {
-                stringResource(R.string.flow_per_channel, perChannel, amp.channels, speaker.ohms.ohmsLabel())
-            } else {
-                null
-            },
-        )
-        SpeakersNode(parts.speakers)
     }
 }
 

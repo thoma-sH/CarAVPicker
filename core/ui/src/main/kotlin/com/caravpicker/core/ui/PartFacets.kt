@@ -160,6 +160,9 @@ private val amplifierFacets = listOf(
     RangeFacet("rms1", R.string.facet_rms_1, "W", 25.0) { part -> amp(part)?.rmsAt(1.0)?.toDouble() },
     ChoiceFacet("minimumLoad", R.string.facet_minimum_load) { part -> listOfNotNull(amp(part)?.minimumOhms?.ohmsLabel()) },
     RangeFacet("fuse", R.string.facet_fuse, "A", 5.0) { part -> amp(part)?.fuseAmps?.toDouble() },
+    RangeFacet("subChannel", R.string.facet_sub_channel, "W", 25.0) { part ->
+        amp(part)?.subRatings?.maxOfOrNull { it.rmsWatts }?.toDouble()
+    },
     ChoiceFacet("dsp", R.string.facet_dsp) { part -> listOfNotNull(amp(part)?.let { if (it.dsp) "Built in" else "None" }) },
 )
 

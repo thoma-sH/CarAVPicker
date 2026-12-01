@@ -8,9 +8,9 @@ import kotlin.math.ceil
  */
 data class BuildParts(
     val headUnit: BuildLine?,
-    /** The first mono amp, which runs the subs. */
+    /** The amp that runs the subs: the first mono amp, or else a five-channel amp's sub channel. */
     val subAmp: BuildLine?,
-    /** The first amp with two or more channels, which runs the speakers. */
+    /** The first amp with two or more channels, which runs the speakers. A five-channel amp can be both. */
     val speakerAmp: BuildLine?,
     val amps: List<BuildLine>,
     val speakers: List<BuildLine>,
@@ -32,7 +32,8 @@ fun buildParts(lines: List<BuildLine>): BuildParts {
     val amps = lines.filter { it.product.specs is AmplifierSpecs }
     return BuildParts(
         headUnit = lines.firstOrNull { it.product.specs is HeadUnitSpecs },
-        subAmp = amps.firstOrNull { (it.product.specs as AmplifierSpecs).channels == 1 },
+        subAmp = amps.firstOrNull { (it.product.specs as AmplifierSpecs).channels == 1 }
+            ?: amps.firstOrNull { (it.product.specs as AmplifierSpecs).runsSubs },
         speakerAmp = amps.firstOrNull { (it.product.specs as AmplifierSpecs).channels > 1 },
         amps = amps,
         speakers = lines.filter { it.product.specs is SpeakerSpecs },
@@ -204,7 +205,7 @@ private fun checkSubs(parts: BuildParts, notes: MutableList<BuildNote>) {
         val amp = ampLine.product.specs as AmplifierSpecs
         val wiring = subWiring(amp, sub.specs, sub.count)
         if (wiring == null) {
-            notes.add(BuildNote.NoSubLoad(sub.count, sub.product.name, amp.minimumOhms))
+            notes.add(BuildNote.NoSubLoad(sub.count, sub.product.name, amp.subChannelRatings.minOf { it.ohms }))
         } else {
             notes.add(BuildNote.SubPower(sub.count, wiring.ohms, wiring.ampWatts, sub.specs.rmsWatts * sub.count))
         }
@@ -228,7 +229,8 @@ private fun checkSpeakers(parts: BuildParts, notes: MutableList<BuildNote>) {
     }
     val amp = ampLine.product.specs as AmplifierSpecs
     val needed = speakerChannels(parts.speakers)
-    if (needed > amp.channels * ampLine.quantity) notes.add(BuildNote.TooFewChannels(amp.channels * ampLine.quantity, needed))
+    val channels = amp.speakerChannels * ampLine.quantity
+    if (needed > channels) notes.add(BuildNote.TooFewChannels(channels, needed))
     if (speaker.ohms < amp.minimumOhms) {
         notes.add(BuildNote.SpeakerLoadTooLow(speaker.ohms, amp.minimumOhms))
         return
@@ -248,8 +250,8 @@ fun speakerChannels(speakers: List<BuildLine>): Int {
 }
 
 /**
- * How the amps get their signal. A mono amp takes the sub preouts, a two-channel amp one pair and
- * a bigger amp the front and rear pairs. A line output converter, or a DSP that takes speaker
+ * How the amps get their signal. A mono amp takes the sub preouts, a two-channel amp one pair, a
+ * four-channel amp the front and rear pairs and a five-channel amp all three. A line output converter, or a DSP that takes speaker
  * wires, makes that signal from a radio with no preouts, like a factory one.
  */
 private fun checkSignal(parts: BuildParts, notes: MutableList<BuildNote>) {
@@ -270,9 +272,15 @@ private fun checkSignal(parts: BuildParts, notes: MutableList<BuildNote>) {
     var needed = 0
     for (line in parts.amps) {
         val amp = line.product.specs as AmplifierSpecs
-        needed += line.quantity * if (amp.channels <= 2) 1 else 2
+        needed += line.quantity * preoutPairsFor(amp)
     }
     if (needed > headUnit.preoutPairs) notes.add(BuildNote.FewPreouts(headUnit.preoutPairs, needed))
+}
+
+private fun preoutPairsFor(amp: AmplifierSpecs): Int = when {
+    amp.channels <= 2 -> 1
+    amp.subRatings.isNotEmpty() -> 3
+    else -> 2
 }
 
 private fun checkPower(parts: BuildParts, vehicle: Vehicle?, info: VehicleInfo?, notes: MutableList<BuildNote>) {
@@ -316,15 +324,22 @@ fun buildDrawAmps(parts: BuildParts): Int {
     return ceil(draw).toInt()
 }
 
-/** What one amp makes in this build: a mono amp into the subs' load, the rest into the speakers on every channel. */
+/**
+ * What one amp makes in this build: its sub channel into the subs' load, plus its speaker
+ * channels into the speakers. A mono amp has only the first and a four-channel amp only the second.
+ */
 fun ampOutputWatts(amp: AmplifierSpecs, parts: BuildParts): Int {
-    val most = amp.ratings.maxOf { it.rmsWatts }
-    if (amp.channels == 1) {
-        val sub = parts.sub ?: return most
-        return subWiring(amp, sub.specs, sub.count)?.ampWatts ?: most
+    var watts = 0
+    if (amp.runsSubs) {
+        val most = amp.subChannelRatings.maxOf { it.rmsWatts }
+        val sub = parts.sub
+        watts += if (sub == null) most else subWiring(amp, sub.specs, sub.count)?.ampWatts ?: most
     }
-    val ohms = (parts.speakers.firstOrNull()?.product?.specs as? SpeakerSpecs)?.ohms ?: 4.0
-    return (amp.rmsAt(ohms) ?: most) * amp.channels
+    if (amp.channels > 1) {
+        val ohms = (parts.speakers.firstOrNull()?.product?.specs as? SpeakerSpecs)?.ohms ?: 4.0
+        watts += (amp.rmsAt(ohms) ?: amp.ratings.maxOf { it.rmsWatts }) * amp.speakerChannels
+    }
+    return watts
 }
 
 private fun checkVehicle(parts: BuildParts, vehicle: Vehicle?, info: VehicleInfo?, notes: MutableList<BuildNote>) {

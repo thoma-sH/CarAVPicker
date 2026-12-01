@@ -87,6 +87,34 @@ class BuildCheckTest {
     }
 
     @Test
+    fun fiveChannelAmpRunsTheSpeakersAndTheSub() {
+        val fiveChannel = line(
+            "5ch",
+            AmplifierSpecs(
+                channels = 5,
+                ampClass = AmpClass.D,
+                ratings = listOf(PowerRating(4.0, 75)),
+                subRatings = listOf(PowerRating(2.0, 500), PowerRating(4.0, 300)),
+            ),
+        )
+        val oneSub = line("svc", SubwooferSpecs(12, rmsWatts = 500, voiceCoils = 2, ohmsPerCoil = 4.0))
+        val speakers = line("ts-a653", SpeakerSpecs(SpeakerSize.SixHalf, SpeakerKind.Coaxial, rmsWatts = 80, ohms = 4.0), quantity = 3)
+        val headUnit = line("head-unit", HeadUnitSpecs(DinSize.DoubleDin, preoutPairs = 2))
+        val found = notes(fiveChannel, oneSub, speakers, headUnit)
+        // The sub is wired for the sub channel: 2 ohms gives the full 500 W.
+        val power = found.filterIsInstance<BuildNote.SubPower>().single()
+        assertEquals(2.0, power.ohms, 0.0)
+        assertEquals(500, power.ampWatts)
+        assertFalse(BuildNote.SubsNeedAmp in found)
+        // Three pairs of speakers need six channels, and the amp has four for speakers.
+        assertTrue(BuildNote.TooFewChannels(channels = 4, needed = 6) in found)
+        // Front, rear and sub inputs take three preout pairs.
+        assertTrue(BuildNote.FewPreouts(pairs = 2, needed = 3) in found)
+        // 4 x 75 W plus 500 W from a class D amp is about 73 A.
+        assertTrue(BuildNote.DrawNeedsVehicle(73) in found)
+    }
+
+    @Test
     fun drawIsNotJudgedUntilTheCarIsSet() {
         val found = notes(subs, monoAmp, box, kit)
         // 2,500 W from a class D amp is about 227 A.

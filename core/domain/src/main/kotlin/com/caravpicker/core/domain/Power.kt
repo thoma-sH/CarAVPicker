@@ -32,7 +32,7 @@ fun subWiring(amp: AmplifierSpecs, sub: SubwooferSpecs, count: Int): SubWiring? 
     val subWatts = sub.rmsWatts * count
     var best: SubWiring? = null
     for (load in subLoads(sub, count)) {
-        val watts = amp.rmsAt(load) ?: continue
+        val watts = amp.subChannelRatings.firstOrNull { it.ohms == load }?.rmsWatts ?: continue
         if (best == null || abs(watts - subWatts) < abs(best.ampWatts - subWatts)) best = SubWiring(load, watts)
     }
     return best

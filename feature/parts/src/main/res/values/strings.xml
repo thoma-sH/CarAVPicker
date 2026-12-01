@@ -112,6 +112,7 @@
     <string name="spec_yes">Yes</string>
     <string name="spec_no">No</string>
     <string name="spec_dsp">DSP</string>
+    <string name="spec_sub_channel_at">Sub channel at %1$s</string>
     <string name="spec_built_in">Built in</string>
     <string name="spec_inputs">Inputs</string>
     <string name="spec_speaker_level">Takes speaker wires</string>

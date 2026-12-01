@@ -32,7 +32,7 @@ private val GAUGES = setOf(-3, -1, 0, 1, 2, 4, 8)
 
 // 4/0 (stored as -3) down to 18 gauge remote wire.
 private val WIRE_GAUGES = -3..18
-private val AMP_CHANNELS = setOf(1, 2, 4, 6)
+private val AMP_CHANNELS = setOf(1, 2, 4, 5, 6)
 
 // Distribution blocks take 4/0 down to 10 gauge.
 private val BLOCK_GAUGES = setOf(-3, -1, 0, 1, 2, 4, 6, 8, 10)
@@ -74,6 +74,9 @@ private fun specProblem(specs: PartSpecs): String? = when (specs) {
         specs.ratings.isEmpty() -> "no ratings"
         specs.ratings.any { it.ohms !in AMP_LOADS } -> "load outside ${AMP_LOADS.joinToString()} Ω"
         specs.ratings.any { it.rmsWatts !in 10..20_000 } -> "rating out of range"
+        // Five channels means four for speakers and one for a sub, which has its own ratings.
+        (specs.channels == 5) != specs.subRatings.isNotEmpty() -> "only a five-channel amp has a sub channel"
+        specs.subRatings.any { it.ohms !in AMP_LOADS || it.rmsWatts !in 10..20_000 } -> "sub channel rating out of range"
         specs.fuseAmps?.let { it !in 10..1_000 } == true -> "fuse ${specs.fuseAmps} A"
         else -> null
     }

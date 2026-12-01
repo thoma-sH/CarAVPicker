@@ -377,6 +377,9 @@ private fun specRows(specs: PartSpecs): List<Pair<String, String>> = when (specs
                     "${rating.rmsWatts} W${specs.perChannelSuffix()}",
             )
         }
+        specs.subRatings.sortedByDescending { it.ohms }.forEach { rating ->
+            add(stringResource(R.string.spec_sub_channel_at, rating.ohms.ohmsLabel()) to "${rating.rmsWatts} W")
+        }
         specs.fuseAmps?.let { add(stringResource(R.string.spec_fuse) to "$it A") }
         if (specs.dsp) add(stringResource(R.string.spec_dsp) to stringResource(R.string.spec_built_in))
     }

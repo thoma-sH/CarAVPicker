@@ -107,12 +107,26 @@ data class AmplifierSpecs(
     val fuseAmps: Int? = null,
     /** True when the amp has a DSP built in, so it needs no separate one. */
     val dsp: Boolean = false,
+    /**
+     * What the sub channel makes on a five-channel amp, which has four speaker channels and one
+     * bigger channel for a sub. Empty on every other amp, where [ratings] covers all channels.
+     */
+    val subRatings: List<PowerRating> = emptyList(),
 ) : PartSpecs {
     override val category get() = PartCategory.Amplifier
 
     val minimumOhms: Double get() = ratings.minOf { it.ohms }
 
     fun rmsAt(ohms: Double): Int? = ratings.firstOrNull { it.ohms == ohms }?.rmsWatts
+
+    /** True for a mono amp and for an amp with a sub channel. */
+    val runsSubs: Boolean get() = channels == 1 || subRatings.isNotEmpty()
+
+    /** The channels that run speakers: all of them, less the sub channel when the amp has one. */
+    val speakerChannels: Int get() = if (subRatings.isEmpty()) channels else channels - 1
+
+    /** What the amp gives a sub at each load: a mono amp's own ratings, or the sub channel's. */
+    val subChannelRatings: List<PowerRating> get() = if (subRatings.isEmpty()) ratings else subRatings
 }
 
 /** RMS watts per channel into [ohms]. */

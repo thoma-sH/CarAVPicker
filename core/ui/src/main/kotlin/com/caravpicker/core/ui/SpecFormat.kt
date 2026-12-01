@@ -50,7 +50,9 @@ fun PartSpecs.summary(): String = when (this) {
 
     is AmplifierSpecs -> {
         val top = ratings.minBy { it.ohms }
-        "${channelLabel()}$SEPARATOR${top.rmsWatts} W${perChannelSuffix()} @ ${top.ohms.ohmsLabel()}"
+        val speakers = "${top.rmsWatts} W${perChannelSuffix()} @ ${top.ohms.ohmsLabel()}"
+        val subChannel = subRatings.minByOrNull { it.ohms }?.let { " + ${it.rmsWatts} W @ ${it.ohms.ohmsLabel()}" }.orEmpty()
+        "${channelLabel()}$SEPARATOR$speakers$subChannel"
     }
 
     is DspSpecs -> listOfNotNull(
@@ -113,7 +115,7 @@ fun SubwooferSpecs.coilLabel(): String = (if (voiceCoils > 1) "DVC " else "SVC "
 
 fun AmplifierSpecs.channelLabel(): String = if (channels == 1) "Mono" else "$channels ch"
 
-fun AmplifierSpecs.perChannelSuffix(): String = if (channels > 1) " × $channels" else ""
+fun AmplifierSpecs.perChannelSuffix(): String = if (channels > 1) " × $speakerChannels" else ""
 
 /** 0 is 1/0 and -1 is 2/0, the way the specs store the gauges thicker than 1. */
 fun awgLabel(gauge: Int): String = if (gauge <= 0) "${1 - gauge}/0" else gauge.toString()

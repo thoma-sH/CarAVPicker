@@ -106,6 +106,7 @@
     <string name="facet_fused">Fused</string>
     <string name="facet_pack">Pack</string>
     <string name="facet_dsp">DSP</string>
+    <string name="facet_sub_channel">Sub channel power</string>
     <string name="facet_inputs">Inputs</string>
     <string name="facet_input_type">Input type</string>
     <string name="facet_bluetooth">Bluetooth</string>
