@@ -22,6 +22,9 @@ class Http(cacheRoot: File) {
         .build()
     private var lastRequestAt = 0L
 
+    /** Stores that refused HTTP/1.1; they get HTTP/2 from then on. */
+    private val http2Hosts = mutableSetOf<String>()
+
     /** Pages fetched from the network this run; cached pages don't count. */
     var requestCount = 0
         private set
@@ -32,14 +35,22 @@ class Http(cacheRoot: File) {
 
         val wait = lastRequestAt + MIN_GAP_MILLIS - System.currentTimeMillis()
         if (wait > 0) Thread.sleep(wait)
-        val request = HttpRequest.newBuilder(URI(url))
-            .header("User-Agent", USER_AGENT)
-            .timeout(Duration.ofSeconds(60))
-            .build()
+        // Shopify stores like Sundown and American Bass answer Java's HTTP/2 requests with "busy"
+        // (429), and keep saying it for a while, but serve HTTP/1.1 normally. Online Car Stereo
+        // refuses HTTP/1.1 (403) and serves HTTP/2. So every store starts on HTTP/1.1, and one
+        // that refuses it switches to HTTP/2 for the rest of the run.
+        val host = URI(url).host
+        var request = requestFor(url, if (host in http2Hosts) HttpClient.Version.HTTP_2 else HttpClient.Version.HTTP_1_1)
         var response = send(request)
-        // A store that says it's busy (HTTP 429) gets a pause, then another try.
+        if (response.statusCode() == 403 && host !in http2Hosts) {
+            http2Hosts.add(host)
+            request = requestFor(url, HttpClient.Version.HTTP_2)
+            response = send(request)
+        }
+        // A store that is still busy gets a pause, then another try. Shopify stores can stay busy
+        // for a few minutes, so they get several tries before the run gives up.
         var tries = 1
-        while (response.statusCode() == 429 && tries < ATTEMPTS) {
+        while (response.statusCode() == 429 && tries < BUSY_TRIES) {
             val pause = response.headers().firstValue("Retry-After").orElse("").toLongOrNull() ?: BUSY_PAUSE_SECONDS
             println("    $url: the store is busy, waiting $pause s")
             Thread.sleep(pause * 1000)
@@ -56,6 +67,13 @@ class Http(cacheRoot: File) {
         }
         return response.body().also { cached.writeText(it) }
     }
+
+    private fun requestFor(url: String, version: HttpClient.Version): HttpRequest =
+        HttpRequest.newBuilder(URI(url))
+            .version(version)
+            .header("User-Agent", USER_AGENT)
+            .timeout(Duration.ofSeconds(60))
+            .build()
 
     /** Tries a few times, since one dropped connection shouldn't end a seven-minute run. */
     private fun send(request: HttpRequest): HttpResponse<String> {
@@ -80,6 +98,7 @@ class Http(cacheRoot: File) {
         const val ATTEMPTS = 3
         const val RETRY_PAUSE_MILLIS = 5_000L
         const val BUSY_PAUSE_SECONDS = 60L
+        const val BUSY_TRIES = 6
         const val USER_AGENT = "CarAVPickerImporter/1.0 (student project; refreshes a parts list about once a month)"
     }
 }
