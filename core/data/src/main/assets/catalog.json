@@ -1,5 +1,5 @@
 {
-    "updatedOn": "2026-12-01",
+    "updatedOn": "2026-12-02",
     "products": [
         {
             "id": "alpine-hds-990",
@@ -72,6 +72,11 @@
                     "sourceUrl": "https://www.worldwidestereo.com/products/alpine-ilx-507-7-hi-res-digital-multimedia-receiver",
                     "priceCents": 89995,
                     "cartId": "49771841618231"
+                },
+                {
+                    "sourceUrl": "https://proaudiocenter.com/products/ilx-507-alpine-7-hd-digital-multimedia-receiver-touchscreen-hi-res-audio-head-unit-with-wireless-carplay-and-wireless-android-auto-hdmi-idatalink-maestro",
+                    "priceCents": 89995,
+                    "cartId": "46516603257000"
                 }
             ]
         },
@@ -1599,8 +1604,8 @@
                     "sourceUrl": "https://usa.pioneer/products/dmh-w3000nex",
                     "priceCents": 48000,
                     "rating": {
-                        "stars": 3.8,
-                        "count": 5
+                        "stars": 4.0,
+                        "count": 6
                     },
                     "cartId": "43828284620853"
                 }
@@ -1610,7 +1615,7 @@
             "id": "pioneer-dmh-w3050nex",
             "brand": "Pioneer",
             "model": "DMH-W3050NEX",
-            "priceCents": 46999,
+            "priceCents": 42999,
             "sourceUrl": "https://www.cartoys.com/products/pioneer-dmh-w3050nex",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/pioneer-dmh-w3050nex-68-media-receiver-with-wireless-android-auto-and-apple-carplay-997541.png?v=1726523567&width=600",
             "specs": {
@@ -1784,7 +1789,7 @@
             "id": "pioneer-dmh-wt8000nex",
             "brand": "Pioneer",
             "model": "DMH-WT8000NEX",
-            "priceCents": 129999,
+            "priceCents": 109999,
             "sourceUrl": "https://www.cartoys.com/products/pioneer-dmh-wt8000nex",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/pioneer-dmh-wt8000nex-101-media-player-with-dolby-atmos-2488327.webp?v=1777398977&width=600",
             "specs": {
@@ -2908,6 +2913,23 @@
             },
             "cartId": "48677023875295",
             "tier": "Budget SQ"
+        },
+        {
+            "id": "audiocontrol-a35c",
+            "brand": "AudioControl",
+            "model": "A35C",
+            "priceCents": 7900,
+            "sourceUrl": "https://www.audiocontrol.com/products/a35c-altitude-series-3-5-component-midrange-speakers-50w-rms-4-ohms-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0581/2240/3900/files/ASS_A35_01.png?v=1762786733&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "3.5",
+                "kind": "Component",
+                "rmsWatts": 50,
+                "ohms": 4.0
+            },
+            "cartId": "43651432939580",
+            "tier": "Mid-level SQ"
         },
         {
             "id": "audiocontrol-a65",
@@ -6493,7 +6515,7 @@
             "id": "jbl-shock-wave-150w65",
             "brand": "JBL",
             "model": "Shock Wave 150W65",
-            "priceCents": 11395,
+            "priceCents": 11995,
             "sourceUrl": "https://www.worldwidestereo.com/products/jbl-shock-wave-150w65-6-5-inch-midrange-car-speakers-pair",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Shock-Wave-150W65-6-5-Inch-Midrange-Car-Speakers-Pair-Image-05.jpg?v=1753803661&width=600",
             "specs": {
@@ -6510,7 +6532,7 @@
             "id": "jbl-stage3",
             "brand": "JBL",
             "model": "Stage3",
-            "priceCents": 9495,
+            "priceCents": 9995,
             "sourceUrl": "https://www.worldwidestereo.com/products/jbl-stage3-68-6-5-rdquo-2-way-coaxial-speakers-pair",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-STAGE368-6-5-2-Way-Coaxial-Speakers-Pair-Image-01.jpg?v=1783517838&width=600",
             "specs": {
@@ -6527,7 +6549,7 @@
             "id": "jbl-stage3-648f",
             "brand": "JBL",
             "model": "Stage3 648F",
-            "priceCents": 6645,
+            "priceCents": 6995,
             "sourceUrl": "https://www.worldwidestereo.com/products/jbl-stage3-648f-4-rdquo-x-6-rdquo-2-way-coaxial-speakers-pair",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-STAGE3648F-4-x-6-2-Way-Coaxial-Speakers-Pair-Image-01.jpg?v=1783451946&width=600",
             "specs": {
@@ -6544,7 +6566,7 @@
             "id": "jbl-stage3-68f",
             "brand": "JBL",
             "model": "Stage3 68F",
-            "priceCents": 7595,
+            "priceCents": 7995,
             "sourceUrl": "https://www.worldwidestereo.com/products/jbl-stage3-68f-6-5-rdquo-2-way-coaxial-speakers-pair",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-STAGE368F-6-5-2-Way-Coaxial-Speakers-Pair-Image-01.jpg?v=1783518157&width=600",
             "specs": {
@@ -7083,7 +7105,7 @@
             "offers": [
                 {
                     "sourceUrl": "https://www.worldwidestereo.com/products/kicker-51ksc3504-3-5-ks-series-coaxial-speakers-pair",
-                    "priceCents": 6496,
+                    "priceCents": 6396,
                     "cartId": "47958241935671"
                 }
             ],
@@ -7217,23 +7239,6 @@
                     "cartId": "47958242296119"
                 }
             ],
-            "tier": "Mid-level SQ"
-        },
-        {
-            "id": "kicker-51ksc69304",
-            "brand": "Kicker",
-            "model": "51KSC69304",
-            "priceCents": 14296,
-            "sourceUrl": "https://proaudiocenter.com/products/51ksc69304-kicker-ks-series-6x9-inch-triaxial-3-way-coaxial-speakers-150w-rms-4-ohm-car-audio-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/81e0OCCqRwL._AC_SL1500.jpg?v=1705088686&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6x9",
-                "kind": "Coaxial",
-                "rmsWatts": 150,
-                "ohms": 4.0
-            },
-            "cartId": "46366788059304",
             "tier": "Mid-level SQ"
         },
         {
@@ -8753,6 +8758,29 @@
             "tier": "Budget SQ"
         },
         {
+            "id": "pioneer-ts-g1620f",
+            "brand": "Pioneer",
+            "model": "TS-G1620F",
+            "priceCents": 6000,
+            "sourceUrl": "https://usa.pioneer/products/ts-g1620f",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/d3d77f7c3ab293d5b05b189b19f2e31d1ccacd44_f34f5cc1-1a89-4e24-ab55-0215d886e887.jpg?v=1778087663&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 40,
+                "ohms": 4.0,
+                "sensitivityDb": 89.0,
+                "mountingDepthInches": 1.625
+            },
+            "rating": {
+                "stars": 4.0,
+                "count": 1
+            },
+            "cartId": "43808342966325",
+            "tier": "Budget SQ"
+        },
+        {
             "id": "pioneer-ts-g400",
             "brand": "Pioneer",
             "model": "TS-G400",
@@ -9043,7 +9071,7 @@
             "id": "skar-fsx10-4",
             "brand": "Skar Audio",
             "model": "FSX10-4",
-            "priceCents": 3224,
+            "priceCents": 3654,
             "sourceUrl": "https://www.skaraudio.com/products/fsx10-10-inch-mid-range-speaker?variant=FSX10-4",
             "imageUrl": "https://www.skaraudio.com/image/products/speakers/FSX10-4/webp/FSX10-4-1.webp",
             "specs": {
@@ -9066,7 +9094,7 @@
             "id": "skar-fsx10-8",
             "brand": "Skar Audio",
             "model": "FSX10-8",
-            "priceCents": 3224,
+            "priceCents": 3654,
             "sourceUrl": "https://www.skaraudio.com/products/fsx10-10-inch-mid-range-speaker?variant=FSX10-8",
             "imageUrl": "https://www.skaraudio.com/image/products/speakers/FSX10-8/webp/FSX10-8-1.webp",
             "specs": {
@@ -9089,7 +9117,7 @@
             "id": "skar-fsx65-4",
             "brand": "Skar Audio",
             "model": "FSX65-4",
-            "priceCents": 2174,
+            "priceCents": 2464,
             "sourceUrl": "https://www.skaraudio.com/products/fsx65-6-5-inch-mid-range-speaker?variant=FSX65-4",
             "imageUrl": "https://www.skaraudio.com/image/products/speakers/FSX65-4/webp/FSX65-4-1.webp",
             "specs": {
@@ -9108,7 +9136,7 @@
             "id": "skar-fsx65-8",
             "brand": "Skar Audio",
             "model": "FSX65-8",
-            "priceCents": 2174,
+            "priceCents": 2464,
             "sourceUrl": "https://www.skaraudio.com/products/fsx65-6-5-inch-mid-range-speaker?variant=FSX65-8",
             "imageUrl": "https://www.skaraudio.com/image/products/speakers/FSX65-8/webp/FSX65-8-1.webp",
             "specs": {
@@ -9127,7 +9155,7 @@
             "id": "skar-fsx8-4",
             "brand": "Skar Audio",
             "model": "FSX8-4",
-            "priceCents": 2474,
+            "priceCents": 2804,
             "sourceUrl": "https://www.skaraudio.com/products/fsx8-8-inch-mid-range-speaker?variant=FSX8-4",
             "imageUrl": "https://www.skaraudio.com/image/products/speakers/FSX8-4/webp/FSX8-4-1.webp",
             "specs": {
@@ -9146,7 +9174,7 @@
             "id": "skar-fsx8-8",
             "brand": "Skar Audio",
             "model": "FSX8-8",
-            "priceCents": 2474,
+            "priceCents": 2804,
             "sourceUrl": "https://www.skaraudio.com/products/fsx8-8-inch-mid-range-speaker?variant=FSX8-8",
             "imageUrl": "https://www.skaraudio.com/image/products/speakers/FSX8-8/webp/FSX8-8-1.webp",
             "specs": {
@@ -9165,7 +9193,7 @@
             "id": "skar-npx65-4",
             "brand": "Skar Audio",
             "model": "NPX65-4",
-            "priceCents": 4874,
+            "priceCents": 5524,
             "sourceUrl": "https://www.skaraudio.com/products/npx65-6-5-inch-mid-range-car-loud-speaker?variant=NPX65-4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/NPX65-4/webp/NPX65-4-1.webp",
             "specs": {
@@ -9188,7 +9216,7 @@
             "id": "skar-npx65-8",
             "brand": "Skar Audio",
             "model": "NPX65-8",
-            "priceCents": 4874,
+            "priceCents": 5524,
             "sourceUrl": "https://www.skaraudio.com/products/npx65-6-5-inch-mid-range-car-loud-speaker?variant=NPX65-8",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/NPX65-8/webp/NPX65-8-1.webp",
             "specs": {
@@ -9211,7 +9239,7 @@
             "id": "skar-rpx4",
             "brand": "Skar Audio",
             "model": "RPX4",
-            "priceCents": 3749,
+            "priceCents": 4249,
             "sourceUrl": "https://www.skaraudio.com/products/rpx4-4-inch-coaxial-car-speakers",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/RPX4/webp/RPX4-1.webp",
             "specs": {
@@ -9233,7 +9261,7 @@
             "id": "skar-rpx46",
             "brand": "Skar Audio",
             "model": "RPX46",
-            "priceCents": 3824,
+            "priceCents": 4334,
             "sourceUrl": "https://www.skaraudio.com/products/rpx46-4-6-inch-coaxial-car-speakers",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/RPX46/webp/RPX46-1.webp",
             "specs": {
@@ -9251,7 +9279,7 @@
             "id": "skar-rpx525",
             "brand": "Skar Audio",
             "model": "RPX525",
-            "priceCents": 3899,
+            "priceCents": 4419,
             "sourceUrl": "https://www.skaraudio.com/products/rpx525-5-25-inch-coaxial-car-speakers",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/RPX525/webp/RPX525-1.webp",
             "specs": {
@@ -9269,7 +9297,7 @@
             "id": "skar-rpx65",
             "brand": "Skar Audio",
             "model": "RPX65",
-            "priceCents": 4274,
+            "priceCents": 4844,
             "sourceUrl": "https://www.skaraudio.com/products/rpx65-6-5-inch-coaxial-car-speakers",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/RPX65/webp/RPX65-1.webp",
             "specs": {
@@ -9287,7 +9315,7 @@
             "id": "skar-rpx68",
             "brand": "Skar Audio",
             "model": "RPX68",
-            "priceCents": 4949,
+            "priceCents": 5609,
             "sourceUrl": "https://www.skaraudio.com/products/rpx68-6-8-inch-coaxial-car-speakers",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/RPX68/webp/RPX68-1.webp",
             "specs": {
@@ -9305,7 +9333,7 @@
             "id": "skar-rpx69",
             "brand": "Skar Audio",
             "model": "RPX69",
-            "priceCents": 5849,
+            "priceCents": 6629,
             "sourceUrl": "https://www.skaraudio.com/products/rpx69-6-9-inch-coaxial-car-speakers",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/RPX69/webp/RPX69-1.webp",
             "specs": {
@@ -9323,7 +9351,7 @@
             "id": "skar-sk-gmoem65",
             "brand": "Skar Audio",
             "model": "SK-GMOEM65",
-            "priceCents": 9749,
+            "priceCents": 11049,
             "sourceUrl": "https://www.skaraudio.com/products/sk-gmoem65-6-5-inch-coaxial-oem-replacement-for-gm-vehicles",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/SK-GMOEM65/webp/SK-GMOEM65-1.webp",
             "specs": {
@@ -9345,7 +9373,7 @@
             "id": "skar-sk-nisoem65c",
             "brand": "Skar Audio",
             "model": "SK-NISOEM65C",
-            "priceCents": 9749,
+            "priceCents": 11049,
             "sourceUrl": "https://www.skaraudio.com/products/sk-nisoem65c-6-5-inch-component-oem-replacement-for-nissan",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/SK-NISOEM65C/webp/SK-NISOEM65C-1.webp",
             "specs": {
@@ -9363,7 +9391,7 @@
             "id": "skar-sk-toyoem65c",
             "brand": "Skar Audio",
             "model": "SK-TOYOEM65C",
-            "priceCents": 9749,
+            "priceCents": 11049,
             "sourceUrl": "https://www.skaraudio.com/products/sk-toyoem65c-6-5-inch-component-oem-replacement-for-toyota",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/SK-TOYOEM65C/webp/SK-TOYOEM65C-1.webp",
             "specs": {
@@ -9381,7 +9409,7 @@
             "id": "skar-spx-65c",
             "brand": "Skar Audio",
             "model": "SPX-65C",
-            "priceCents": 17999,
+            "priceCents": 20399,
             "sourceUrl": "https://www.skaraudio.com/products/spx-65c-6-5-inch-component-speaker-system",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/SPX-65C/webp/SPX-65C-1.webp",
             "specs": {
@@ -9403,7 +9431,7 @@
             "id": "skar-tx35",
             "brand": "Skar Audio",
             "model": "TX35",
-            "priceCents": 3974,
+            "priceCents": 4504,
             "sourceUrl": "https://www.skaraudio.com/products/tx35-3-5-inch-coaxial-car-speakers",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/TX35/webp/TX35-1.webp",
             "specs": {
@@ -9425,7 +9453,7 @@
             "id": "skar-tx4",
             "brand": "Skar Audio",
             "model": "TX4",
-            "priceCents": 4574,
+            "priceCents": 5184,
             "sourceUrl": "https://www.skaraudio.com/products/tx4-4-inch-coaxial-car-speakers",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/TX4/webp/TX4-1.webp",
             "specs": {
@@ -9443,7 +9471,7 @@
             "id": "skar-tx46",
             "brand": "Skar Audio",
             "model": "TX46",
-            "priceCents": 4799,
+            "priceCents": 5439,
             "sourceUrl": "https://www.skaraudio.com/products/tx46-4-6-inch-coaxial-car-speakers",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/TX46/webp/TX46-1.webp",
             "specs": {
@@ -9461,7 +9489,7 @@
             "id": "skar-tx525",
             "brand": "Skar Audio",
             "model": "TX525",
-            "priceCents": 5024,
+            "priceCents": 5694,
             "sourceUrl": "https://www.skaraudio.com/products/tx525-5-25-inch-coaxial-car-speakers",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/TX525/webp/TX525-1.webp",
             "specs": {
@@ -9479,7 +9507,7 @@
             "id": "skar-tx65",
             "brand": "Skar Audio",
             "model": "TX65",
-            "priceCents": 6074,
+            "priceCents": 6884,
             "sourceUrl": "https://www.skaraudio.com/products/tx65-6-5-inch-coaxial-car-speakers",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/TX65/webp/TX65-1.webp",
             "specs": {
@@ -9497,7 +9525,7 @@
             "id": "skar-tx65c",
             "brand": "Skar Audio",
             "model": "TX65C",
-            "priceCents": 11999,
+            "priceCents": 13599,
             "sourceUrl": "https://www.skaraudio.com/products/tx65c-6-5-inch-component-speaker-system",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/TX65C/webp/TX65C-1.webp",
             "specs": {
@@ -9515,7 +9543,7 @@
             "id": "skar-tx68",
             "brand": "Skar Audio",
             "model": "TX68",
-            "priceCents": 6224,
+            "priceCents": 7054,
             "sourceUrl": "https://www.skaraudio.com/products/tx68-6-8-inch-coaxial-car-speakers",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/TX68/webp/TX68-1.webp",
             "specs": {
@@ -9533,7 +9561,7 @@
             "id": "skar-tx69",
             "brand": "Skar Audio",
             "model": "TX69",
-            "priceCents": 8849,
+            "priceCents": 10029,
             "sourceUrl": "https://www.skaraudio.com/products/tx69-6-9-inch-coaxial-car-speakers",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/TX69/webp/TX69-1.webp",
             "specs": {
@@ -10576,7 +10604,7 @@
             "id": "prv-mt2-2twb-4",
             "brand": "PRV Audio",
             "model": "MT2.2TWB-4",
-            "priceCents": 5618,
+            "priceCents": 7491,
             "sourceUrl": "https://prvaudio.com/products/mt2-2twb-4-motorcycle-short-barrel-super-neodymium-horn-tweeter-black/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2023/06/MT2.2TWB-4-Main-View.jpg",
             "specs": {
@@ -10595,7 +10623,7 @@
             "id": "prv-mt2-2twc-4",
             "brand": "PRV Audio",
             "model": "MT2.2TWC-4",
-            "priceCents": 5618,
+            "priceCents": 7491,
             "sourceUrl": "https://prvaudio.com/products/mt2-2twc-4-motorcycle-short-barrel-super-neodymium-horn-tweeter-chrome/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2023/06/MT2-2TWC-4-Main-View.jpg",
             "specs": {
@@ -10614,7 +10642,7 @@
             "id": "prv-mt2-7twb-4",
             "brand": "PRV Audio",
             "model": "MT2.7TWB-4",
-            "priceCents": 6368,
+            "priceCents": 8491,
             "sourceUrl": "https://prvaudio.com/products/mt2-7twb-4-motorcycle-short-barrel-super-neodymium-2-75-horn-tweeter/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2023/02/MT2-7TWB-4-Main-View.jpg",
             "specs": {
@@ -10637,7 +10665,7 @@
             "id": "prv-tw100sd-4",
             "brand": "PRV Audio",
             "model": "TW100SD-4",
-            "priceCents": 2993,
+            "priceCents": 3991,
             "sourceUrl": "https://prvaudio.com/products/tw100sd-4-pair/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2020/06/TW100SD-4-Group-View.jpg",
             "specs": {
@@ -10660,7 +10688,7 @@
             "id": "prv-tw150sd-4",
             "brand": "PRV Audio",
             "model": "TW150SD-4",
-            "priceCents": 3743,
+            "priceCents": 4991,
             "sourceUrl": "https://prvaudio.com/products/tw150sd-4-pair/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2023/02/TW150SD-4-Main-View-01-2.jpg",
             "specs": {
@@ -10683,7 +10711,7 @@
             "id": "prv-tw350ti-4",
             "brand": "PRV Audio",
             "model": "TW350Ti-4",
-            "priceCents": 2243,
+            "priceCents": 2991,
             "sourceUrl": "https://prvaudio.com/products/tw350ti-4/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2023/02/TW350Ti-4-Main-View-2.jpg",
             "specs": {
@@ -10706,7 +10734,7 @@
             "id": "prv-tw350ti-4-slim",
             "brand": "PRV Audio",
             "model": "TW350Ti-4 SLIM",
-            "priceCents": 2093,
+            "priceCents": 2791,
             "sourceUrl": "https://prvaudio.com/products/tw350ti-4-slim-pair/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2020/06/TW350Ti-4-SLIM-Group-View.jpg",
             "specs": {
@@ -10729,7 +10757,7 @@
             "id": "prv-tw350ti-v2",
             "brand": "PRV Audio",
             "model": "TW350Ti v2",
-            "priceCents": 1343,
+            "priceCents": 1791,
             "sourceUrl": "https://prvaudio.com/products/tw350ti-v2/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2023/07/TW350Ti-v2-Main-View.jpg",
             "specs": {
@@ -10752,7 +10780,7 @@
             "id": "prv-tw400ti-nd-4-pro",
             "brand": "PRV Audio",
             "model": "TW400Ti-Nd-4 PRO",
-            "priceCents": 4868,
+            "priceCents": 6491,
             "sourceUrl": "https://prvaudio.com/products/tw400ti-nd-4-slim-pro-audio-neodymium-car-bullet-tweeter/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2022/02/TW400Ti-Nd-4-PRO-Group-View-2.jpg",
             "specs": {
@@ -10775,7 +10803,7 @@
             "id": "prv-tw400ti-nd-4-slim",
             "brand": "PRV Audio",
             "model": "TW400Ti-Nd-4 SLIM",
-            "priceCents": 4493,
+            "priceCents": 5991,
             "sourceUrl": "https://prvaudio.com/products/tw400ti-nd-4-slim-black-shallow-neodymium-compact-car-bullet-tweeter/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2025/05/TW400Ti-Nd-4-SLIM-Group-View.jpg",
             "specs": {
@@ -10798,7 +10826,7 @@
             "id": "prv-tw400ti-nd-4-slim-white",
             "brand": "PRV Audio",
             "model": "TW400Ti-Nd-4 SLIM WHITE",
-            "priceCents": 3743,
+            "priceCents": 4991,
             "sourceUrl": "https://prvaudio.com/products/tw400ti-nd-4-slim-white-shallow-neodymium-compact-car-bullet-tweeter/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2022/02/TW400Ti-Nd-4-SLIM-WHITE-Group-View-2.jpg",
             "specs": {
@@ -10821,7 +10849,7 @@
             "id": "prv-tw400ti-nd-4-v2",
             "brand": "PRV Audio",
             "model": "TW400Ti-Nd-4 v2",
-            "priceCents": 5993,
+            "priceCents": 7991,
             "sourceUrl": "https://prvaudio.com/products/tw400ti-nd-4-v2/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2021/08/TW400Ti-Nd-4-v2-Main-View-1.jpg",
             "specs": {
@@ -10844,7 +10872,7 @@
             "id": "prv-tw450ti-nd-4",
             "brand": "PRV Audio",
             "model": "TW450Ti-Nd-4",
-            "priceCents": 4868,
+            "priceCents": 6491,
             "sourceUrl": "https://prvaudio.com/products/tw450ti-nd-4/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2020/05/TW450Ti-Nd-4-Main-view.jpg",
             "specs": {
@@ -10867,7 +10895,7 @@
             "id": "prv-tw500my-nd",
             "brand": "PRV Audio",
             "model": "TW500My-Nd",
-            "priceCents": 3743,
+            "priceCents": 4991,
             "sourceUrl": "https://prvaudio.com/products/tw500my-nd/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2025/11/TW500My-Nd-Main-View.jpg",
             "specs": {
@@ -10890,7 +10918,7 @@
             "id": "prv-tw500ti-4",
             "brand": "PRV Audio",
             "model": "TW500Ti-4",
-            "priceCents": 2618,
+            "priceCents": 3491,
             "sourceUrl": "https://prvaudio.com/products/tw500ti-4/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2025/09/TW500Ti-4-Main-View-scaled.jpg",
             "specs": {
@@ -10909,7 +10937,7 @@
             "id": "prv-tw700ti",
             "brand": "PRV Audio",
             "model": "TW700Ti",
-            "priceCents": 2993,
+            "priceCents": 3991,
             "sourceUrl": "https://prvaudio.com/products/tw700ti/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2023/11/TW700Ti-Main-View.jpg",
             "specs": {
@@ -10932,7 +10960,7 @@
             "id": "prv-tw700ti-4-slim",
             "brand": "PRV Audio",
             "model": "TW700Ti-4 SLIM",
-            "priceCents": 3743,
+            "priceCents": 4991,
             "sourceUrl": "https://prvaudio.com/products/tw700ti-4-slim-pair/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2021/07/TW700Ti-4-Slim-Main-View-1.jpg",
             "specs": {
@@ -10955,7 +10983,7 @@
             "id": "prv-tw700ti-cr",
             "brand": "PRV Audio",
             "model": "TW700Ti-CR",
-            "priceCents": 2993,
+            "priceCents": 3991,
             "sourceUrl": "https://prvaudio.com/products/tw700ti-cr/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2019/02/TW700Ti-CR-Main-View-1.jpg",
             "specs": {
@@ -10978,7 +11006,7 @@
             "id": "prv-tw700ti-white",
             "brand": "PRV Audio",
             "model": "TW700Ti WHITE",
-            "priceCents": 2993,
+            "priceCents": 3991,
             "sourceUrl": "https://prvaudio.com/products/tw700ti-white/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2021/08/TW700Ti-White-Main-View.jpg",
             "specs": {
@@ -11001,7 +11029,7 @@
             "id": "skar-spx-t",
             "brand": "Skar Audio",
             "model": "SPX-T",
-            "priceCents": 4799,
+            "priceCents": 5439,
             "sourceUrl": "https://www.skaraudio.com/products/spx-t-1-inch-component-tweeters",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/SPX-T/webp/SPX-T-1.webp",
             "specs": {
@@ -11019,7 +11047,7 @@
             "id": "skar-tx-t",
             "brand": "Skar Audio",
             "model": "TX-T",
-            "priceCents": 4124,
+            "priceCents": 4674,
             "sourceUrl": "https://www.skaraudio.com/products/tx-t-1-inch-component-tweeters",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/speakers/TX-T/webp/TX-T-1.webp",
             "specs": {
@@ -11503,6 +11531,25 @@
                 "portedCuFt": 1.3
             },
             "cartId": "46725348491487",
+            "tier": "Mid-level SPL"
+        },
+        {
+            "id": "american-bass-hawk-12-d4",
+            "brand": "American Bass",
+            "model": "HAWK 12 D4",
+            "priceCents": 33066,
+            "sourceUrl": "https://americanbassusa.com/products/hawk-12-subwoofer",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/products/hawk-12-subwoofer-458974.jpg?v=1754197149&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 12,
+                "rmsWatts": 1500,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 4.0,
+                "mountingDepthInches": 7.68,
+                "portedCuFt": 2.2
+            },
+            "cartId": "48440191647967",
             "tier": "Mid-level SPL"
         },
         {
@@ -14817,6 +14864,24 @@
             "tier": "Budget SPL"
         },
         {
+            "id": "ds18-psw10-2d",
+            "brand": "DS18",
+            "model": "PSW10.2D",
+            "priceCents": 17995,
+            "sourceUrl": "https://ds18.com/products/ds18-psw10-2d-10-water-resistant-shallow-subwoofer-500-watts-rms-2-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/PSW10.2D-2000x2000.jpg?v=1742316071&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 10,
+                "rmsWatts": 500,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 2.0,
+                "mountingDepthInches": 3.0
+            },
+            "cartId": "40419577823293",
+            "tier": "Budget SPL"
+        },
+        {
             "id": "ds18-psw10-4s",
             "brand": "DS18",
             "model": "PSW10.4S",
@@ -15275,17 +15340,6 @@
                 "ohmsPerCoil": 2.0
             },
             "cartId": "53177345048744",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47976_Kicker_44L7S102.aspx",
-                    "priceCents": 22496,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 1
-                    },
-                    "cartId": "47976"
-                }
-            ],
             "tier": "Mid-level SPL"
         },
         {
@@ -15303,17 +15357,6 @@
                 "ohmsPerCoil": 4.0
             },
             "cartId": "46192306061480",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47977_Kicker_44L7S104.aspx",
-                    "priceCents": 22496,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 1
-                    },
-                    "cartId": "47977"
-                }
-            ],
             "tier": "Mid-level SPL"
         },
         {
@@ -15348,17 +15391,6 @@
                 "ohmsPerCoil": 4.0
             },
             "cartId": "50668154847400",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47975_Kicker_44L7S124.aspx",
-                    "priceCents": 28496,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 2
-                    },
-                    "cartId": "47975"
-                }
-            ],
             "tier": "Mid-level SPL"
         },
         {
@@ -15376,17 +15408,6 @@
                 "ohmsPerCoil": 2.0
             },
             "cartId": "51691354194088",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47972_Kicker_44L7S152.aspx",
-                    "priceCents": 35996,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 3
-                    },
-                    "cartId": "47972"
-                }
-            ],
             "tier": "Mid-level SPL"
         },
         {
@@ -15404,17 +15425,6 @@
                 "ohmsPerCoil": 2.0
             },
             "cartId": "53177408356520",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47978_Kicker_44L7S82.aspx",
-                    "priceCents": 16496,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 3
-                    },
-                    "cartId": "47978"
-                }
-            ],
             "tier": "Mid-level SPL"
         },
         {
@@ -15432,17 +15442,6 @@
                 "ohmsPerCoil": 4.0
             },
             "cartId": "48268268732584",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_47979_Kicker_44L7S84.aspx",
-                    "priceCents": 16496,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 4
-                    },
-                    "cartId": "47979"
-                }
-            ],
             "tier": "Mid-level SPL"
         },
         {
@@ -15460,17 +15459,6 @@
                 "ohmsPerCoil": 2.0
             },
             "cartId": "53116161097896",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_52551_Kicker_45L7R102.aspx",
-                    "priceCents": 17996,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 1
-                    },
-                    "cartId": "52551"
-                }
-            ],
             "tier": "Mid-level SPL"
         },
         {
@@ -15488,17 +15476,6 @@
                 "ohmsPerCoil": 4.0
             },
             "cartId": "53115791671464",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_52552_Kicker_45L7R104.aspx",
-                    "priceCents": 17996,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 1
-                    },
-                    "cartId": "52552"
-                }
-            ],
             "tier": "Mid-level SPL"
         },
         {
@@ -15516,17 +15493,6 @@
                 "ohmsPerCoil": 2.0
             },
             "cartId": "49099632804008",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_52549_Kicker_45L7R122.aspx",
-                    "priceCents": 20296,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 1
-                    },
-                    "cartId": "52549"
-                }
-            ],
             "tier": "Mid-level SPL"
         },
         {
@@ -15612,13 +15578,6 @@
                 "ohmsPerCoil": 2.0
             },
             "cartId": "53114204029096",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_52677_Kicker_46L7T82.aspx",
-                    "priceCents": 16496,
-                    "cartId": "52677"
-                }
-            ],
             "tier": "Mid-level SPL"
         },
         {
@@ -15636,17 +15595,6 @@
                 "ohmsPerCoil": 4.0
             },
             "cartId": "53114657243304",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_52678_Kicker_46L7T84.aspx",
-                    "priceCents": 16496,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 1
-                    },
-                    "cartId": "52678"
-                }
-            ],
             "tier": "Mid-level SPL"
         },
         {
@@ -15698,17 +15646,6 @@
                 "ohmsPerCoil": 2.0
             },
             "cartId": "45869339672744",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_78308_Kicker_48CWR122.aspx",
-                    "priceCents": 14296,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 2
-                    },
-                    "cartId": "78308"
-                }
-            ],
             "tier": "Budget SPL"
         },
         {
@@ -15880,17 +15817,6 @@
                 "ohmsPerCoil": 2.0
             },
             "cartId": "46000486940840",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_78305_Kicker_48CWRT82.aspx",
-                    "priceCents": 14296,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 1
-                    },
-                    "cartId": "78305"
-                }
-            ],
             "tier": "Budget SPL"
         },
         {
@@ -15993,13 +15919,6 @@
                 "ohmsPerCoil": 1.0
             },
             "cartId": "46071189569704",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_89328_Kicker_49L7X151.aspx",
-                    "priceCents": 79999,
-                    "cartId": "89328"
-                }
-            ],
             "tier": "Competition SPL"
         },
         {
@@ -16068,13 +15987,6 @@
                 "ohmsPerCoil": 1.0
             },
             "cartId": "52200629108904",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_96664_Kicker_49L7X81.aspx",
-                    "priceCents": 44999,
-                    "cartId": "96664"
-                }
-            ],
             "tier": "Competition SPL"
         },
         {
@@ -16214,17 +16126,6 @@
                 "ohmsPerCoil": 4.0
             },
             "cartId": "46011311063208",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_92636_Kicker_50CWCD84.aspx",
-                    "priceCents": 7496,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 1
-                    },
-                    "cartId": "92636"
-                }
-            ],
             "tier": "Budget SPL"
         },
         {
@@ -16296,17 +16197,6 @@
                 "ohmsPerCoil": 4.0
             },
             "cartId": "47138341814440",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_92635_Kicker_50CWCS84.aspx",
-                    "priceCents": 7496,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 1
-                    },
-                    "cartId": "92635"
-                }
-            ],
             "tier": "Budget SPL"
         },
         {
@@ -16358,13 +16248,6 @@
                 "ohmsPerCoil": 4.0
             },
             "cartId": "48978097537192",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_92582_Kicker_51CWQ104.aspx",
-                    "priceCents": 29999,
-                    "cartId": "92582"
-                }
-            ],
             "tier": "Mid-level SPL"
         },
         {
@@ -16382,13 +16265,6 @@
                 "ohmsPerCoil": 2.0
             },
             "cartId": "49402721927336",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_92579_Kicker_51CWQ122.aspx",
-                    "priceCents": 34999,
-                    "cartId": "92579"
-                }
-            ],
             "tier": "Mid-level SPL"
         },
         {
@@ -16525,13 +16401,6 @@
                 "ohmsPerCoil": 2.0
             },
             "cartId": "53216740868264",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_94778_Kicker_52CVT102.aspx",
-                    "priceCents": 17999,
-                    "cartId": "94778"
-                }
-            ],
             "tier": "Budget SPL"
         },
         {
@@ -17642,7 +17511,7 @@
             "id": "skar-evl-10-d2",
             "brand": "Skar Audio",
             "model": "EVL-10 D2",
-            "priceCents": 17249,
+            "priceCents": 19549,
             "sourceUrl": "https://www.skaraudio.com/products/evl-10-inch-car-subwoofer?variant=EVL-10%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/EVL-10%20D2/webp/EVL-10%20D2-1.webp",
             "specs": {
@@ -17665,7 +17534,7 @@
             "id": "skar-evl-10-d4",
             "brand": "Skar Audio",
             "model": "EVL-10 D4",
-            "priceCents": 17249,
+            "priceCents": 19549,
             "sourceUrl": "https://www.skaraudio.com/products/evl-10-inch-car-subwoofer?variant=EVL-10%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/EVL-10%20D4/webp/EVL-10%20D4-1.webp",
             "specs": {
@@ -17688,7 +17557,7 @@
             "id": "skar-evl-12-d2",
             "brand": "Skar Audio",
             "model": "EVL-12 D2",
-            "priceCents": 19499,
+            "priceCents": 22099,
             "sourceUrl": "https://www.skaraudio.com/products/evl-12-inch-car-subwoofer?variant=EVL-12%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/EVL-12%20D2/webp/EVL-12%20D2-1.webp",
             "specs": {
@@ -17707,7 +17576,7 @@
             "id": "skar-evl-12-d4",
             "brand": "Skar Audio",
             "model": "EVL-12 D4",
-            "priceCents": 19499,
+            "priceCents": 22099,
             "sourceUrl": "https://www.skaraudio.com/products/evl-12-inch-car-subwoofer?variant=EVL-12%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/EVL-12%20D4/webp/EVL-12%20D4-1.webp",
             "specs": {
@@ -17726,7 +17595,7 @@
             "id": "skar-evl-15-d2",
             "brand": "Skar Audio",
             "model": "EVL-15 D2",
-            "priceCents": 22499,
+            "priceCents": 25499,
             "sourceUrl": "https://www.skaraudio.com/products/evl-15-inch-car-subwoofer?variant=EVL-15%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/EVL-15%20D2/webp/EVL-15%20D2-1.webp",
             "specs": {
@@ -17745,7 +17614,7 @@
             "id": "skar-evl-15-d4",
             "brand": "Skar Audio",
             "model": "EVL-15 D4",
-            "priceCents": 22499,
+            "priceCents": 25499,
             "sourceUrl": "https://www.skaraudio.com/products/evl-15-inch-car-subwoofer?variant=EVL-15%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/EVL-15%20D4/webp/EVL-15%20D4-1.webp",
             "specs": {
@@ -17764,7 +17633,7 @@
             "id": "skar-evl-8-d2",
             "brand": "Skar Audio",
             "model": "EVL-8 D2",
-            "priceCents": 12749,
+            "priceCents": 14449,
             "sourceUrl": "https://www.skaraudio.com/products/evl-8-inch-car-subwoofer?variant=EVL-8%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/EVL-8%20D2/webp/EVL-8%20D2-1.webp",
             "specs": {
@@ -17783,7 +17652,7 @@
             "id": "skar-evl-8-d4",
             "brand": "Skar Audio",
             "model": "EVL-8 D4",
-            "priceCents": 12749,
+            "priceCents": 14449,
             "sourceUrl": "https://www.skaraudio.com/products/evl-8-inch-car-subwoofer?variant=EVL-8%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/EVL-8%20D4/webp/EVL-8%20D4-1.webp",
             "specs": {
@@ -17802,7 +17671,7 @@
             "id": "skar-sdr-10-d2",
             "brand": "Skar Audio",
             "model": "SDR-10 D2",
-            "priceCents": 8549,
+            "priceCents": 9689,
             "sourceUrl": "https://www.skaraudio.com/products/sdr-10-inch-car-subwoofer?variant=SDR-10%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/SDR-10%20D2/webp/SDR-10%20D2-1.webp",
             "specs": {
@@ -17825,7 +17694,7 @@
             "id": "skar-sdr-10-d4",
             "brand": "Skar Audio",
             "model": "SDR-10 D4",
-            "priceCents": 8549,
+            "priceCents": 9689,
             "sourceUrl": "https://www.skaraudio.com/products/sdr-10-inch-car-subwoofer?variant=SDR-10%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/SDR-10%20D4/webp/SDR-10%20D4-1.webp",
             "specs": {
@@ -17848,7 +17717,7 @@
             "id": "skar-sdr-12-d2",
             "brand": "Skar Audio",
             "model": "SDR-12 D2",
-            "priceCents": 9974,
+            "priceCents": 11304,
             "sourceUrl": "https://www.skaraudio.com/products/sdr-12-inch-car-subwoofer?variant=SDR-12%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/SDR-12%20D2/webp/SDR-12%20D2-1.webp",
             "specs": {
@@ -17867,7 +17736,7 @@
             "id": "skar-sdr-12-d4",
             "brand": "Skar Audio",
             "model": "SDR-12 D4",
-            "priceCents": 9974,
+            "priceCents": 11304,
             "sourceUrl": "https://www.skaraudio.com/products/sdr-12-inch-car-subwoofer?variant=SDR-12%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/SDR-12%20D4/webp/SDR-12%20D4-1.webp",
             "specs": {
@@ -17886,7 +17755,7 @@
             "id": "skar-sdr-15-d2",
             "brand": "Skar Audio",
             "model": "SDR-15 D2",
-            "priceCents": 11849,
+            "priceCents": 13429,
             "sourceUrl": "https://www.skaraudio.com/products/sdr-15-inch-car-subwoofer?variant=SDR-15%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/SDR-15%20D2/webp/SDR-15%20D2-1.webp",
             "specs": {
@@ -17905,7 +17774,7 @@
             "id": "skar-sdr-15-d4",
             "brand": "Skar Audio",
             "model": "SDR-15 D4",
-            "priceCents": 11849,
+            "priceCents": 13429,
             "sourceUrl": "https://www.skaraudio.com/products/sdr-15-inch-car-subwoofer?variant=SDR-15%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/SDR-15%20D4/webp/SDR-15%20D4-1.webp",
             "specs": {
@@ -17924,7 +17793,7 @@
             "id": "skar-sdr-8-d2",
             "brand": "Skar Audio",
             "model": "SDR-8 D2",
-            "priceCents": 5999,
+            "priceCents": 6799,
             "sourceUrl": "https://www.skaraudio.com/products/sdr-8-inch-car-subwoofer?variant=SDR-8%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/SDR-8%20D2/webp/SDR-8%20D2-1.webp",
             "specs": {
@@ -17943,7 +17812,7 @@
             "id": "skar-sdr-8-d4",
             "brand": "Skar Audio",
             "model": "SDR-8 D4",
-            "priceCents": 5999,
+            "priceCents": 6799,
             "sourceUrl": "https://www.skaraudio.com/products/sdr-8-inch-car-subwoofer?variant=SDR-8%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/SDR-8%20D4/webp/SDR-8%20D4-1.webp",
             "specs": {
@@ -17962,7 +17831,7 @@
             "id": "skar-svr-10-d2",
             "brand": "Skar Audio",
             "model": "SVR-10 D2",
-            "priceCents": 11399,
+            "priceCents": 12919,
             "sourceUrl": "https://www.skaraudio.com/products/svr-10-inch-car-subwoofer?variant=SVR-10%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/SVR-10%20D2/webp/SVR-10%20D2-1.webp",
             "specs": {
@@ -17985,7 +17854,7 @@
             "id": "skar-svr-10-d4",
             "brand": "Skar Audio",
             "model": "SVR-10 D4",
-            "priceCents": 11399,
+            "priceCents": 12919,
             "sourceUrl": "https://www.skaraudio.com/products/svr-10-inch-car-subwoofer?variant=SVR-10%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/SVR-10%20D4/webp/SVR-10%20D4-1.webp",
             "specs": {
@@ -18008,7 +17877,7 @@
             "id": "skar-svr-12-d2",
             "brand": "Skar Audio",
             "model": "SVR-12 D2",
-            "priceCents": 12899,
+            "priceCents": 14619,
             "sourceUrl": "https://www.skaraudio.com/products/svr-12-inch-car-subwoofer?variant=SVR-12%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/SVR-12%20D2/webp/SVR-12%20D2-1.webp",
             "specs": {
@@ -18027,7 +17896,7 @@
             "id": "skar-svr-12-d4",
             "brand": "Skar Audio",
             "model": "SVR-12 D4",
-            "priceCents": 12899,
+            "priceCents": 14619,
             "sourceUrl": "https://www.skaraudio.com/products/svr-12-inch-car-subwoofer?variant=SVR-12%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/SVR-12%20D4/webp/SVR-12%20D4-1.webp",
             "specs": {
@@ -18046,7 +17915,7 @@
             "id": "skar-svr-8-d2",
             "brand": "Skar Audio",
             "model": "SVR-8 D2",
-            "priceCents": 8099,
+            "priceCents": 9179,
             "sourceUrl": "https://www.skaraudio.com/products/svr-8-inch-800-watt-max-power-car-subwoofer?variant=SVR-8%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/SVR-8%20D2/webp/SVR-8%20D2-1.webp",
             "specs": {
@@ -18065,7 +17934,7 @@
             "id": "skar-svr-8-d4",
             "brand": "Skar Audio",
             "model": "SVR-8 D4",
-            "priceCents": 8099,
+            "priceCents": 9179,
             "sourceUrl": "https://www.skaraudio.com/products/svr-8-inch-800-watt-max-power-car-subwoofer?variant=SVR-8%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/SVR-8%20D4/webp/SVR-8%20D4-1.webp",
             "specs": {
@@ -18084,7 +17953,7 @@
             "id": "skar-vd-10-d2",
             "brand": "Skar Audio",
             "model": "VD-10 D2",
-            "priceCents": 8399,
+            "priceCents": 9519,
             "sourceUrl": "https://www.skaraudio.com/products/vd-10-inch-car-subwoofer?variant=VD-10%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VD-10%20D2/webp/VD-10%20D2-1.webp",
             "specs": {
@@ -18107,7 +17976,7 @@
             "id": "skar-vd-10-d4",
             "brand": "Skar Audio",
             "model": "VD-10 D4",
-            "priceCents": 8399,
+            "priceCents": 9519,
             "sourceUrl": "https://www.skaraudio.com/products/vd-10-inch-car-subwoofer?variant=VD-10%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VD-10%20D4/webp/VD-10%20D4-1.webp",
             "specs": {
@@ -18130,7 +17999,7 @@
             "id": "skar-vd-12-d2",
             "brand": "Skar Audio",
             "model": "VD-12 D2",
-            "priceCents": 9749,
+            "priceCents": 11049,
             "sourceUrl": "https://www.skaraudio.com/products/vd-12-inch-car-subwoofer?variant=VD-12%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VD-12%20D2/webp/VD-12%20D2-1.webp",
             "specs": {
@@ -18149,7 +18018,7 @@
             "id": "skar-vd-12-d4",
             "brand": "Skar Audio",
             "model": "VD-12 D4",
-            "priceCents": 9749,
+            "priceCents": 11049,
             "sourceUrl": "https://www.skaraudio.com/products/vd-12-inch-car-subwoofer?variant=VD-12%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VD-12%20D4/webp/VD-12%20D4-1.webp",
             "specs": {
@@ -18168,7 +18037,7 @@
             "id": "skar-vd-8-d2",
             "brand": "Skar Audio",
             "model": "VD-8 D2",
-            "priceCents": 7499,
+            "priceCents": 8499,
             "sourceUrl": "https://www.skaraudio.com/products/vd-8-inch-car-subwoofer?variant=VD-8%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VD-8%20D2/webp/VD-8%20D2-1.webp",
             "specs": {
@@ -18187,7 +18056,7 @@
             "id": "skar-vd-8-d4",
             "brand": "Skar Audio",
             "model": "VD-8 D4",
-            "priceCents": 7499,
+            "priceCents": 8499,
             "sourceUrl": "https://www.skaraudio.com/products/vd-8-inch-car-subwoofer?variant=VD-8%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VD-8%20D4/webp/VD-8%20D4-1.webp",
             "specs": {
@@ -18206,7 +18075,7 @@
             "id": "skar-vs-10-d2",
             "brand": "Skar Audio",
             "model": "VS-10 D2",
-            "priceCents": 9899,
+            "priceCents": 11219,
             "sourceUrl": "https://www.skaraudio.com/products/vs-10-1000-watt-shallow-mount-10-inch-car-subwoofer?variant=VS-10%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VS-10%20D2/webp/VS-10%20D2-1.webp",
             "specs": {
@@ -18229,7 +18098,7 @@
             "id": "skar-vs-10-d4",
             "brand": "Skar Audio",
             "model": "VS-10 D4",
-            "priceCents": 9899,
+            "priceCents": 11219,
             "sourceUrl": "https://www.skaraudio.com/products/vs-10-1000-watt-shallow-mount-10-inch-car-subwoofer?variant=VS-10%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VS-10%20D4/webp/VS-10%20D4-1.webp",
             "specs": {
@@ -18252,7 +18121,7 @@
             "id": "skar-vs-12-d2",
             "brand": "Skar Audio",
             "model": "VS-12 D2",
-            "priceCents": 10874,
+            "priceCents": 12324,
             "sourceUrl": "https://www.skaraudio.com/products/vs-12-1000-watt-shallow-mount-12-inch-car-subwoofer?variant=VS-12%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VS-12%20D2/webp/VS-12%20D2-1.webp",
             "specs": {
@@ -18271,7 +18140,7 @@
             "id": "skar-vs-12-d4",
             "brand": "Skar Audio",
             "model": "VS-12 D4",
-            "priceCents": 10874,
+            "priceCents": 12324,
             "sourceUrl": "https://www.skaraudio.com/products/vs-12-1000-watt-shallow-mount-12-inch-car-subwoofer?variant=VS-12%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VS-12%20D4/webp/VS-12%20D4-1.webp",
             "specs": {
@@ -18290,7 +18159,7 @@
             "id": "skar-vxf-12-d2",
             "brand": "Skar Audio",
             "model": "VXF-12 D2",
-            "priceCents": 26999,
+            "priceCents": 30599,
             "sourceUrl": "https://www.skaraudio.com/products/vxf-12-inch-car-subwoofer?variant=VXF-12%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VXF-12%20D2/webp/VXF-12%20D2-1.webp",
             "specs": {
@@ -18313,7 +18182,7 @@
             "id": "skar-vxf-12-d4",
             "brand": "Skar Audio",
             "model": "VXF-12 D4",
-            "priceCents": 26999,
+            "priceCents": 30599,
             "sourceUrl": "https://www.skaraudio.com/products/vxf-12-inch-car-subwoofer?variant=VXF-12%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VXF-12%20D4/webp/VXF-12%20D4-1.webp",
             "specs": {
@@ -18336,7 +18205,7 @@
             "id": "skar-vxf-15-d2",
             "brand": "Skar Audio",
             "model": "VXF-15 D2",
-            "priceCents": 28499,
+            "priceCents": 32299,
             "sourceUrl": "https://www.skaraudio.com/products/vxf-15-inch-car-subwoofer?variant=VXF-15%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VXF-15%20D2/webp/VXF-15%20D2-1.webp",
             "specs": {
@@ -18355,7 +18224,7 @@
             "id": "skar-vxf-15-d4",
             "brand": "Skar Audio",
             "model": "VXF-15 D4",
-            "priceCents": 28499,
+            "priceCents": 32299,
             "sourceUrl": "https://www.skaraudio.com/products/vxf-15-inch-car-subwoofer?variant=VXF-15%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VXF-15%20D4/webp/VXF-15%20D4-1.webp",
             "specs": {
@@ -18374,7 +18243,7 @@
             "id": "skar-zvx-12v2-d1",
             "brand": "Skar Audio",
             "model": "ZVX-12v2 D1",
-            "priceCents": 32999,
+            "priceCents": 37399,
             "sourceUrl": "https://www.skaraudio.com/products/zvx-12v2-12-inch-car-subwoofer?variant=ZVX-12v2%20D1",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/ZVX-12v2%20D1/webp/ZVX-12v2%20D1-1.webp",
             "specs": {
@@ -18396,7 +18265,7 @@
             "id": "skar-zvx-12v2-d2",
             "brand": "Skar Audio",
             "model": "ZVX-12v2 D2",
-            "priceCents": 32999,
+            "priceCents": 37399,
             "sourceUrl": "https://www.skaraudio.com/products/zvx-12v2-12-inch-car-subwoofer?variant=ZVX-12v2%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/ZVX-12v2%20D2/webp/ZVX-12v2%20D2-1.webp",
             "specs": {
@@ -18418,7 +18287,7 @@
             "id": "skar-zvx-15v2-d1",
             "brand": "Skar Audio",
             "model": "ZVX-15v2 D1",
-            "priceCents": 35999,
+            "priceCents": 40799,
             "sourceUrl": "https://www.skaraudio.com/products/zvx-15v2-15-inch-car-subwoofer?variant=ZVX-15v2%20D1",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/ZVX-15v2%20D1/webp/ZVX-15v2%20D1-1.webp",
             "specs": {
@@ -18436,7 +18305,7 @@
             "id": "skar-zvx-15v2-d2",
             "brand": "Skar Audio",
             "model": "ZVX-15v2 D2",
-            "priceCents": 35999,
+            "priceCents": 40799,
             "sourceUrl": "https://www.skaraudio.com/products/zvx-15v2-15-inch-car-subwoofer?variant=ZVX-15v2%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/ZVX-15v2%20D2/webp/ZVX-15v2%20D2-1.webp",
             "specs": {
@@ -18454,7 +18323,7 @@
             "id": "skar-zvx-8-d2",
             "brand": "Skar Audio",
             "model": "ZVX-8 D2",
-            "priceCents": 15749,
+            "priceCents": 17849,
             "sourceUrl": "https://www.skaraudio.com/products/zvx-8-inch-car-subwoofer?variant=ZVX-8%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/ZVX-8%20D2/webp/ZVX-8%20D2-1.webp",
             "specs": {
@@ -18473,7 +18342,7 @@
             "id": "skar-zvx-8-d4",
             "brand": "Skar Audio",
             "model": "ZVX-8 D4",
-            "priceCents": 15749,
+            "priceCents": 17849,
             "sourceUrl": "https://www.skaraudio.com/products/zvx-8-inch-car-subwoofer?variant=ZVX-8%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/ZVX-8%20D4/webp/ZVX-8%20D4-1.webp",
             "specs": {
@@ -18528,23 +18397,6 @@
                 "count": 5
             },
             "cartId": "45386391093558",
-            "tier": "Budget SPL"
-        },
-        {
-            "id": "sundown-e-series-v4-10-d4",
-            "brand": "Sundown Audio",
-            "model": "E-Series V.4 10\" D4",
-            "priceCents": 19199,
-            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-series-v-4-10-500w-car-audio-subwoofer-sub?variant=45386391060790",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/e-series-v4-10-500w-subwoofer-125052.png?v=1689636897&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 10,
-                "rmsWatts": 750,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 4.0
-            },
-            "cartId": "45386391060790",
             "tier": "Budget SPL"
         },
         {
@@ -19143,23 +18995,6 @@
                 "count": 2
             },
             "cartId": "45386665361718",
-            "tier": "Mid-level SPL"
-        },
-        {
-            "id": "sundown-sa-series-v2-10-d4",
-            "brand": "Sundown Audio",
-            "model": "SA-Series v.2 10\" D4",
-            "priceCents": 32799,
-            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sa-series-v-2-10-1000w-car-audio-subwoofer-sub?variant=45386665328950",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sa-series-v2-10-1000w-subwoofer-585676.png?v=1689636894&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 10,
-                "rmsWatts": 1250,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 4.0
-            },
-            "cartId": "45386665328950",
             "tier": "Mid-level SPL"
         },
         {
@@ -21577,7 +21412,7 @@
             "id": "down4sound-jp53",
             "brand": "Down4Sound",
             "model": "JP53",
-            "priceCents": 72624,
+            "priceCents": 65625,
             "sourceUrl": "https://www.down4soundshop.com/down4sound-jp53-orange-5300w-rms-amplifier/",
             "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/21243/64092/down4sound-down4sound-jp53-orange-or-5300w-rms-amplifier__49605.1732133727.jpg?c=2",
             "specs": {
@@ -21634,9 +21469,9 @@
             "id": "down4sound-jp63",
             "brand": "Down4Sound",
             "model": "JP63",
-            "priceCents": 82999,
-            "sourceUrl": "https://www.down4soundshop.com/down4sound-jp63-orange-6300w-rms-amplifier/",
-            "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/20701/60790/down4sound-down4sound-jp63-orange-or-6300w-rms-amplifier__20888.1703035597.jpg?c=2",
+            "priceCents": 75000,
+            "sourceUrl": "https://www.down4soundshop.com/down4sound-jp63-red-6300w-rms-amplifier/",
+            "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/20699/60885/down4sound-down4sound-jp63-red-or-6300w-rms-amplifier__20640.1703035596.jpg?c=2",
             "specs": {
                 "type": "amplifier",
                 "channels": 1,
@@ -24342,17 +24177,6 @@
                 "fuseAmps": 80
             },
             "cartId": "68452092510529",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_25824_Rockford_Fosgate_T500-1BDCP.aspx",
-                    "priceCents": 54999,
-                    "rating": {
-                        "stars": 5.0,
-                        "count": 1
-                    },
-                    "cartId": "25824"
-                }
-            ],
             "tier": "High-end SQ"
         },
         {
@@ -24415,7 +24239,7 @@
             "id": "skar-rp-1200-1d",
             "brand": "Skar Audio",
             "model": "RP-1200.1D",
-            "priceCents": 15374,
+            "priceCents": 17424,
             "sourceUrl": "https://www.skaraudio.com/products/rp-1200-1d-car-amplifier",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/RP-1200.1D/webp/RP-1200.1D-1.webp",
             "specs": {
@@ -24448,7 +24272,7 @@
             "id": "skar-rp-150-4ab",
             "brand": "Skar Audio",
             "model": "RP-150.4AB",
-            "priceCents": 19124,
+            "priceCents": 21674,
             "sourceUrl": "https://www.skaraudio.com/products/rp-150-4ab-car-amplifier",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/RP-150.4AB/webp/RP-150.4AB-1.webp",
             "specs": {
@@ -24477,7 +24301,7 @@
             "id": "skar-rp-1500-1d",
             "brand": "Skar Audio",
             "model": "RP-1500.1D",
-            "priceCents": 18749,
+            "priceCents": 21249,
             "sourceUrl": "https://www.skaraudio.com/products/rp-1500-1d-car-amplifier",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/RP-1500.1D/webp/RP-1500.1D-1.webp",
             "specs": {
@@ -24510,7 +24334,7 @@
             "id": "skar-rp-2000-1d",
             "brand": "Skar Audio",
             "model": "RP-2000.1D",
-            "priceCents": 23249,
+            "priceCents": 26349,
             "sourceUrl": "https://www.skaraudio.com/products/rp-2000-1d-car-amplifier",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/RP-2000.1D/webp/RP-2000.1D-1.webp",
             "specs": {
@@ -24543,7 +24367,7 @@
             "id": "skar-rp-350-1d",
             "brand": "Skar Audio",
             "model": "RP-350.1D",
-            "priceCents": 10124,
+            "priceCents": 11474,
             "sourceUrl": "https://www.skaraudio.com/products/rp-350-1d-car-amplifier",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/RP-350.1D/webp/RP-350.1D-1.webp",
             "specs": {
@@ -24576,7 +24400,7 @@
             "id": "skar-rp-3500-1d",
             "brand": "Skar Audio",
             "model": "RP-3500.1D",
-            "priceCents": 44249,
+            "priceCents": 50149,
             "sourceUrl": "https://www.skaraudio.com/products/rp-3500-1d-car-amplifier",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/RP-3500.1D/webp/RP-3500.1D-1.webp",
             "specs": {
@@ -24609,7 +24433,7 @@
             "id": "skar-rp-75-4ab",
             "brand": "Skar Audio",
             "model": "RP-75.4AB",
-            "priceCents": 14624,
+            "priceCents": 16574,
             "sourceUrl": "https://www.skaraudio.com/products/rp-75-4ab-car-amplifier",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/RP-75.4AB/webp/RP-75.4AB-1.webp",
             "specs": {
@@ -24638,7 +24462,7 @@
             "id": "skar-rp-800-1d",
             "brand": "Skar Audio",
             "model": "RP-800.1D",
-            "priceCents": 13874,
+            "priceCents": 15724,
             "sourceUrl": "https://www.skaraudio.com/products/rp-800-1d-car-amplifier",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/RP-800.1D/webp/RP-800.1D-1.webp",
             "specs": {
@@ -24671,7 +24495,7 @@
             "id": "skar-sa-1000-1d",
             "brand": "Skar Audio",
             "model": "SA-1000.1D",
-            "priceCents": 21749,
+            "priceCents": 24649,
             "sourceUrl": "https://www.skaraudio.com/products/sa-10001d-car-amplifier",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/SA-1000.1D/webp/SA-1000.1D-1.webp",
             "specs": {
@@ -24704,7 +24528,7 @@
             "id": "skar-sa-125-4d",
             "brand": "Skar Audio",
             "model": "SA-125.4D",
-            "priceCents": 21749,
+            "priceCents": 24649,
             "sourceUrl": "https://www.skaraudio.com/products/sa-1254d-car-amplifier",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/SA-125.4D/webp/SA-125.4D-1.webp",
             "specs": {
@@ -24733,7 +24557,7 @@
             "id": "skar-sa-1500-1d",
             "brand": "Skar Audio",
             "model": "SA-1500.1D",
-            "priceCents": 24749,
+            "priceCents": 28049,
             "sourceUrl": "https://www.skaraudio.com/products/sa-15001d-car-amplifier",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/SA-1500.1D/webp/SA-1500.1D-1.webp",
             "specs": {
@@ -24766,7 +24590,7 @@
             "id": "skar-sa-50-4d",
             "brand": "Skar Audio",
             "model": "SA-50.4D",
-            "priceCents": 14999,
+            "priceCents": 16999,
             "sourceUrl": "https://www.skaraudio.com/products/sa-504d-car-amplifier",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/SA-50.4D/webp/SA-50.4D-1.webp",
             "specs": {
@@ -24795,7 +24619,7 @@
             "id": "skar-sk-m4004d",
             "brand": "Skar Audio",
             "model": "SK-M4004D",
-            "priceCents": 16499,
+            "priceCents": 18699,
             "sourceUrl": "https://www.skaraudio.com/products/sk-m4004d-car-amplifier",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/SK-M4004D/webp/SK-M4004D-1.webp",
             "specs": {
@@ -24824,7 +24648,7 @@
             "id": "skar-sk-m5001d",
             "brand": "Skar Audio",
             "model": "SK-M5001D",
-            "priceCents": 11999,
+            "priceCents": 13599,
             "sourceUrl": "https://www.skaraudio.com/products/sk-m5001d-car-amplifier",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifiers/SK-M5001D/webp/SK-M5001D-1.webp",
             "specs": {
@@ -25783,7 +25607,7 @@
             },
             "rating": {
                 "stars": 5.0,
-                "count": 3
+                "count": 4
             }
         },
         {
@@ -26042,7 +25866,7 @@
             "id": "prv-dsp-2-4x-team",
             "brand": "PRV Audio",
             "model": "DSP 2.4X TEAM",
-            "priceCents": 6292,
+            "priceCents": 6991,
             "sourceUrl": "https://prvaudio.com/products/dsp-2-4x-team/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2025/10/DSP-2.4X-TEAM-Main-Image.jpg",
             "specs": {
@@ -26061,7 +25885,7 @@
             "id": "prv-dsp-2-8x",
             "brand": "PRV Audio",
             "model": "DSP 2.8X",
-            "priceCents": 7732,
+            "priceCents": 8591,
             "sourceUrl": "https://prvaudio.com/products/dsp-2-8x-car-audio-digital-signal-processor/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2020/05/DSP2-8X-Diagonal-View-a.jpg",
             "specs": {
@@ -26080,7 +25904,7 @@
             "id": "prv-dsp-2-8x-team",
             "brand": "PRV Audio",
             "model": "DSP 2.8X TEAM",
-            "priceCents": 8992,
+            "priceCents": 9991,
             "sourceUrl": "https://prvaudio.com/products/dsp-2-8x-team/",
             "imageUrl": "https://prvaudio.com/wp-content/uploads/2025/10/DSP2.8X-TEAM-Main-Image.jpg",
             "specs": {
@@ -26303,7 +26127,14 @@
                 "maxInputWatts": 400,
                 "remoteTurnOn": true
             },
-            "cartId": "45059017441601"
+            "cartId": "45059017441601",
+            "offers": [
+                {
+                    "sourceUrl": "https://www.audiocontrol.com/products/lc2i-pro-2-channel-line-output-converter-accubass",
+                    "priceCents": 16900,
+                    "cartId": "42131429031996"
+                }
+            ]
         },
         {
             "id": "audiocontrol-lc5ipro",
@@ -71400,6 +71231,31 @@
             "cartId": "44857460719705"
         },
         {
+            "id": "proline-x-sundown-audio-sa-12-dual-sealed-12-wedge",
+            "brand": "Proline X",
+            "model": "Sundown Audio SA-12 Dual Sealed 12\" Wedge",
+            "priceCents": 39999,
+            "sourceUrl": "https://audiointensity.com/products/performance-optimized-wedge-sealed-dual-12-enclosure-sundown-audio-sa-12",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/PO_12D-S_W_SA12_Front.jpg?v=1796148668&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 12,
+                "subCount": 2,
+                "boxType": "Sealed",
+                "netCuFt": 2.0,
+                "widthInches": 30.0,
+                "heightInches": 15.0,
+                "depthInches": 16.55,
+                "material": "MDF",
+                "shape": "Wedge",
+                "builtFor": {
+                    "brand": "Sundown Audio",
+                    "model": "SA-12"
+                }
+            },
+            "cartId": "48053398437977"
+        },
+        {
             "id": "proline-x-sundown-audio-sa-12-ported-12-professional-series",
             "brand": "Proline X",
             "model": "Sundown Audio SA-12 Ported 12\" Professional Series",
@@ -71472,6 +71328,31 @@
             "cartId": "47357325705305"
         },
         {
+            "id": "proline-x-sundown-audio-sa-classic-15-dual-sealed-15-wedge",
+            "brand": "Proline X",
+            "model": "Sundown Audio SA-Classic 15 Dual Sealed 15\" Wedge",
+            "priceCents": 62999,
+            "sourceUrl": "https://audiointensity.com/products/performance-optimized-wedge-sealed-dual-15-enclosure-sundown-audio-sa-classic-15",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/PO_15D-S_W_SAC15_Front.jpg?v=1796149099&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 15,
+                "subCount": 2,
+                "boxType": "Sealed",
+                "netCuFt": 3.0,
+                "widthInches": 34.0,
+                "heightInches": 18.0,
+                "depthInches": 17.23,
+                "material": "MDF",
+                "shape": "Wedge",
+                "builtFor": {
+                    "brand": "Sundown Audio",
+                    "model": "SA-Classic 15"
+                }
+            },
+            "cartId": "48053437988953"
+        },
+        {
             "id": "proline-x-sundown-audio-sa-classic-15-ported-15-wedge",
             "brand": "Proline X",
             "model": "Sundown Audio SA-Classic 15 Ported 15\" Wedge",
@@ -71496,6 +71377,31 @@
             "cartId": "44853132656729"
         },
         {
+            "id": "proline-x-sundown-audio-sa-classic-15-sealed-15-wedge",
+            "brand": "Proline X",
+            "model": "Sundown Audio SA-Classic 15 Sealed 15\" Wedge",
+            "priceCents": 39999,
+            "sourceUrl": "https://audiointensity.com/products/performance-optimized-wedge-sealed-15-enclosure-sundown-audio-sa-classic-15",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/PO_15-S_W_SAC15_Front.jpg?v=1796148966&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 15,
+                "subCount": 1,
+                "boxType": "Sealed",
+                "netCuFt": 1.5,
+                "widthInches": 22.0,
+                "heightInches": 18.0,
+                "depthInches": 15.16,
+                "material": "MDF",
+                "shape": "Wedge",
+                "builtFor": {
+                    "brand": "Sundown Audio",
+                    "model": "SA-Classic 15"
+                }
+            },
+            "cartId": "48053428551769"
+        },
+        {
             "id": "proline-x-sundown-audio-sa-series-v2-10-ported-10-professional-series",
             "brand": "Proline X",
             "model": "Sundown Audio SA-Series v.2 10 Ported 10\" Professional Series",
@@ -71516,6 +71422,31 @@
                 }
             },
             "cartId": "44853116371033"
+        },
+        {
+            "id": "proline-x-sundown-audio-sa-series-v2-15-dual-sealed-15-wedge",
+            "brand": "Proline X",
+            "model": "Sundown Audio SA-Series v.2 15 Dual Sealed 15\" Wedge",
+            "priceCents": 62999,
+            "sourceUrl": "https://audiointensity.com/products/performance-optimized-wedge-sealed-dual-15-enclosure-sundown-audio-sa-series-v-2-15",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/PO_15D-S_W_SA15_Front.jpg?v=1796149032&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 15,
+                "subCount": 2,
+                "boxType": "Sealed",
+                "netCuFt": 4.0,
+                "widthInches": 36.0,
+                "heightInches": 18.0,
+                "depthInches": 19.76,
+                "material": "MDF",
+                "shape": "Wedge",
+                "builtFor": {
+                    "brand": "Sundown Audio",
+                    "model": "SA-Series v.2 15"
+                }
+            },
+            "cartId": "48053433401433"
         },
         {
             "id": "proline-x-sundown-audio-sa-series-v2-15-ported-15-wedge",
@@ -71540,6 +71471,31 @@
                 }
             },
             "cartId": "44853132722265"
+        },
+        {
+            "id": "proline-x-sundown-audio-sa-series-v2-15-sealed-15-wedge",
+            "brand": "Proline X",
+            "model": "Sundown Audio SA-Series v.2 15 Sealed 15\" Wedge",
+            "priceCents": 39999,
+            "sourceUrl": "https://audiointensity.com/products/performance-optimized-wedge-sealed-15-enclosure-sundown-audio-sa-series-v-2-15",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/PO_15-S_W_SA15_Front.jpg?v=1796148742&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 15,
+                "subCount": 1,
+                "boxType": "Sealed",
+                "netCuFt": 2.0,
+                "widthInches": 24.5,
+                "heightInches": 18.0,
+                "depthInches": 16.62,
+                "material": "MDF",
+                "shape": "Wedge",
+                "builtFor": {
+                    "brand": "Sundown Audio",
+                    "model": "SA-Series v.2 15"
+                }
+            },
+            "cartId": "48053405712473"
         },
         {
             "id": "proline-x-sundown-audio-sd-series-v4-12-neo-ported-12-wedge",
@@ -72253,7 +72209,7 @@
             "id": "skar-ar1x10v",
             "brand": "Skar Audio",
             "model": "AR1X10V",
-            "priceCents": 11249,
+            "priceCents": 12749,
             "sourceUrl": "https://www.skaraudio.com/products/ar1x10v-single-10-inch-armor-coated-ported-subwoofer-enclosure",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/AR1X10V/webp/AR1X10V-1.webp",
             "specs": {
@@ -72278,7 +72234,7 @@
             "id": "skar-ar1x10v-spl",
             "brand": "Skar Audio",
             "model": "AR1X10V-SPL",
-            "priceCents": 13499,
+            "priceCents": 15299,
             "sourceUrl": "https://www.skaraudio.com/products/single-10-inch-high-performance-spl-grade-armor-coated-ported-subwoofer-enclosure-AR1X10V-SPL",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/AR1X10V-SPL/webp/AR1X10V-SPL-1.webp",
             "specs": {
@@ -72299,7 +72255,7 @@
             "id": "skar-ar1x12v",
             "brand": "Skar Audio",
             "model": "AR1X12V",
-            "priceCents": 13124,
+            "priceCents": 14874,
             "sourceUrl": "https://www.skaraudio.com/products/ar1x12v-single-12-inch-armor-coated-ported-subwoofer-enclosure",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/AR1X12V/webp/AR1X12V-1.webp",
             "specs": {
@@ -72320,7 +72276,7 @@
             "id": "skar-ar1x12v-spl",
             "brand": "Skar Audio",
             "model": "AR1X12V-SPL",
-            "priceCents": 17249,
+            "priceCents": 19549,
             "sourceUrl": "https://www.skaraudio.com/products/single-12-inch-high-performance-spl-grade-armor-coated-ported-subwoofer-enclosure-AR1X12V-SPL",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/AR1X12V-SPL/webp/AR1X12V-SPL-1.webp",
             "specs": {
@@ -72341,7 +72297,7 @@
             "id": "skar-ar1x15v",
             "brand": "Skar Audio",
             "model": "AR1X15V",
-            "priceCents": 20999,
+            "priceCents": 23799,
             "sourceUrl": "https://www.skaraudio.com/products/ar1x15v-single-15-inch-armor-coated-ported-subwoofer-enclosure",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/AR1X15V/webp/AR1X15V-1.webp",
             "specs": {
@@ -72362,7 +72318,7 @@
             "id": "skar-ar1x8v-spl",
             "brand": "Skar Audio",
             "model": "AR1X8V-SPL",
-            "priceCents": 11249,
+            "priceCents": 12749,
             "sourceUrl": "https://www.skaraudio.com/products/single-8-inch-high-performance-spl-grade-armor-coated-ported-subwoofer-enclosure-AR1X8V-SPL",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/AR1X8V-SPL/webp/AR1X8V-SPL-1.webp",
             "specs": {
@@ -72383,7 +72339,7 @@
             "id": "skar-ar2x10v",
             "brand": "Skar Audio",
             "model": "AR2X10V",
-            "priceCents": 16499,
+            "priceCents": 18699,
             "sourceUrl": "https://www.skaraudio.com/products/ar2x10v-dual-10-inch-ported-subwoofer-enclosure-armor-coated",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/AR2X10V/webp/AR2X10V-1.webp",
             "specs": {
@@ -72404,7 +72360,7 @@
             "id": "skar-ar2x12v",
             "brand": "Skar Audio",
             "model": "AR2X12V",
-            "priceCents": 20249,
+            "priceCents": 22949,
             "sourceUrl": "https://www.skaraudio.com/products/ar2x12v-dual-12-ported-subwoofer-enclosure-armor-coated",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/AR2X12V/webp/AR2X12V-1.webp",
             "specs": {
@@ -72425,7 +72381,7 @@
             "id": "skar-sk1x10v",
             "brand": "Skar Audio",
             "model": "SK1X10V",
-            "priceCents": 7874,
+            "priceCents": 8924,
             "sourceUrl": "https://www.skaraudio.com/products/sk1x10v-single-10-ported-subwoofer-enclosure-box",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/SK1X10V/webp/SK1X10V-1.webp",
             "specs": {
@@ -72450,7 +72406,7 @@
             "id": "skar-sk1x12v",
             "brand": "Skar Audio",
             "model": "SK1X12V",
-            "priceCents": 9899,
+            "priceCents": 11219,
             "sourceUrl": "https://www.skaraudio.com/products/sk1x12v-single-12-ported-subwoofer-enclosure-box",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/SK1X12V/webp/SK1X12V-1.webp",
             "specs": {
@@ -72471,7 +72427,7 @@
             "id": "skar-sk1x8v",
             "brand": "Skar Audio",
             "model": "SK1X8V",
-            "priceCents": 6299,
+            "priceCents": 7139,
             "sourceUrl": "https://www.skaraudio.com/products/sk1x8v-single-8-ported-subwoofer-enclosure-box",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/SK1X8V/webp/SK1X8V-1.webp",
             "specs": {
@@ -72492,7 +72448,7 @@
             "id": "skar-sk2x10v",
             "brand": "Skar Audio",
             "model": "SK2X10V",
-            "priceCents": 12749,
+            "priceCents": 14449,
             "sourceUrl": "https://www.skaraudio.com/products/sk2x10v-dual-10-inch-ported-subwoofer-enclosure-box",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/SK2X10V/webp/SK2X10V-1.webp",
             "specs": {
@@ -72513,7 +72469,7 @@
             "id": "skar-sk2x12v",
             "brand": "Skar Audio",
             "model": "SK2X12V",
-            "priceCents": 15749,
+            "priceCents": 17849,
             "sourceUrl": "https://www.skaraudio.com/products/sk2x12v-dual-12-inch-ported-subwoofer-enclosure-box",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/SK2X12V/webp/SK2X12V-1.webp",
             "specs": {
@@ -72534,7 +72490,7 @@
             "id": "skar-sk2x8v",
             "brand": "Skar Audio",
             "model": "SK2X8V",
-            "priceCents": 9899,
+            "priceCents": 11219,
             "sourceUrl": "https://www.skaraudio.com/products/sk2x8v-dual-8-inch-ported-subwoofer-enclosure-box",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/SK2X8V/webp/SK2X8V-1.webp",
             "specs": {
@@ -72555,7 +72511,7 @@
             "id": "skar-vs-1x10jwjl-2018-up-l",
             "brand": "Skar Audio",
             "model": "VS-1X10JWJL-2018-UP-L",
-            "priceCents": 17999,
+            "priceCents": 20399,
             "sourceUrl": "https://www.skaraudio.com/products/2018-up-jeep-wrangler-driver-side-single-10-inch-sealed-subwoofer-enclosure-VS-1X10JWJL-2018-UP-L",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/VS-1X10JWJL-2018-UP-L/webp/VS-1X10JWJL-2018-UP-L-1.webp",
             "specs": {
@@ -72575,7 +72531,7 @@
             "id": "skar-vs-1x12honacc-2023-up-v",
             "brand": "Skar Audio",
             "model": "VS-1X12HONACC-2023-UP-V",
-            "priceCents": 24749,
+            "priceCents": 28049,
             "sourceUrl": "https://www.skaraudio.com/products/2023-up-honda-accord-single-12-inch-ported-subwoofer-enclosure-VS-1X12HONACC-2023-UP-V",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/VS-1X12HONACC-2023-UP-V/webp/VS-1X12HONACC-2023-UP-V-1.webp",
             "specs": {
@@ -72593,36 +72549,10 @@
             }
         },
         {
-            "id": "skar-vs-2x10ford-2004-2008-f150supercab",
-            "brand": "Skar Audio",
-            "model": "VS-2X10FORD-2004-2008-F150SUPERCAB",
-            "priceCents": 11249,
-            "sourceUrl": "https://www.skaraudio.com/products/2004-2008-ford-f150-super-cab-ext-dual-10-inch-sealed-subwoofer-enclosure-VS-2X10FORD-2004-2008-F150SUPERCAB",
-            "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/VS-2X10FORD-2004-2008-F150SUPERCAB/webp/VS-2X10FORD-2004-2008-F150SUPERCAB-1.webp",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 10,
-                "subCount": 2,
-                "boxType": "Sealed",
-                "netCuFt": 1.0,
-                "mountingDepthInches": 4.75,
-                "widthInches": 49.25,
-                "heightInches": 7.95,
-                "depthInches": 12.0,
-                "material": "MDF",
-                "shape": "DownFire",
-                "vehicle": "2004-2008 Ford F-150 Super (Extended) Cab"
-            },
-            "rating": {
-                "stars": 4.3871,
-                "count": 31
-            }
-        },
-        {
             "id": "skar-vs-2x10gm-2001-2006-crewcab-nohd-bsv2",
             "brand": "Skar Audio",
             "model": "VS-2X10GM-2001-2006-CREWCAB-NOHD-BSv2",
-            "priceCents": 20999,
+            "priceCents": 23799,
             "sourceUrl": "https://www.skaraudio.com/products/2001-2006-chevy-silverado-gmc-sierra-crew-cab-non-hd-trucks-dual-10-inch-subwoofer-enclosure-VS-2X10GM-2001-2006-CREWCAB-NOHD-BSv2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/VS-2X10GM-2001-2006-CREWCAB-NOHD-BSv2/webp/VS-2X10GM-2001-2006-CREWCAB-NOHD-BSv2-1.webp",
             "specs": {
@@ -72647,7 +72577,7 @@
             "id": "skar-vs-2x10gm-2007-2013-crewcab-v",
             "brand": "Skar Audio",
             "model": "VS-2X10GM-2007-2013-CREWCAB-V",
-            "priceCents": 26249,
+            "priceCents": 29749,
             "sourceUrl": "https://www.skaraudio.com/products/2007-2013-chevy-silverado-gmc-sierra-crew-cab-truck-dual-10-inch-subwoofer-box-VS-2X10GM-2007-2013-CREWCAB-V",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/VS-2X10GM-2007-2013-CREWCAB-V/webp/VS-2X10GM-2007-2013-CREWCAB-V-1.webp",
             "specs": {
@@ -72673,7 +72603,7 @@
             "id": "skar-vs-2x10gm-2007-2013-extcabv2",
             "brand": "Skar Audio",
             "model": "VS-2X10GM-2007-2013-EXTCABv2",
-            "priceCents": 20999,
+            "priceCents": 23799,
             "sourceUrl": "https://www.skaraudio.com/products/2007-2013-chevy-silverado-gmc-sierra-extended-cab-dual-10-inch-subwoofer-box-VS-2X10GM-2007-2013-EXTCABv2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/VS-2X10GM-2007-2013-EXTCABv2/webp/VS-2X10GM-2007-2013-EXTCABv2-1.webp",
             "specs": {
@@ -72695,7 +72625,7 @@
             "id": "skar-vs-2x10gm-2014-2018-dcabv2",
             "brand": "Skar Audio",
             "model": "VS-2X10GM-2014-2018-DCABv2",
-            "priceCents": 20999,
+            "priceCents": 23799,
             "sourceUrl": "https://www.skaraudio.com/products/2014-2018-chevy-silverado-gmc-sierra-double-cab-trucks-compatible-dual-10-inch-subwoofer-enclosure-VS-2X10GM-2014-2018-DCABv2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/VS-2X10GM-2014-2018-DCABv2/webp/VS-2X10GM-2014-2018-DCABv2-1.webp",
             "specs": {
@@ -72720,7 +72650,7 @@
             "id": "skar-vs-2x12gm-2007-2013-crewcab-v",
             "brand": "Skar Audio",
             "model": "VS-2X12GM-2007-2013-CREWCAB-V",
-            "priceCents": 26249,
+            "priceCents": 29749,
             "sourceUrl": "https://www.skaraudio.com/products/2007-2013-chevy-silverado-gmc-sierra-crew-cab-truck-dual-12-inch-subwoofer-box-VS-2X12GM-2007-2013-CREWCAB-V",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/VS-2X12GM-2007-2013-CREWCAB-V/webp/VS-2X12GM-2007-2013-CREWCAB-V-1.webp",
             "specs": {
@@ -72742,7 +72672,7 @@
             "id": "skar-vs-2x12gm-2019-up-crewcab-v",
             "brand": "Skar Audio",
             "model": "VS-2X12GM-2019-UP-CREWCAB-V",
-            "priceCents": 15749,
+            "priceCents": 17849,
             "sourceUrl": "https://www.skaraudio.com/products/2019-up-chevy-silverado-gmc-sierra-crew-cab-dual-12-inch-ported-subwoofer-enclosure-VS-2X12GM-2019-UP-CREWCAB-V",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/VS-2X12GM-2019-UP-CREWCAB-V/webp/VS-2X12GM-2019-UP-CREWCAB-V-1.webp",
             "specs": {
@@ -72769,7 +72699,7 @@
             "id": "skar-vs-4x8gm-2019-up-dcab-v",
             "brand": "Skar Audio",
             "model": "VS-4X8GM-2019-UP-DCAB-V",
-            "priceCents": 14249,
+            "priceCents": 16149,
             "sourceUrl": "https://www.skaraudio.com/products/2019-up-chevy-silverado-gmc-sierra-double-cab-quad-8-inch-ported-subwoofer-enclosure-VS-4X8GM-2019-UP-DCAB-V",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/empty-subwoofer-enclosures/VS-4X8GM-2019-UP-DCAB-V/webp/VS-4X8GM-2019-UP-DCAB-V-1.webp",
             "specs": {
@@ -75817,7 +75747,7 @@
             },
             "rating": {
                 "stars": 5.0,
-                "count": 135
+                "count": 136
             },
             "cartId": "14663",
             "cartOptions": {
@@ -98901,7 +98831,7 @@
             "id": "skar-skar0anl-ofc",
             "brand": "Skar Audio",
             "model": "SKAR0ANL-OFC",
-            "priceCents": 12749,
+            "priceCents": 14449,
             "sourceUrl": "https://www.skaraudio.com/products/skar0anl-ofc-1-0-gauge-amp-wiring-kit",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifier-wiring-kits/SKAR0ANL-OFC/webp/SKAR0ANL-OFC-1.webp",
             "specs": {
@@ -98920,7 +98850,7 @@
             "id": "skar-skar4anl-ofc",
             "brand": "Skar Audio",
             "model": "SKAR4ANL-OFC",
-            "priceCents": 6899,
+            "priceCents": 7819,
             "sourceUrl": "https://www.skaraudio.com/products/skar4anl-ofc-4-gauge-amplifier-wiring-kit",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifier-wiring-kits/SKAR4ANL-OFC/webp/SKAR4ANL-OFC-1.webp",
             "specs": {
@@ -98935,7 +98865,7 @@
             "id": "skar-skar8manl-ofc",
             "brand": "Skar Audio",
             "model": "SKAR8MANL-OFC",
-            "priceCents": 3749,
+            "priceCents": 4249,
             "sourceUrl": "https://www.skaraudio.com/products/skar8manl-ofc-8-gauge-ofc-amplifier-wiring-kit",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifier-wiring-kits/SKAR8MANL-OFC/webp/SKAR8MANL-OFC-1.webp",
             "specs": {
@@ -99444,7 +99374,7 @@
             "id": "skar-skbig3-0ga",
             "brand": "Skar Audio",
             "model": "SKBIG3-0GA",
-            "priceCents": 8999,
+            "priceCents": 10199,
             "sourceUrl": "https://www.skaraudio.com/products/skbig3-0ga-1-0-gauge-big-3-upgrade-wiring-kit",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifier-wiring-kits/SKBIG3-0GA/webp/SKBIG3-0GA-1.webp",
             "specs": {
@@ -99463,7 +99393,7 @@
             "id": "skar-skbig3-4ga",
             "brand": "Skar Audio",
             "model": "SKBIG3-4GA",
-            "priceCents": 4049,
+            "priceCents": 4589,
             "sourceUrl": "https://www.skaraudio.com/products/skbig3-4ga-4-gauge-big-3-upgrade-wiring-kit",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifier-wiring-kits/SKBIG3-4GA/webp/SKBIG3-4GA-1.webp",
             "specs": {
@@ -99587,7 +99517,7 @@
             "id": "knukonceptz-bassik-0-gauge-anl-in-line-fuse-holder-with-fuse",
             "brand": "KnuKonceptz",
             "model": "Bassik 0 Gauge ANL In Line Fuse Holder with Fuse",
-            "priceCents": 749,
+            "priceCents": 999,
             "sourceUrl": "https://www.knukonceptz.com/product/bassik-0-gauge-anl-in-line-fuse-holder-with-fuse/",
             "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2025/11/BK-FH0.jpg",
             "specs": {
@@ -101227,19 +101157,6 @@
             }
         },
         {
-            "id": "knukonceptz-ultimate-battery-terminal-pair-with-top-post-adapters",
-            "brand": "KnuKonceptz",
-            "model": "Ultimate Battery Terminal Pair with Top Post Adapters",
-            "priceCents": 3596,
-            "sourceUrl": "https://www.knukonceptz.com/product/ultimate-battery-terminal-pair-with-top-post-adapters/",
-            "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2024/05/UBT-840PNOEM-1000.jpg",
-            "specs": {
-                "type": "terminal",
-                "kind": "BatteryTerminal",
-                "count": 2
-            }
-        },
-        {
             "id": "knukonceptz-ultimate-battery-terminal-v2",
             "brand": "KnuKonceptz",
             "model": "Ultimate Battery Terminal v2",
@@ -101876,23 +101793,6 @@
                 "count": 10
             },
             "cartId": "333"
-        },
-        {
-            "id": "sky-high-flat-6-spot-aluminum-battery-terminals",
-            "brand": "Sky High Car Audio",
-            "model": "Flat 6 Spot Aluminum Battery Terminals",
-            "priceCents": 2971,
-            "sourceUrl": "https://skyhighcaraudio.com/sky-high-car-audio-6-1-0-or-4-gauge-flat-battery-terminals/",
-            "imageUrl": "https://cdn11.bigcommerce.com/s-746gclh/images/stencil/600x600/products/167/25305/20240920_131106SHCA-BT-FLAT6-ALUM__03155.1726865298.jpg?c=2",
-            "specs": {
-                "type": "terminal",
-                "kind": "BatteryTerminal"
-            },
-            "rating": {
-                "stars": 5.0,
-                "count": 16
-            },
-            "cartId": "167"
         },
         {
             "id": "sky-high-gm-battery-side-post-with-ring-terminal",
