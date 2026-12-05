@@ -1,5 +1,5 @@
 {
-    "updatedOn": "2026-12-04",
+    "updatedOn": "2026-12-05",
     "products": [
         {
             "id": "alpine-hds-990",
@@ -765,27 +765,6 @@
                 ]
             },
             "cartId": "94523"
-        },
-        {
-            "id": "kenwood-dmx709s",
-            "brand": "Kenwood",
-            "model": "DMX709S",
-            "priceCents": 39900,
-            "sourceUrl": "https://www.worldwidestereo.com/products/kenwood-dmx709s-excelon-6-8-digital-multimedia-bluetooth-touchscreen-receiver-with-apple-carplay-andriod-auto-and-hd-radio",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/178380_WWS1.jpg?v=1760030640&width=600",
-            "specs": {
-                "type": "headUnit",
-                "dinSize": "DoubleDin",
-                "preoutPairs": 3,
-                "preoutVolts": 5.0,
-                "rmsWattsPerChannel": 24,
-                "features": [
-                    "CarPlay",
-                    "AndroidAuto",
-                    "Bluetooth"
-                ]
-            },
-            "cartId": "47082936500535"
         },
         {
             "id": "kenwood-dmx8710s",
@@ -4671,6 +4650,32 @@
             "tier": "Mid-level SPL"
         },
         {
+            "id": "down4sound-hexicone-pro-80-ss4-4-ohm",
+            "brand": "Down4Sound",
+            "model": "Hexicone PRO 80 SS4 4 Ohm",
+            "priceCents": 5809,
+            "sourceUrl": "https://www.down4soundshop.com/down4sound-hexicone-pro-80-ss4-all-szn-8-carbon-fiber-pro-audio-speaker-275w-rms-4-ohm/",
+            "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/20493/58889/down4sound-down4sound-hexicone-pro-80-ss4-carbon-fiber-8-inch-pro-audio-speaker-275w-rms-4-ohm__17799.1695746218.jpg?c=2",
+            "specs": {
+                "type": "speaker",
+                "size": "8",
+                "kind": "Midrange",
+                "rmsWatts": 275,
+                "ohms": 4.0,
+                "soldSingly": true
+            },
+            "rating": {
+                "stars": 5.0,
+                "count": 14
+            },
+            "cartId": "20493",
+            "cartOptions": {
+                "attribute[340538]": "1135",
+                "attribute[340539]": "1136"
+            },
+            "tier": "Mid-level SPL"
+        },
+        {
             "id": "down4sound-hexicone-pro-80-ss8-8-ohm",
             "brand": "Down4Sound",
             "model": "Hexicone PRO 80 SS8 8 Ohm",
@@ -6402,23 +6407,6 @@
                 "ohms": 3.0
             },
             "cartId": "50895719268663",
-            "tier": "Budget SQ"
-        },
-        {
-            "id": "infinity-ref687f-6x8",
-            "brand": "Infinity",
-            "model": "REF687F 6x8",
-            "priceCents": 9745,
-            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-ref687f-6x8-inch-2-way-car-speakers-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF687F-6x8-Inch-2-Way-Car-Speakers-Pair-Image-01.jpg?v=1762447738&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6x8",
-                "kind": "Coaxial",
-                "rmsWatts": 60,
-                "ohms": 3.0
-            },
-            "cartId": "50899097223479",
             "tier": "Budget SQ"
         },
         {
@@ -15108,24 +15096,6 @@
             "tier": "Budget SPL"
         },
         {
-            "id": "ds18-zr12-2d",
-            "brand": "DS18",
-            "model": "ZR12.2D",
-            "priceCents": 19995,
-            "sourceUrl": "https://ds18.com/products/ds18-zr12-2d-zr-12-subwoofer-with-1500-watts-2-ohm-dvc",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/ZR12.2D-RIGHT-2000x2000.jpg?v=1742316838&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 12,
-                "rmsWatts": 750,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 2.0,
-                "mountingDepthInches": 6.6
-            },
-            "cartId": "39387704590397",
-            "tier": "Budget SPL"
-        },
-        {
             "id": "ds18-zr12-4d",
             "brand": "DS18",
             "model": "ZR12.4D",
@@ -15477,23 +15447,6 @@
                 "ohmsPerCoil": 2.0
             },
             "cartId": "51547856601256",
-            "tier": "Mid-level SPL"
-        },
-        {
-            "id": "kicker-44l7s124",
-            "brand": "Kicker",
-            "model": "44L7S124",
-            "priceCents": 30396,
-            "sourceUrl": "https://proaudiocenter.com/products/44l7s124-kicker-12-l7s-solo-baric-square-subwoofer-sub-750w-rms-4-ohm-dvc",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/51RsM1ZGAnL._AC_SL1382.jpg?v=1733352620&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 12,
-                "rmsWatts": 750,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 4.0
-            },
-            "cartId": "50668154847400",
             "tier": "Mid-level SPL"
         },
         {
@@ -18212,7 +18165,7 @@
             "id": "skar-vs-10-d2",
             "brand": "Skar Audio",
             "model": "VS-10 D2",
-            "priceCents": 11219,
+            "priceCents": 11474,
             "sourceUrl": "https://www.skaraudio.com/products/vs-10-1000-watt-shallow-mount-10-inch-car-subwoofer?variant=VS-10%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VS-10%20D2/webp/VS-10%20D2-1.webp",
             "specs": {
@@ -18235,7 +18188,7 @@
             "id": "skar-vs-10-d4",
             "brand": "Skar Audio",
             "model": "VS-10 D4",
-            "priceCents": 11219,
+            "priceCents": 11474,
             "sourceUrl": "https://www.skaraudio.com/products/vs-10-1000-watt-shallow-mount-10-inch-car-subwoofer?variant=VS-10%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VS-10%20D4/webp/VS-10%20D4-1.webp",
             "specs": {
@@ -18258,7 +18211,7 @@
             "id": "skar-vs-12-d2",
             "brand": "Skar Audio",
             "model": "VS-12 D2",
-            "priceCents": 12324,
+            "priceCents": 12749,
             "sourceUrl": "https://www.skaraudio.com/products/vs-12-1000-watt-shallow-mount-12-inch-car-subwoofer?variant=VS-12%20D2",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VS-12%20D2/webp/VS-12%20D2-1.webp",
             "specs": {
@@ -18277,7 +18230,7 @@
             "id": "skar-vs-12-d4",
             "brand": "Skar Audio",
             "model": "VS-12 D4",
-            "priceCents": 12324,
+            "priceCents": 12749,
             "sourceUrl": "https://www.skaraudio.com/products/vs-12-1000-watt-shallow-mount-12-inch-car-subwoofer?variant=VS-12%20D4",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/subwoofers/VS-12%20D4/webp/VS-12%20D4-1.webp",
             "specs": {
@@ -21417,6 +21370,38 @@
                         "rmsWatts": 5300
                     }
                 ]
+            },
+            "tier": "Competition SPL"
+        },
+        {
+            "id": "down4sound-jp63",
+            "brand": "Down4Sound",
+            "model": "JP63",
+            "priceCents": 82999,
+            "sourceUrl": "https://www.down4soundshop.com/down4sound-jp63-black-gloss-6300w-rms-amplifier/",
+            "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/21726/67995/down4sound-down4sound-jp63-black-gloss-or-6300w-rms-amplifier__09511.1777182127.jpg?c=2",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": null,
+                "ratings": [
+                    {
+                        "ohms": 4.0,
+                        "rmsWatts": 2300
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 4300
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 6300
+                    }
+                ]
+            },
+            "rating": {
+                "stars": 5.0,
+                "count": 2
             },
             "tier": "Competition SPL"
         },
@@ -25755,6 +25740,26 @@
                 "count": 32
             },
             "cartId": "52522"
+        },
+        {
+            "id": "prv-dsp-2-4x-bt",
+            "brand": "PRV Audio",
+            "model": "DSP 2.4X BT",
+            "priceCents": 7991,
+            "sourceUrl": "https://prvaudio.com/products/dsp-2-4x-bt-car-audio-bluetooth-dsp-4-channel-digital-sound-processor/",
+            "imageUrl": "https://prvaudio.com/wp-content/uploads/2025/11/DSP-2.4X-BT-Main-Highlight-with-the-app.jpg",
+            "specs": {
+                "type": "dsp",
+                "inputs": 2,
+                "outputs": 4,
+                "speakerLevelInputs": true,
+                "bluetooth": true
+            },
+            "rating": {
+                "stars": 5.0,
+                "count": 2
+            },
+            "cartId": "160946"
         },
         {
             "id": "prv-dsp-2-4x-team",
@@ -55735,6 +55740,30 @@
             "cartId": "44589871562841"
         },
         {
+            "id": "proline-x-image-dynamics-idq10-v4-dual-ported-10-wedge",
+            "brand": "Proline X",
+            "model": "Image Dynamics IDQ10 V4 Dual Ported 10\" Wedge",
+            "priceCents": 46999,
+            "sourceUrl": "https://audiointensity.com/products/image-dynamics-idq10-v4-dual-box-ported-10-wedge-enclosure",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/PO_10D-P_W_IDQ_Front.jpg?v=1796487113&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 10,
+                "subCount": 2,
+                "boxType": "Ported",
+                "netCuFt": 2.62,
+                "tuningHz": 35.5,
+                "portAreaSqIn": 30.1,
+                "material": "MDF",
+                "shape": "Wedge",
+                "builtFor": {
+                    "brand": "Image Dynamics",
+                    "model": "IDQ10 V4"
+                }
+            },
+            "cartId": "48143302885465"
+        },
+        {
             "id": "proline-x-image-dynamics-idq10-v4-ported-10-down-fire",
             "brand": "Proline X",
             "model": "Image Dynamics IDQ10 V4 Ported 10\" Down Fire",
@@ -67226,30 +67255,6 @@
             "cartId": "47357518741593"
         },
         {
-            "id": "proline-x-resonix-gus-15-dual-sealed-15-micro-series",
-            "brand": "Proline X",
-            "model": "ResoNix GUS-15 Dual Sealed 15\" Micro Series",
-            "priceCents": 69999,
-            "sourceUrl": "https://audiointensity.com/products/proline-x-micro-series-dual-15-sealed-enclosure-fits-resonix-gus-15",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-micro-series-dual-15-sealed-enclosure-built-for-resonix-gus-15subwoofer-enclosuresproline-x-9360178.webp?v=1779355146&width=600",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 15,
-                "subCount": 2,
-                "boxType": "Sealed",
-                "netCuFt": 2.7,
-                "widthInches": 38.0,
-                "heightInches": 12.0,
-                "depthInches": 18.0,
-                "material": "MDF",
-                "builtFor": {
-                    "brand": "ResoNix",
-                    "model": "GUS-15"
-                }
-            },
-            "cartId": "43327941804121"
-        },
-        {
             "id": "proline-x-resonix-gus-15-dual-sealed-15-wedge",
             "brand": "Proline X",
             "model": "ResoNix GUS-15 Dual Sealed 15\" Wedge",
@@ -73177,7 +73182,7 @@
             "model": "Dual 10\" Sealed Tacoma 2005-2023 Double Cab / Standard Terminal Cup",
             "priceCents": 39900,
             "sourceUrl": "https://soundskinsglobal.com/products/soundskins-enclosures-toyota-tacoma-2005-2023-crew-cab-dual-10-sealed-premium-usa-made-subwoofer-box-with-bed-liner-spray-finish?variant=44058321518666",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/2594/3626/files/SSK-P210STI1C.png?v=1723532984&width=600",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/2594/3626/files/SSK-P210STA1C.png?v=1776207165&width=600",
             "specs": {
                 "type": "enclosure",
                 "subSizeInches": 10,
@@ -74310,7 +74315,7 @@
             "model": "Quad 8\" Ported GMC Sierra / Chevy Silverado 19+ Front Fire Crew Cab / Standard Terminal Cup",
             "priceCents": 39900,
             "sourceUrl": "https://soundskinsglobal.com/products/soundskins-enclosures-gmc-sierra-chevrolet-silverado-crew-cab-2019-quad-8-ported-premium-usa-made-subwoofer-box-with-bed-liner-spray-finish?variant=44058309558346",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/2594/3626/files/SSK-P408PD3C_3_e83d985e-0dba-40a6-a9b8-7fff174a5db2.png?v=1723620600&width=600",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/2594/3626/files/SSK-P408PG5CF.png?v=1796424082&width=600",
             "specs": {
                 "type": "enclosure",
                 "subSizeInches": 8,
@@ -88870,11 +88875,6 @@
                     },
                     {
                         "make": "Buick",
-                        "model": "Park Avenue",
-                        "detail": "1999-2005 3.8L Supercharged"
-                    },
-                    {
-                        "make": "Buick",
                         "model": "Century",
                         "detail": "1999-2005 3.1L"
                     },
@@ -92390,11 +92390,6 @@
                         "make": "Pontiac",
                         "model": "Grand Prix",
                         "detail": "1999-2004 3.8L"
-                    },
-                    {
-                        "make": "Buick",
-                        "model": "Park Avenue",
-                        "detail": "1999-2005 3.8L Supercharged"
                     },
                     {
                         "make": "Buick",
@@ -100188,25 +100183,6 @@
             "cartId": "587"
         },
         {
-            "id": "smd-heavy-duty-octo-anl-fuse-block",
-            "brand": "SMD",
-            "model": "Heavy Duty Octo ANL Fuse Block",
-            "priceCents": 13969,
-            "sourceUrl": "https://skyhighcaraudio.com/smd-heavy-duty-octo-anl-fuse-block/",
-            "imageUrl": "https://cdn11.bigcommerce.com/s-746gclh/images/stencil/600x600/products/513/1883/20160706_100413__66557.1700237147.jpg?c=2",
-            "specs": {
-                "type": "fuse",
-                "kind": "Holder",
-                "style": "ANL",
-                "count": 8
-            },
-            "rating": {
-                "stars": 5.0,
-                "count": 2
-            },
-            "cartId": "513"
-        },
-        {
             "id": "smd-heavy-duty-octo-anl-fuse-block-copper",
             "brand": "SMD",
             "model": "Heavy Duty Octo ANL Fuse Block Copper",
@@ -100258,24 +100234,6 @@
                 "count": 2
             },
             "cartId": "588"
-        },
-        {
-            "id": "smd-heavy-duty-single-anl-fuse-block",
-            "brand": "SMD",
-            "model": "Heavy Duty Single ANL Fuse Block",
-            "priceCents": 3629,
-            "sourceUrl": "https://skyhighcaraudio.com/smd-heavy-duty-single-anl-fuse-block/",
-            "imageUrl": "https://cdn11.bigcommerce.com/s-746gclh/images/stencil/600x600/products/478/1832/81pZJie8VYL._SL1500___59945.1700237108.jpg?c=2",
-            "specs": {
-                "type": "fuse",
-                "kind": "Holder",
-                "style": "ANL"
-            },
-            "rating": {
-                "stars": 5.0,
-                "count": 4
-            },
-            "cartId": "478"
         },
         {
             "id": "smd-octo-xl2-anl-fuse-block",
