@@ -1,5 +1,5 @@
 {
-    "updatedOn": "2026-12-06",
+    "updatedOn": "2026-12-07",
     "products": [
         {
             "id": "alpine-hds-990",
@@ -770,7 +770,7 @@
             "id": "kenwood-dmx8710s",
             "brand": "Kenwood",
             "model": "DMX8710S",
-            "priceCents": 47400,
+            "priceCents": 47900,
             "sourceUrl": "https://www.worldwidestereo.com/products/kenwood-dmx8710s-6-92-bluetooth-digital-multimedia-receiver",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Kenwood-DMX8710S-Bluetooth-Digital-Media-Receiver-Image-01.jpg?v=1780083331&width=600",
             "specs": {
@@ -4702,28 +4702,6 @@
             "tier": "Mid-level SPL"
         },
         {
-            "id": "down4sound-hexicone-xmr-65-4-ohm",
-            "brand": "Down4Sound",
-            "model": "Hexicone XMR 65 4 Ohm",
-            "priceCents": 5999,
-            "sourceUrl": "https://www.down4soundshop.com/down4sound-hexicone-xmr-65-6-5-carbon-fiber-pro-audio-speaker-200w-rms-4-ohm/",
-            "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/23606/102022/down4sound-or-hexicone-xmr-65-or-6.5-carbon-fiber-pro-audio-speaker-or-200w-rms-or-4-ohm__33207.1787300346.jpg?c=2",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Midrange",
-                "rmsWatts": 200,
-                "ohms": 4.0,
-                "soldSingly": true
-            },
-            "cartId": "23606",
-            "cartOptions": {
-                "attribute[351454]": "1135",
-                "attribute[351455]": "1136"
-            },
-            "tier": "Mid-level SPL"
-        },
-        {
             "id": "down4sound-hexicone-xmr-65-8-ohm",
             "brand": "Down4Sound",
             "model": "Hexicone XMR 65 8 Ohm",
@@ -6410,23 +6388,6 @@
             "tier": "Budget SQ"
         },
         {
-            "id": "infinity-ref697f-6x9",
-            "brand": "Infinity",
-            "model": "REF697F 6x9",
-            "priceCents": 10495,
-            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-ref697f-6x9-inch-2-way-car-speakers-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF697F-6x9-Inch-2-Way-Car-Speakers-Pair-Image-03.jpg?v=1754684834&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6x9",
-                "kind": "Coaxial",
-                "rmsWatts": 100,
-                "ohms": 3.0
-            },
-            "cartId": "50899147882807",
-            "tier": "Budget SQ"
-        },
-        {
             "id": "jbl-club-34f",
             "brand": "JBL",
             "model": "Club 34F",
@@ -7426,6 +7387,23 @@
             "tier": "Mid-level SQ"
         },
         {
+            "id": "kicker-51kss6504",
+            "brand": "Kicker",
+            "model": "51KSS6504",
+            "priceCents": 24999,
+            "sourceUrl": "https://proaudiocenter.com/products/51kss6504-kicker-ks-series-6-5-6-1-2-inch-component-speakers-1-inch-tweeters-125w-rms-car-audio-4-ohm-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/Pic01_93811349-9c3f-4a4a-a390-34c1365ec639.jpg?v=1735834885&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 125,
+                "ohms": 4.0
+            },
+            "cartId": "46404294738088",
+            "tier": "Mid-level SQ"
+        },
+        {
             "id": "kicker-51kss6804",
             "brand": "Kicker",
             "model": "51KSS6804",
@@ -8268,7 +8246,7 @@
             },
             "rating": {
                 "stars": 5.0,
-                "count": 2
+                "count": 3
             },
             "cartId": "43808172736565",
             "tier": "Budget SPL"
@@ -11238,6 +11216,23 @@
             "tier": "Mid-level SQ"
         },
         {
+            "id": "alpine-s2-w10d4",
+            "brand": "Alpine",
+            "model": "S2-W10D4",
+            "priceCents": 23995,
+            "sourceUrl": "https://proaudiocenter.com/products/s2-w10d4-alpine-s-series-10-subwoofer-sub-600w-rms-4-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/61KvYV3csRL._AC_SL1500.jpg?v=1739404296&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 10,
+                "rmsWatts": 600,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 4.0
+            },
+            "cartId": "51458186379432",
+            "tier": "Budget SQ"
+        },
+        {
             "id": "alpine-s2-w12d2",
             "brand": "Alpine",
             "model": "S2-W12D2",
@@ -11699,25 +11694,6 @@
             },
             "cartId": "46057385361631",
             "tier": "Budget SPL"
-        },
-        {
-            "id": "american-bass-hd-12-d1",
-            "brand": "American Bass",
-            "model": "HD 12 D1",
-            "priceCents": 60184,
-            "sourceUrl": "https://americanbassusa.com/products/hd-12-subwoofer?variant=43857100603615",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/files/hd-12-subwoofer-1300330.png?v=1762440616&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 12,
-                "rmsWatts": 2000,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 1.0,
-                "mountingDepthInches": 8.38,
-                "portedCuFt": 2.25
-            },
-            "cartId": "43857100603615",
-            "tier": "Competition SPL"
         },
         {
             "id": "american-bass-hd-15-d1",
@@ -14973,6 +14949,24 @@
             "tier": "Budget SPL"
         },
         {
+            "id": "ds18-psw10-4d",
+            "brand": "DS18",
+            "model": "PSW10.4D",
+            "priceCents": 17995,
+            "sourceUrl": "https://ds18.com/products/ds18-psw10-4d-10-water-resistant-shallow-subwoofer-500-watts-4-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/PSW10.4D-2000x2000.jpg?v=1742316069&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 10,
+                "rmsWatts": 500,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 4.0,
+                "mountingDepthInches": 3.0
+            },
+            "cartId": "40419596337213",
+            "tier": "Budget SPL"
+        },
+        {
             "id": "ds18-psw10-4s",
             "brand": "DS18",
             "model": "PSW10.4S",
@@ -15583,6 +15577,23 @@
                 "ohmsPerCoil": 2.0
             },
             "cartId": "45858303508648",
+            "tier": "Mid-level SPL"
+        },
+        {
+            "id": "kicker-46l7t104",
+            "brand": "Kicker",
+            "model": "46L7T104",
+            "priceCents": 21596,
+            "sourceUrl": "https://proaudiocenter.com/products/46l7t104-kicker-10-l7t-thin-solo-baric-square-subwoofer-sub-500w-rms-4-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/46l7t104-kicker-10-l7t-thin-solo-baric-square-subwoofer-sub-500w-rms-4-ohm-dvc-pro-audio-center-1.jpg?v=1702667106&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 10,
+                "rmsWatts": 500,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 4.0
+            },
+            "cartId": "45858170962088",
             "tier": "Mid-level SPL"
         },
         {
@@ -16701,7 +16712,7 @@
             "id": "nvx-sqw104",
             "brand": "NVX",
             "model": "SQW104",
-            "priceCents": 14999,
+            "priceCents": 24999,
             "sourceUrl": "https://nvx.com/products/sqw104-1200w-peak-600w-rms-sq-series-shallow-mount-10-dual-4-ohm-subwoofer",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0646/2577/0712/files/sqw124_09e424d2-f9e2-412f-b90d-8c47c862136c.jpg?v=1768322622&width=600",
             "specs": {
@@ -16718,7 +16729,7 @@
             "id": "nvx-sqw124",
             "brand": "NVX",
             "model": "SQW124",
-            "priceCents": 19999,
+            "priceCents": 29999,
             "sourceUrl": "https://nvx.com/products/sqw124-1200w-peak-600w-rms-sq-series-shallow-mount-12-dual-4-ohm-subwoofer",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0646/2577/0712/files/sqw124.jpg?v=1768255075&width=600",
             "specs": {
@@ -18638,26 +18649,6 @@
             "tier": "Competition SPL"
         },
         {
-            "id": "sundown-m-series-m15-d2",
-            "brand": "Sundown Audio",
-            "model": "M-Series M15 D2",
-            "priceCents": 55999,
-            "sourceUrl": "https://sundownaudio.com/products/m-series-m12-1750w-subwoofer?variant=51753828843830",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/m_cover_15.png?v=1743533867&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 15,
-                "rmsWatts": 2000,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 2.0,
-                "mountingDepthInches": 12.06,
-                "sealedCuFt": 3.5,
-                "portedCuFt": 4.25
-            },
-            "cartId": "51753828843830",
-            "tier": "Competition SPL"
-        },
-        {
             "id": "sundown-m-series-m18-d1",
             "brand": "Sundown Audio",
             "model": "M-Series M18 D1",
@@ -18733,25 +18724,6 @@
                 "portedCuFt": 1.5
             },
             "cartId": "47449577554230",
-            "tier": "Competition SPL"
-        },
-        {
-            "id": "sundown-nightshade-ns-series-ns6-12-d1",
-            "brand": "Sundown Audio",
-            "model": "Nightshade NS-Series NS6 12\" D1",
-            "priceCents": 87999,
-            "sourceUrl": "https://sundownaudio.com/products/nightshade-ns-series-ns6-12-3500w-subwoofer-ns-v-6?variant=47449621561654",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/NSv6-12-000.png?v=1699929563&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 12,
-                "rmsWatts": 3500,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 1.0,
-                "mountingDepthInches": 12.75,
-                "portedCuFt": 2.5
-            },
-            "cartId": "47449621561654",
             "tier": "Competition SPL"
         },
         {
@@ -19077,23 +19049,6 @@
             "tier": "Mid-level SPL"
         },
         {
-            "id": "sundown-sml-series-10-d2",
-            "brand": "Sundown Audio",
-            "model": "SML-Series 10\" D2",
-            "priceCents": 20799,
-            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sml-series-10-500w-shallow-mount-car-audio-subwoofer-sub?variant=45386492248374",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sml-series-10-500w-shallow-mount-subwoofer-188055.png?v=1689636954&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 10,
-                "rmsWatts": 600,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 2.0
-            },
-            "cartId": "45386492248374",
-            "tier": "Mid-level SPL"
-        },
-        {
             "id": "sundown-u-12-v1-d2",
             "brand": "Sundown Audio",
             "model": "U-Series v.1 12\" D2",
@@ -19258,23 +19213,6 @@
                 "count": 1
             },
             "cartId": "45388023464246",
-            "tier": "Competition SPL"
-        },
-        {
-            "id": "sundown-z-series-zv6-15-d1",
-            "brand": "Sundown Audio",
-            "model": "Z-Series ZV6 15\" D1",
-            "priceCents": 87999,
-            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-z-series-zv6-15-2500w-car-audio-subwoofer-sub-z-v-6?variant=45388023824694",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/z-series-zv6-15-2500w-subwoofer-z-v6-675819.png?v=1689637014&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 15,
-                "rmsWatts": 3250,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 1.0
-            },
-            "cartId": "45388023824694",
             "tier": "Competition SPL"
         },
         {
@@ -24216,8 +24154,8 @@
                 "fuseAmps": 120
             },
             "rating": {
-                "stars": 4.6472,
-                "count": 1905
+                "stars": 4.6474,
+                "count": 1906
             },
             "tier": "Budget SPL"
         },
@@ -25978,22 +25916,6 @@
                 "remoteTurnOn": true
             },
             "cartId": "42131424641084"
-        },
-        {
-            "id": "audiocontrol-lc2i",
-            "brand": "AudioControl",
-            "model": "LC2i",
-            "priceCents": 9900,
-            "sourceUrl": "https://www.audiocontrol.com/products/lc2i-2-channel-line-output-converter-accubass",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0581/2240/3900/files/LC2iRC_Hero.png?v=1777406218&width=600",
-            "specs": {
-                "type": "lineOutputConverter",
-                "channels": 2,
-                "active": true,
-                "maxInputWatts": 400,
-                "remoteTurnOn": true
-            },
-            "cartId": "42131438665788"
         },
         {
             "id": "audiocontrol-lc2i-pro",
@@ -72430,8 +72352,8 @@
                 "material": "MDF"
             },
             "rating": {
-                "stars": 4.7755,
-                "count": 1639
+                "stars": 4.7739,
+                "count": 1641
             }
         },
         {
@@ -74692,7 +74614,7 @@
             "id": "soundskins-single-12-sealed-gmc-sierra-chevy-silverado-19-down-fire-crew-cab-standard-terminal-cup",
             "brand": "SoundSkins",
             "model": "Single 12\" Sealed GMC Sierra / Chevy Silverado 19+ Down Fire Crew Cab / Standard Terminal Cup",
-            "priceCents": 27900,
+            "priceCents": 29900,
             "sourceUrl": "https://soundskinsglobal.com/products/soundskins-enclosures-gmc-sierra-chevrolet-silverado-crew-cab-2019-single-12-sealed-premium-usa-made-subwoofer-box-with-bed-liner-spray-finish?variant=44058518519882",
             "imageUrl": "https://cdn.shopify.com/s/files/1/2594/3626/files/P110SG5CJ.png?v=1722580514&width=600",
             "specs": {
@@ -99383,6 +99305,10 @@
                 "kind": "Fuse",
                 "style": "ANL",
                 "count": 2
+            },
+            "rating": {
+                "stars": 5.0,
+                "count": 1
             }
         },
         {
