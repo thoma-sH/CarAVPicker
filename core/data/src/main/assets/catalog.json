@@ -1,5 +1,5 @@
 {
-    "updatedOn": "2026-12-07",
+    "updatedOn": "2026-12-08",
     "products": [
         {
             "id": "alpine-hds-990",
@@ -1082,8 +1082,8 @@
                 ]
             },
             "rating": {
-                "stars": 3.0,
-                "count": 100
+                "stars": 5.0,
+                "count": 1
             },
             "cartId": "43686697238581"
         },
@@ -2622,7 +2622,7 @@
             "id": "american-bass-godfather-10-midrange",
             "brand": "American Bass",
             "model": "Godfather 10 Midrange",
-            "priceCents": 6417,
+            "priceCents": 8865,
             "sourceUrl": "https://americanbassusa.com/products/gf-10mr-speaker",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/files/godfather-10-midrange-speaker-2412503.png?v=1762440677&width=600",
             "specs": {
@@ -2636,6 +2636,26 @@
                 "soldSingly": true
             },
             "cartId": "48675145318623",
+            "tier": "Budget SPL"
+        },
+        {
+            "id": "american-bass-godfather-6-5-midrange",
+            "brand": "American Bass",
+            "model": "Godfather 6.5 Midrange",
+            "priceCents": 4876,
+            "sourceUrl": "https://americanbassusa.com/products/godfather-6-5-midrange-speaker",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/products/godfather-65-midrange-speaker-932020.jpg?v=1754197106&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Midrange",
+                "rmsWatts": 300,
+                "ohms": 4.0,
+                "sensitivityDb": 96.0,
+                "mountingDepthInches": 3.03,
+                "soldSingly": true
+            },
+            "cartId": "48675128443103",
             "tier": "Budget SPL"
         },
         {
@@ -6218,6 +6238,23 @@
             "tier": "Mid-level SQ"
         },
         {
+            "id": "infinity-kappa-603cf",
+            "brand": "Infinity",
+            "model": "Kappa 603CF",
+            "priceCents": 33745,
+            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-kappa-603cf-6-1-2-165mm-two-way-component-speaker-system",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/001_993a6eb1-f292-4d07-b6ee-1ed6e1575350.jpg?v=1773408121&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 110,
+                "ohms": 3.0
+            },
+            "cartId": "48142448820535",
+            "tier": "Mid-level SQ"
+        },
+        {
             "id": "infinity-kappa-63xf",
             "brand": "Infinity",
             "model": "Kappa 63XF",
@@ -6388,6 +6425,23 @@
             "tier": "Budget SQ"
         },
         {
+            "id": "infinity-ref607fsl",
+            "brand": "Infinity",
+            "model": "REF607FSL",
+            "priceCents": 8245,
+            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-ref607fsl-shallow-mount-6-5-inch-2-way-coaxial-car-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF607FSL-Shallow-Mount-6-5-Inch-2-Way-Coaxial-Car-Speakers-Pair-Image-03.jpg?v=1754074774&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 55,
+                "ohms": 3.0
+            },
+            "cartId": "50899097157943",
+            "tier": "Budget SQ"
+        },
+        {
             "id": "jbl-club-34f",
             "brand": "JBL",
             "model": "Club 34F",
@@ -6453,6 +6507,23 @@
                 "ohms": 8.0
             },
             "cartId": "50895719170359",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "jbl-club-64c",
+            "brand": "JBL",
+            "model": "Club 64C",
+            "priceCents": 14995,
+            "sourceUrl": "https://www.worldwidestereo.com/products/jbl-club-64c-6-5-inch-two-way-component-car-speaker-system",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Club-64C-6-5-Inch-Component-Car-Speaker-System-Image-01.jpg?v=1762447673&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Component",
+                "rmsWatts": 70,
+                "ohms": 3.0
+            },
+            "cartId": "50906380337463",
             "tier": "Budget SQ"
         },
         {
@@ -6522,6 +6593,23 @@
             },
             "cartId": "50906383548727",
             "tier": "Budget SQ"
+        },
+        {
+            "id": "jbl-shock-wave-150w65",
+            "brand": "JBL",
+            "model": "Shock Wave 150W65",
+            "priceCents": 11995,
+            "sourceUrl": "https://www.worldwidestereo.com/products/jbl-shock-wave-150w65-6-5-inch-midrange-car-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Shock-Wave-150W65-6-5-Inch-Midrange-Car-Speakers-Pair-Image-05.jpg?v=1753803661&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Midrange",
+                "rmsWatts": 150,
+                "ohms": 4.0
+            },
+            "cartId": "50889104556343",
+            "tier": "Budget SPL"
         },
         {
             "id": "jbl-stage3",
@@ -6640,6 +6728,23 @@
                 "ohms": 4.0
             },
             "cartId": "52636910616887",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "jbl-stage3-968mf",
+            "brand": "JBL",
+            "model": "Stage3 968MF",
+            "priceCents": 9995,
+            "sourceUrl": "https://www.worldwidestereo.com/products/jbl-stage3-968mf-6-rdquo-x-9-rdquo-3-way-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-STAGE3968MF-6-x-9-3-Way-Speakers-Pair-Image-01.jpg?v=1783969464&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6x9",
+                "kind": "Coaxial",
+                "rmsWatts": 80,
+                "ohms": 4.0
+            },
+            "cartId": "52659137806647",
             "tier": "Budget SQ"
         },
         {
@@ -6796,23 +6901,6 @@
             "tier": "Budget SQ"
         },
         {
-            "id": "kenwood-xr-1701",
-            "brand": "Kenwood",
-            "model": "XR-1701",
-            "priceCents": 17900,
-            "sourceUrl": "https://www.worldwidestereo.com/products/kenwood-xr-1701-6-5-2-way-coaxial-speakers-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/1_fea21efe-7a76-4355-a458-bc5705f5502b.jpg?v=1762447771&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Coaxial",
-                "rmsWatts": 100,
-                "ohms": 3.0
-            },
-            "cartId": "50237942923575",
-            "tier": "Budget SQ"
-        },
-        {
             "id": "kicker-43dsc3504",
             "brand": "Kicker",
             "model": "43DSC3504",
@@ -6936,8 +7024,8 @@
             "brand": "Kicker",
             "model": "46CSC354",
             "priceCents": 5196,
-            "sourceUrl": "https://proaudiocenter.com/products/kicker-3-5-inch-coaxial-2-way-speakers-90w-peak-4-ohm-car-audio-46csc354-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/46csc354-kicker-cs-series-3-5-inch-coaxial-2-way-speakers-30w-rms-90w-peak-4-ohm-car-audio-pair-pro-audio-center-1.jpg?v=1702666879&width=600",
+            "sourceUrl": "https://www.worldwidestereo.com/products/kicker-46csc354-cs-series-3-1-2-2-way-coaxial-speakers",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/173127_WWS1.jpg?v=1760030974&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "3.5",
@@ -6945,7 +7033,14 @@
                 "rmsWatts": 30,
                 "ohms": 4.0
             },
-            "cartId": "45470198104232",
+            "cartId": "46684146041143",
+            "offers": [
+                {
+                    "sourceUrl": "https://proaudiocenter.com/products/kicker-3-5-inch-coaxial-2-way-speakers-90w-peak-4-ohm-car-audio-46csc354-pair",
+                    "priceCents": 5196,
+                    "cartId": "45470198104232"
+                }
+            ],
             "tier": "Budget SQ"
         },
         {
@@ -7121,8 +7216,8 @@
             "brand": "Kicker",
             "model": "46CSS684",
             "priceCents": 17999,
-            "sourceUrl": "https://proaudiocenter.com/products/46css684-kicker-cs-series-6x8-inch-component-speakers-3-4-inch-tweeters-75w-rms-car-audio-4-ohm-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/81wuj3-LuZL._AC_SL1500.jpg?v=1751043339&width=600",
+            "sourceUrl": "https://www.worldwidestereo.com/products/kicker-46css684-cs-series-6x8-2-way-component-speakers",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/173121_WWS1.jpg?v=1760030975&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "6x8",
@@ -7130,7 +7225,14 @@
                 "rmsWatts": 75,
                 "ohms": 4.0
             },
-            "cartId": "53068596838568",
+            "cartId": "46684569600311",
+            "offers": [
+                {
+                    "sourceUrl": "https://proaudiocenter.com/products/46css684-kicker-cs-series-6x8-inch-component-speakers-3-4-inch-tweeters-75w-rms-car-audio-4-ohm-pair",
+                    "priceCents": 17999,
+                    "cartId": "53068596838568"
+                }
+            ],
             "tier": "Budget SQ"
         },
         {
@@ -7391,8 +7493,8 @@
             "brand": "Kicker",
             "model": "51KSS6504",
             "priceCents": 24999,
-            "sourceUrl": "https://proaudiocenter.com/products/51kss6504-kicker-ks-series-6-5-6-1-2-inch-component-speakers-1-inch-tweeters-125w-rms-car-audio-4-ohm-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/Pic01_93811349-9c3f-4a4a-a390-34c1365ec639.jpg?v=1735834885&width=600",
+            "sourceUrl": "https://www.worldwidestereo.com/products/kicker-kss650-6-5-ks-series-component-speaker-system",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/3_5494b966-e92c-42ac-9318-03be32625f1a.jpg?v=1762447648&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "6.5",
@@ -7400,7 +7502,14 @@
                 "rmsWatts": 125,
                 "ohms": 4.0
             },
-            "cartId": "46404294738088",
+            "cartId": "47952544203063",
+            "offers": [
+                {
+                    "sourceUrl": "https://proaudiocenter.com/products/51kss6504-kicker-ks-series-6-5-6-1-2-inch-component-speakers-1-inch-tweeters-125w-rms-car-audio-4-ohm-pair",
+                    "priceCents": 24999,
+                    "cartId": "46404294738088"
+                }
+            ],
             "tier": "Mid-level SQ"
         },
         {
@@ -9690,7 +9799,7 @@
             "id": "sundown-e-6-5cs",
             "brand": "Sundown Audio",
             "model": "E-6.5CS",
-            "priceCents": 11199,
+            "priceCents": 15999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-6-5cs",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/e-65cs-65-6-12-component-car-audio-speakerstweeters-121745.png?v=1689636890&width=600",
             "specs": {
@@ -9711,7 +9820,7 @@
             "id": "sundown-e-6-5cx",
             "brand": "Sundown Audio",
             "model": "E-6.5CX",
-            "priceCents": 6719,
+            "priceCents": 8399,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-6-5cx",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/e-65cx-65-6-12-coaxial-car-audio-speakersbuilt-in-tweeters-258515.png?v=1689636886&width=600",
             "specs": {
@@ -9734,7 +9843,7 @@
             "id": "sundown-e-68cx",
             "brand": "Sundown Audio",
             "model": "E-68CX",
-            "priceCents": 13439,
+            "priceCents": 16799,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-68cx",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/e-68cx-6-x-8-6x8-coaxial-car-audio-speakersbuilt-in-tweeters-367511.png?v=1689636886&width=600",
             "specs": {
@@ -9757,7 +9866,7 @@
             "id": "sundown-e-69cx",
             "brand": "Sundown Audio",
             "model": "E-69CX",
-            "priceCents": 11199,
+            "priceCents": 15999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e69cx",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/e-69cx-6-x-9-6x9-coaxial-car-audio-speakersbuilt-in-tweeters-413581.png?v=1689636904&width=600",
             "specs": {
@@ -9780,7 +9889,7 @@
             "id": "sundown-ecx-8",
             "brand": "Sundown Audio",
             "model": "ECX-8",
-            "priceCents": 6399,
+            "priceCents": 7999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-ecx-8",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sundown-audio-ecx-8-8-pro-sound-coaxial-car-audio-speakers-958261.png?v=1689636960&width=600",
             "specs": {
@@ -9800,7 +9909,7 @@
             "id": "sundown-lcmr-10-4-ohm",
             "brand": "Sundown Audio",
             "model": "LCMR-10 4 Ohm",
-            "priceCents": 7999,
+            "priceCents": 9999,
             "sourceUrl": "https://sundownaudio.com/products/lcmr-10-100-watt-pro-audio-midrange-speaker?variant=48099272098102",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/LCMRv2-11-14-2.png?v=1749489255&width=600",
             "specs": {
@@ -9824,7 +9933,7 @@
             "id": "sundown-lcmr-10-8-ohm",
             "brand": "Sundown Audio",
             "model": "LCMR-10 8 Ohm",
-            "priceCents": 7999,
+            "priceCents": 9999,
             "sourceUrl": "https://sundownaudio.com/products/lcmr-10-100-watt-pro-audio-midrange-speaker?variant=48099272130870",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/LCMRv2-11-14-2.png?v=1749489255&width=600",
             "specs": {
@@ -9848,7 +9957,7 @@
             "id": "sundown-lcmr-8-4-ohm",
             "brand": "Sundown Audio",
             "model": "LCMR-8 4 Ohm",
-            "priceCents": 5599,
+            "priceCents": 6999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-lcmr-8?variant=45388093882678",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/lcmr-8-100-watt-pro-audio-midrange-speaker-777052.png?v=1689636893&width=600",
             "specs": {
@@ -9872,7 +9981,7 @@
             "id": "sundown-lcmr-8-8-ohm",
             "brand": "Sundown Audio",
             "model": "LCMR-8 8 Ohm",
-            "priceCents": 5599,
+            "priceCents": 6999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-lcmr-8?variant=45388093915446",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/lcmr-8-100-watt-pro-audio-midrange-speaker-777052.png?v=1689636893&width=600",
             "specs": {
@@ -9896,7 +10005,7 @@
             "id": "sundown-neopro-8-v4-4-ohm",
             "brand": "Sundown Audio",
             "model": "NeoPro-8 v.4 4 Ohm",
-            "priceCents": 16799,
+            "priceCents": 20999,
             "sourceUrl": "https://sundownaudio.com/products/neopro-8-v-4-130w-320w-pro-audio-midrange-speaker?variant=47428476043574",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/bryanchamberlain-NeoProV4-8-000.png?v=1699586151&width=600",
             "specs": {
@@ -9916,7 +10025,7 @@
             "id": "sundown-sa-69cx",
             "brand": "Sundown Audio",
             "model": "SA-69CX",
-            "priceCents": 20999,
+            "priceCents": 29999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sa-69cx",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sa-69cx-6-x-9-6x9-coaxial-car-audio-speakersbuilt-in-tweeters-237576.png?v=1689636893&width=600",
             "specs": {
@@ -11115,7 +11224,7 @@
             "id": "sundown-gt-r1-8-ohm",
             "brand": "Sundown Audio",
             "model": "GT-R1 8 Ohm",
-            "priceCents": 3199,
+            "priceCents": 3999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-gt-r1?variant=45388101157174",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/gt-r1-100-watt-great-super-tweeter-385986.png?v=1689636886&width=600",
             "specs": {
@@ -11487,6 +11596,25 @@
             "tier": "Mid-level SPL"
         },
         {
+            "id": "american-bass-godfather-12-d2",
+            "brand": "American Bass",
+            "model": "Godfather 12 D2",
+            "priceCents": 72583,
+            "sourceUrl": "https://americanbassusa.com/products/godfather-12-subwoofer?variant=43924466827487",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/products/godfather-12-subwoofer-107822.jpg?v=1754197108&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 12,
+                "rmsWatts": 3000,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 2.0,
+                "mountingDepthInches": 9.29,
+                "portedCuFt": 2.25
+            },
+            "cartId": "43924466827487",
+            "tier": "Competition SPL"
+        },
+        {
             "id": "american-bass-godfather-15-d1",
             "brand": "American Bass",
             "model": "Godfather 15 D1",
@@ -11503,6 +11631,25 @@
                 "portedCuFt": 3.0
             },
             "cartId": "43855313830111",
+            "tier": "Competition SPL"
+        },
+        {
+            "id": "american-bass-godfather-15-d2",
+            "brand": "American Bass",
+            "model": "Godfather 15 D2",
+            "priceCents": 92844,
+            "sourceUrl": "https://americanbassusa.com/products/godfather-15-subwoofer?variant=43855313862879",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/products/godfather-15-subwoofer-407718.jpg?v=1754197104&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 15,
+                "rmsWatts": 3000,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 2.0,
+                "mountingDepthInches": 9.92,
+                "portedCuFt": 3.0
+            },
+            "cartId": "43855313862879",
             "tier": "Competition SPL"
         },
         {
@@ -11598,6 +11745,25 @@
                 "portedCuFt": 1.3
             },
             "cartId": "46725348491487",
+            "tier": "Mid-level SPL"
+        },
+        {
+            "id": "american-bass-godzilla-8-d4",
+            "brand": "American Bass",
+            "model": "Godzilla 8 D4",
+            "priceCents": 27987,
+            "sourceUrl": "https://americanbassusa.com/products/godzilla-8-subwoofer?variant=46725348524255",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/files/godzilla-8-subwoofer-330778.png?v=1762443166&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 8,
+                "rmsWatts": 1200,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 4.0,
+                "mountingDepthInches": 6.46,
+                "portedCuFt": 1.3
+            },
+            "cartId": "46725348524255",
             "tier": "Mid-level SPL"
         },
         {
@@ -12356,25 +12522,6 @@
             },
             "cartId": "43857097392351",
             "tier": "Competition SPL"
-        },
-        {
-            "id": "american-bass-xo-10-d4",
-            "brand": "American Bass",
-            "model": "XO 10 D4",
-            "priceCents": 10108,
-            "sourceUrl": "https://americanbassusa.com/products/xo-1044-subwoofer?variant=47577601999071",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/products/xo-10-subwoofer-347183.jpg?v=1763748389&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 10,
-                "rmsWatts": 300,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 4.0,
-                "mountingDepthInches": 5.1,
-                "portedCuFt": 1.25
-            },
-            "cartId": "47577601999071",
-            "tier": "Budget SPL"
         },
         {
             "id": "american-bass-xo-12-d4",
@@ -14949,24 +15096,6 @@
             "tier": "Budget SPL"
         },
         {
-            "id": "ds18-psw10-4d",
-            "brand": "DS18",
-            "model": "PSW10.4D",
-            "priceCents": 17995,
-            "sourceUrl": "https://ds18.com/products/ds18-psw10-4d-10-water-resistant-shallow-subwoofer-500-watts-4-ohm-dvc",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/PSW10.4D-2000x2000.jpg?v=1742316069&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 10,
-                "rmsWatts": 500,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 4.0,
-                "mountingDepthInches": 3.0
-            },
-            "cartId": "40419596337213",
-            "tier": "Budget SPL"
-        },
-        {
             "id": "ds18-psw10-4s",
             "brand": "DS18",
             "model": "PSW10.4S",
@@ -15070,6 +15199,24 @@
                 "count": 3
             },
             "cartId": "39420983902269",
+            "tier": "Budget SPL"
+        },
+        {
+            "id": "ds18-zr12-2d",
+            "brand": "DS18",
+            "model": "ZR12.2D",
+            "priceCents": 19995,
+            "sourceUrl": "https://ds18.com/products/ds18-zr12-2d-zr-12-subwoofer-with-1500-watts-2-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/ZR12.2D-RIGHT-2000x2000.jpg?v=1742316838&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 12,
+                "rmsWatts": 750,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 2.0,
+                "mountingDepthInches": 6.6
+            },
+            "cartId": "39387704590397",
             "tier": "Budget SPL"
         },
         {
@@ -15356,23 +15503,6 @@
                 "ohmsPerCoil": 4.0
             },
             "cartId": "53117027582120",
-            "tier": "Budget SPL"
-        },
-        {
-            "id": "kicker-43c124",
-            "brand": "Kicker",
-            "model": "43C124",
-            "priceCents": 10988,
-            "sourceUrl": "https://proaudiocenter.com/products/43c124-kicker-12-comp-subwoofer-sub-150w-rms-4-ohm-svc",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71F3zFMaitL._AC_SL1500.jpg?v=1738177745&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 12,
-                "rmsWatts": 150,
-                "voiceCoils": 1,
-                "ohmsPerCoil": 4.0
-            },
-            "cartId": "51285202763944",
             "tier": "Budget SPL"
         },
         {
@@ -18257,8 +18387,8 @@
                 "portedCuFt": 2.0
             },
             "rating": {
-                "stars": 4.8373,
-                "count": 793
+                "stars": 4.8375,
+                "count": 794
             },
             "tier": "Mid-level SPL"
         },
@@ -18280,8 +18410,8 @@
                 "portedCuFt": 2.0
             },
             "rating": {
-                "stars": 4.8373,
-                "count": 793
+                "stars": 4.8375,
+                "count": 794
             },
             "tier": "Mid-level SPL"
         },
@@ -18445,7 +18575,7 @@
             "id": "sundown-e-12-v4-d4",
             "brand": "Sundown Audio",
             "model": "E-Series V.4 12\" D4",
-            "priceCents": 20799,
+            "priceCents": 25999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-series-v-4-12-500w-car-audio-subwoofer-sub?variant=45386390929718",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/e-series-v4-12-500w-subwoofer-314912.png?v=1689636893&width=600",
             "specs": {
@@ -18466,7 +18596,7 @@
             "id": "sundown-e-series-v4-12-d2",
             "brand": "Sundown Audio",
             "model": "E-Series V.4 12\" D2",
-            "priceCents": 20799,
+            "priceCents": 25999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-series-v-4-12-500w-car-audio-subwoofer-sub?variant=45386390962486",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/e-series-v4-12-500w-subwoofer-314912.png?v=1689636893&width=600",
             "specs": {
@@ -18487,7 +18617,7 @@
             "id": "sundown-e-series-v4-15-d2",
             "brand": "Sundown Audio",
             "model": "E-Series v.4 15\" D2",
-            "priceCents": 21839,
+            "priceCents": 27299,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-series-v-4-15-500w-car-audio-subwoofer-sub?variant=45386390896950",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/e-series-v4-15-500w-subwoofer-417146.png?v=1689636895&width=600",
             "specs": {
@@ -18508,7 +18638,7 @@
             "id": "sundown-e-series-v7-8-d2",
             "brand": "Sundown Audio",
             "model": "E-Series v.7 8\" D2",
-            "priceCents": 14399,
+            "priceCents": 17999,
             "sourceUrl": "https://sundownaudio.com/products/e-series-v-7-8-subwoofer?variant=67747477160246",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/EV78.png?v=1792175558&width=600",
             "specs": {
@@ -18527,7 +18657,7 @@
             "id": "sundown-horizon-hz-10-d4",
             "brand": "Sundown Audio",
             "model": "Horizon HZ 10\" D4",
-            "priceCents": 23999,
+            "priceCents": 29999,
             "sourceUrl": "https://sundownaudio.com/products/horizon-hz-10-subwoofer?variant=68160255656246",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/HZ10_Cover.png?v=1753242608&width=600",
             "specs": {
@@ -18547,7 +18677,7 @@
             "id": "sundown-horizon-hz-12-d4",
             "brand": "Sundown Audio",
             "model": "Horizon HZ 12\" D4",
-            "priceCents": 25599,
+            "priceCents": 31999,
             "sourceUrl": "https://sundownaudio.com/products/horizon-hz-12-subwoofer?variant=68160257327414",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/HZ12_Cover.png?v=1753242647&width=600",
             "specs": {
@@ -18567,7 +18697,7 @@
             "id": "sundown-horizon-hzs-10-d4",
             "brand": "Sundown Audio",
             "model": "Horizon HZS 10\" D4",
-            "priceCents": 19599,
+            "priceCents": 24499,
             "sourceUrl": "https://sundownaudio.com/products/horizon-hz-10-subwoofer-copy?variant=68160260702518",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/HZS10_Cover.png?v=1753242743&width=600",
             "specs": {
@@ -18586,7 +18716,7 @@
             "id": "sundown-horizon-hzs-12-d4",
             "brand": "Sundown Audio",
             "model": "Horizon HZS 12\" D4",
-            "priceCents": 20799,
+            "priceCents": 25999,
             "sourceUrl": "https://sundownaudio.com/products/horizon-hzs-12-subwoofer?variant=68160261095734",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/HZS10_Cover.png?v=1753242743&width=600",
             "specs": {
@@ -18605,7 +18735,7 @@
             "id": "sundown-m-series-m10-d1",
             "brand": "Sundown Audio",
             "model": "M-Series M10 D1",
-            "priceCents": 46399,
+            "priceCents": 57999,
             "sourceUrl": "https://sundownaudio.com/products/m-series-m10-1750w-subwoofer?variant=51753823174966",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/m_cover_12.png?v=1743533775&width=600",
             "specs": {
@@ -18628,7 +18758,7 @@
             "id": "sundown-m-series-m10-d2",
             "brand": "Sundown Audio",
             "model": "M-Series M10 D2",
-            "priceCents": 46399,
+            "priceCents": 57999,
             "sourceUrl": "https://sundownaudio.com/products/m-series-m10-1750w-subwoofer?variant=51753823207734",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/m_cover_12.png?v=1743533775&width=600",
             "specs": {
@@ -18652,7 +18782,7 @@
             "id": "sundown-m-series-m18-d1",
             "brand": "Sundown Audio",
             "model": "M-Series M18 D1",
-            "priceCents": 59999,
+            "priceCents": 74999,
             "sourceUrl": "https://sundownaudio.com/products/m-series-m18-1750w-subwoofer?variant=51753968959798",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/cover_photo.png?v=1743533837&width=600",
             "specs": {
@@ -18672,7 +18802,7 @@
             "id": "sundown-m-series-m18-d2",
             "brand": "Sundown Audio",
             "model": "M-Series M18 D2",
-            "priceCents": 59999,
+            "priceCents": 74999,
             "sourceUrl": "https://sundownaudio.com/products/m-series-m18-1750w-subwoofer?variant=51753968992566",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/cover_photo.png?v=1743533837&width=600",
             "specs": {
@@ -18692,7 +18822,7 @@
             "id": "sundown-nightshade-ns-series-ns6-10-d1",
             "brand": "Sundown Audio",
             "model": "Nightshade NS-Series NS6 10\" D1",
-            "priceCents": 83999,
+            "priceCents": 104999,
             "sourceUrl": "https://sundownaudio.com/products/nightshade-ns-series-ns6-10-3500w-subwoofer-ns-v-6?variant=47449577619766",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/NSv6-10-000.png?v=1699928998&width=600",
             "specs": {
@@ -18711,7 +18841,7 @@
             "id": "sundown-nightshade-ns-series-ns6-10-d2",
             "brand": "Sundown Audio",
             "model": "Nightshade NS-Series NS6 10\" D2",
-            "priceCents": 83999,
+            "priceCents": 104999,
             "sourceUrl": "https://sundownaudio.com/products/nightshade-ns-series-ns6-10-3500w-subwoofer-ns-v-6?variant=47449577554230",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/NSv6-10-000.png?v=1699928998&width=600",
             "specs": {
@@ -18730,7 +18860,7 @@
             "id": "sundown-nightshade-ns-series-ns6-12-d2",
             "brand": "Sundown Audio",
             "model": "Nightshade NS-Series NS6 12\" D2",
-            "priceCents": 87999,
+            "priceCents": 109999,
             "sourceUrl": "https://sundownaudio.com/products/nightshade-ns-series-ns6-12-3500w-subwoofer-ns-v-6?variant=47449621528886",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/NSv6-12-000.png?v=1699929563&width=600",
             "specs": {
@@ -18749,7 +18879,7 @@
             "id": "sundown-nightshade-ns-series-ns6-15-d1",
             "brand": "Sundown Audio",
             "model": "Nightshade NS-Series NS6 15\" D1",
-            "priceCents": 91199,
+            "priceCents": 113999,
             "sourceUrl": "https://sundownaudio.com/products/nightshade-ns-series-ns6-15-3500w-subwoofer-ns-v-6?variant=47449669632310",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/NSv6-15-000.png?v=1699929860&width=600",
             "specs": {
@@ -18772,7 +18902,7 @@
             "id": "sundown-nightshade-ns-series-ns6-15-d2",
             "brand": "Sundown Audio",
             "model": "Nightshade NS-Series NS6 15\" D2",
-            "priceCents": 91199,
+            "priceCents": 113999,
             "sourceUrl": "https://sundownaudio.com/products/nightshade-ns-series-ns6-15-3500w-subwoofer-ns-v-6?variant=47449669599542",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/NSv6-15-000.png?v=1699929860&width=600",
             "specs": {
@@ -18795,7 +18925,7 @@
             "id": "sundown-nightshade-ns-series-ns6-18-d1",
             "brand": "Sundown Audio",
             "model": "Nightshade NS-Series NS6 18\" D1",
-            "priceCents": 95999,
+            "priceCents": 119999,
             "sourceUrl": "https://sundownaudio.com/products/nightshade-ns-series-ns6-18-3500w-subwoofer-ns-v-6?variant=47449738445110",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/NSv6-18-000.png?v=1699929996&width=600",
             "specs": {
@@ -18818,7 +18948,7 @@
             "id": "sundown-nightshade-ns-series-ns6-18-d2",
             "brand": "Sundown Audio",
             "model": "Nightshade NS-Series NS6 18\" D2",
-            "priceCents": 95999,
+            "priceCents": 119999,
             "sourceUrl": "https://sundownaudio.com/products/nightshade-ns-series-ns6-18-3500w-subwoofer-ns-v-6?variant=47449738412342",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/NSv6-18-000.png?v=1699929996&width=600",
             "specs": {
@@ -18841,7 +18971,7 @@
             "id": "sundown-sa-classic-10-d2",
             "brand": "Sundown Audio",
             "model": "SA-Classic 10\" D2",
-            "priceCents": 26879,
+            "priceCents": 33599,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sa-series-classic-10-750w-black-motor-car-audio-subwoofer-sub?variant=45386574037302",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sa-classic-10-750w-black-motor-subwoofer-322910.png?v=1689636889&width=600",
             "specs": {
@@ -18859,31 +18989,10 @@
             "tier": "Mid-level SPL"
         },
         {
-            "id": "sundown-sa-classic-12-d2",
-            "brand": "Sundown Audio",
-            "model": "SA-Classic 12\" D2",
-            "priceCents": 28799,
-            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sa-series-classic-12-750w-black-motor-car-audio-subwoofer-sub?variant=45386574135606",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sa-classic-12-750w-black-motor-subwoofer-674716.png?v=1689636887&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 12,
-                "rmsWatts": 1000,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 2.0
-            },
-            "rating": {
-                "stars": 4.94,
-                "count": 17
-            },
-            "cartId": "45386574135606",
-            "tier": "Mid-level SPL"
-        },
-        {
             "id": "sundown-sa-classic-15-d2",
             "brand": "Sundown Audio",
             "model": "SA-Classic 15\" D2",
-            "priceCents": 28799,
+            "priceCents": 35999,
             "sourceUrl": "https://sundownaudio.com/products/sa-classic-15-750w-black-motor-subwoofer?variant=49146822525238",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/sa-classic-12-750w-black-motor-subwoofer-674716.png?v=1748628387&width=600",
             "specs": {
@@ -18904,7 +19013,7 @@
             "id": "sundown-sa-classic-15-d4",
             "brand": "Sundown Audio",
             "model": "SA-Classic 15\" D4",
-            "priceCents": 28799,
+            "priceCents": 35999,
             "sourceUrl": "https://sundownaudio.com/products/sa-classic-15-750w-black-motor-subwoofer?variant=49146822492470",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/sa-classic-12-750w-black-motor-subwoofer-674716.png?v=1748628387&width=600",
             "specs": {
@@ -18925,7 +19034,7 @@
             "id": "sundown-sa-series-v2-10-d2",
             "brand": "Sundown Audio",
             "model": "SA-Series v.2 10\" D2",
-            "priceCents": 32799,
+            "priceCents": 40999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sa-series-v-2-10-1000w-car-audio-subwoofer-sub?variant=45386665361718",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sa-series-v2-10-1000w-subwoofer-585676.png?v=1689636894&width=600",
             "specs": {
@@ -18946,7 +19055,7 @@
             "id": "sundown-sa-series-v2-18-d2",
             "brand": "Sundown Audio",
             "model": "SA-Series v.2 18\" D2",
-            "priceCents": 34999,
+            "priceCents": 49999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sa-series-v-2-18-1000w-car-audio-subwoofer-sub?variant=45386665754934",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sa-series-v2-18-1000w-subwoofer-617088.png?v=1689636894&width=600",
             "specs": {
@@ -18963,7 +19072,7 @@
             "id": "sundown-sa-series-v2-18-d4",
             "brand": "Sundown Audio",
             "model": "SA-Series v.2 18\" D4",
-            "priceCents": 34999,
+            "priceCents": 49999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sa-series-v-2-18-1000w-car-audio-subwoofer-sub?variant=45386665722166",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sa-series-v2-18-1000w-subwoofer-617088.png?v=1689636894&width=600",
             "specs": {
@@ -18980,7 +19089,7 @@
             "id": "sundown-sa-series-v3-10-d2",
             "brand": "Sundown Audio",
             "model": "SA-Series v.3 10\" D2",
-            "priceCents": 33599,
+            "priceCents": 41999,
             "sourceUrl": "https://sundownaudio.com/products/sa-series-v-3-10-subwoofer?variant=51585848115510",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/sav310.png?v=1739369359&width=600",
             "specs": {
@@ -19004,7 +19113,7 @@
             "id": "sundown-sa-series-v3-15-d2",
             "brand": "Sundown Audio",
             "model": "SA-Series v.3 15\" D2",
-            "priceCents": 37599,
+            "priceCents": 46999,
             "sourceUrl": "https://sundownaudio.com/products/sa-series-v-3-15-subwoofer?variant=51585869873462",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SAv31215.png?v=1739370106&width=600",
             "specs": {
@@ -19028,7 +19137,7 @@
             "id": "sundown-sa-series-v3-15-d4",
             "brand": "Sundown Audio",
             "model": "SA-Series v.3 15\" D4",
-            "priceCents": 37599,
+            "priceCents": 46999,
             "sourceUrl": "https://sundownaudio.com/products/sa-series-v-3-15-subwoofer?variant=51585822720310",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SAv31215.png?v=1739370106&width=600",
             "specs": {
@@ -19113,7 +19222,7 @@
             "id": "sundown-u-series-v2-15-d4",
             "brand": "Sundown Audio",
             "model": "U-Series v.2 15\" D4",
-            "priceCents": 55999,
+            "priceCents": 69999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-u-series-v2-15-1750w-car-audio-subwoofer-sub-u10-v-2?variant=45386773627190",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/Uv2-15-000-eddfdda6.png?v=1696604246&width=600",
             "specs": {
@@ -19137,7 +19246,7 @@
             "id": "sundown-u-series-v2-18-d2",
             "brand": "Sundown Audio",
             "model": "U-Series v.2 18\" D2",
-            "priceCents": 60799,
+            "priceCents": 75999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-u-series-v2-18-1750w-car-audio-subwoofer-sub-u10-v-2?variant=47418907623734",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/Uv2-18-000-e567c11d.png?v=1696604272&width=600",
             "specs": {
@@ -19157,7 +19266,7 @@
             "id": "sundown-u-series-v2-18-d4",
             "brand": "Sundown Audio",
             "model": "U-Series v.2 18\" D4",
-            "priceCents": 60799,
+            "priceCents": 75999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-u-series-v2-18-1750w-car-audio-subwoofer-sub-u10-v-2?variant=45386774184246",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/Uv2-18-000-e567c11d.png?v=1696604272&width=600",
             "specs": {
@@ -19177,7 +19286,7 @@
             "id": "sundown-z-series-zv6-10-d1",
             "brand": "Sundown Audio",
             "model": "Z-Series ZV6 10\" D1",
-            "priceCents": 76799,
+            "priceCents": 89999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-z-series-zv6-10-2500w-car-audio-subwoofer-sub-z-v-6?variant=45388023497014",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/z-series-zv6-10-2500w-subwoofer-z-v6-162245.png?v=1689637018&width=600",
             "specs": {
@@ -19198,7 +19307,7 @@
             "id": "sundown-z-series-zv6-10-d2",
             "brand": "Sundown Audio",
             "model": "Z-Series ZV6 10\" D2",
-            "priceCents": 76799,
+            "priceCents": 89999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-z-series-zv6-10-2500w-car-audio-subwoofer-sub-z-v-6?variant=45388023464246",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/z-series-zv6-10-2500w-subwoofer-z-v6-162245.png?v=1689637018&width=600",
             "specs": {
@@ -19219,7 +19328,7 @@
             "id": "sundown-z-series-zv6-18-d1",
             "brand": "Sundown Audio",
             "model": "Z-Series ZV6 18\" D1",
-            "priceCents": 91999,
+            "priceCents": 105999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-z-series-zv6-18-2500w-car-audio-subwoofer-sub-z-v-6?variant=45388024676662",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/z-series-zv6-18-2500w-subwoofer-z-v6-244908.png?v=1689637017&width=600",
             "specs": {
@@ -19236,7 +19345,7 @@
             "id": "sundown-z-series-zv6-18-d2",
             "brand": "Sundown Audio",
             "model": "Z-Series ZV6 18\" D2",
-            "priceCents": 91999,
+            "priceCents": 105999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-z-series-zv6-18-2500w-car-audio-subwoofer-sub-z-v-6?variant=45388024643894",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/z-series-zv6-18-2500w-subwoofer-z-v6-244908.png?v=1689637017&width=600",
             "specs": {
@@ -19253,7 +19362,7 @@
             "id": "sundown-z-series-zv7-12-d1",
             "brand": "Sundown Audio",
             "model": "Z-Series ZV7 12\" D1",
-            "priceCents": 105599,
+            "priceCents": 131999,
             "sourceUrl": "https://sundownaudio.com/products/z-series-zv7-12?variant=52523739283766",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/ZV712F.png?v=1761317339&width=600",
             "specs": {
@@ -19274,7 +19383,7 @@
             "id": "sundown-z-series-zv7-12-d2",
             "brand": "Sundown Audio",
             "model": "Z-Series ZV7 12\" D2",
-            "priceCents": 105599,
+            "priceCents": 131999,
             "sourceUrl": "https://sundownaudio.com/products/z-series-zv7-12?variant=52523739316534",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/ZV712F.png?v=1761317339&width=600",
             "specs": {
@@ -19295,7 +19404,7 @@
             "id": "sundown-z-series-zv7-15-d1",
             "brand": "Sundown Audio",
             "model": "Z-Series ZV7 15\" D1",
-            "priceCents": 114399,
+            "priceCents": 142999,
             "sourceUrl": "https://sundownaudio.com/products/z-series-zv7-15-subwoofer?variant=52523756093750",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/ZV7CoverImage.png?v=1761317339&width=600",
             "specs": {
@@ -19316,7 +19425,7 @@
             "id": "sundown-z-series-zv7-15-d2",
             "brand": "Sundown Audio",
             "model": "Z-Series ZV7 15\" D2",
-            "priceCents": 114399,
+            "priceCents": 142999,
             "sourceUrl": "https://sundownaudio.com/products/z-series-zv7-15-subwoofer?variant=52523756126518",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/ZV7CoverImage.png?v=1761317339&width=600",
             "specs": {
@@ -19337,7 +19446,7 @@
             "id": "sundown-z-series-zv7-18-d1",
             "brand": "Sundown Audio",
             "model": "Z-Series ZV7 18\" D1",
-            "priceCents": 123199,
+            "priceCents": 153999,
             "sourceUrl": "https://sundownaudio.com/products/z-series-zv7-18-subwoofer?variant=52523757666614",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/ZV7CoverImage.png?v=1761317339&width=600",
             "specs": {
@@ -19358,7 +19467,7 @@
             "id": "sundown-z-series-zv7-18-d2",
             "brand": "Sundown Audio",
             "model": "Z-Series ZV7 18\" D2",
-            "priceCents": 123199,
+            "priceCents": 153999,
             "sourceUrl": "https://sundownaudio.com/products/z-series-zv7-18-subwoofer?variant=52523757699382",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/ZV7CoverImage.png?v=1761317339&width=600",
             "specs": {
@@ -21291,38 +21400,6 @@
                         "rmsWatts": 5300
                     }
                 ]
-            },
-            "tier": "Competition SPL"
-        },
-        {
-            "id": "down4sound-jp63",
-            "brand": "Down4Sound",
-            "model": "JP63",
-            "priceCents": 99999,
-            "sourceUrl": "https://www.down4soundshop.com/down4sound-jp63-black-gloss-6300w-rms-amplifier/",
-            "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/21726/67995/down4sound-down4sound-jp63-black-gloss-or-6300w-rms-amplifier__09511.1777182127.jpg?c=2",
-            "specs": {
-                "type": "amplifier",
-                "channels": 1,
-                "ampClass": null,
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 2300
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 4300
-                    },
-                    {
-                        "ohms": 1.0,
-                        "rmsWatts": 6300
-                    }
-                ]
-            },
-            "rating": {
-                "stars": 5.0,
-                "count": 2
             },
             "tier": "Competition SPL"
         },
@@ -24154,8 +24231,8 @@
                 "fuseAmps": 120
             },
             "rating": {
-                "stars": 4.6474,
-                "count": 1906
+                "stars": 4.6471,
+                "count": 1907
             },
             "tier": "Budget SPL"
         },
@@ -24506,7 +24583,7 @@
             "id": "sundown-hz-100-4",
             "brand": "Sundown Audio",
             "model": "HZ-100.4",
-            "priceCents": 23199,
+            "priceCents": 28999,
             "sourceUrl": "https://sundownaudio.com/products/horizon-hz-100-4-4-channel-amplifier",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/HZ1004A-cover.png?v=1752764756&width=600",
             "specs": {
@@ -24531,7 +24608,7 @@
             "id": "sundown-hz-1000",
             "brand": "Sundown Audio",
             "model": "HZ-1000",
-            "priceCents": 23199,
+            "priceCents": 28999,
             "sourceUrl": "https://sundownaudio.com/products/horizon-hz-1000-1000-watt-rms-monoblock-amplifier",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/HZ1000A-cover.png?v=1752764697&width=600",
             "specs": {
@@ -24560,7 +24637,7 @@
             "id": "sundown-hz-1500",
             "brand": "Sundown Audio",
             "model": "HZ-1500",
-            "priceCents": 28799,
+            "priceCents": 35999,
             "sourceUrl": "https://sundownaudio.com/products/horizon-hz-1500-1500-watt-rms-monoblock-amplifier",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/HZ1500A-cover.png?v=1752764715&width=600",
             "specs": {
@@ -24589,7 +24666,7 @@
             "id": "sundown-hz-600",
             "brand": "Sundown Audio",
             "model": "HZ-600",
-            "priceCents": 19199,
+            "priceCents": 23999,
             "sourceUrl": "https://sundownaudio.com/products/horizon-hz-600-600-watt-rms-monoblock-amplifier",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/HZ600A-cover.png?v=1752764679&width=600",
             "specs": {
@@ -24618,7 +24695,7 @@
             "id": "sundown-hz-80-4",
             "brand": "Sundown Audio",
             "model": "HZ-80.4",
-            "priceCents": 20799,
+            "priceCents": 25999,
             "sourceUrl": "https://sundownaudio.com/products/horizon-hz-80-4-4-channel-amplifier",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/HZ804C-cover.png?v=1752764737&width=600",
             "specs": {
@@ -24640,39 +24717,10 @@
             "tier": "Budget SQ"
         },
         {
-            "id": "sundown-saev4-1000-1d",
-            "brand": "Sundown Audio",
-            "model": "SAEv4-1000.1D",
-            "priceCents": 27749,
-            "sourceUrl": "https://sundownaudio.com/products/saev4-1000-1d-600w-class-d-amplifier",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SAEv4-1000D-000.png?v=1707164476&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 1,
-                "ampClass": "D",
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 375
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 600
-                    },
-                    {
-                        "ohms": 1.0,
-                        "rmsWatts": 1000
-                    }
-                ]
-            },
-            "cartId": "46889537274166",
-            "tier": "Mid-level SPL"
-        },
-        {
             "id": "sundown-saev4-150-4",
             "brand": "Sundown Audio",
             "model": "SAEv4-150.4",
-            "priceCents": 39999,
+            "priceCents": 49999,
             "sourceUrl": "https://sundownaudio.com/products/saev4-150-4-225x4-4-channel-amplifier",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SAEv4-1504-000.png?v=1707164557&width=600",
             "specs": {
@@ -24697,7 +24745,7 @@
             "id": "sundown-saev4-200-4",
             "brand": "Sundown Audio",
             "model": "SAEv4-200.4",
-            "priceCents": 43999,
+            "priceCents": 54999,
             "sourceUrl": "https://sundownaudio.com/products/saev4-200-4-300x4-4-channel-amplifier",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SAEv4-2004-000.png?v=1707164657&width=600",
             "specs": {
@@ -24726,7 +24774,7 @@
             "id": "sundown-saev4-2000-1d",
             "brand": "Sundown Audio",
             "model": "SAEv4-2000.1D",
-            "priceCents": 37499,
+            "priceCents": 49999,
             "sourceUrl": "https://sundownaudio.com/products/saev4-2000-1d-2000w-class-d-amplifier",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SAEv4-2000D-000.png?v=1707164695&width=600",
             "specs": {
@@ -24755,7 +24803,7 @@
             "id": "sundown-saev4-3000-1d",
             "brand": "Sundown Audio",
             "model": "SAEv4-3000.1D",
-            "priceCents": 52499,
+            "priceCents": 69999,
             "sourceUrl": "https://sundownaudio.com/products/saev4-3000-1d-3000w-class-d-amplifier",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SAEv4-3000D-000.png?v=1707164735&width=600",
             "specs": {
@@ -24788,7 +24836,7 @@
             "id": "sundown-saev4-5000-1d",
             "brand": "Sundown Audio",
             "model": "SAEv4-5000.1D",
-            "priceCents": 74999,
+            "priceCents": 99999,
             "sourceUrl": "https://sundownaudio.com/products/saev4-5000-1d-amplifier",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SAEV45000-5.png?v=1763385591&width=600",
             "specs": {
@@ -24821,7 +24869,7 @@
             "id": "sundown-saev4-600-1d",
             "brand": "Sundown Audio",
             "model": "SAEv4-600.1D",
-            "priceCents": 23624,
+            "priceCents": 31499,
             "sourceUrl": "https://sundownaudio.com/products/saev4-600-1d-600w-class-d-amplifier",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SAEv4-600D-000.png?v=1707164774&width=600",
             "specs": {
@@ -24854,7 +24902,7 @@
             "id": "sundown-salt-1",
             "brand": "Sundown Audio",
             "model": "SALT-1",
-            "priceCents": 47999,
+            "priceCents": 59999,
             "sourceUrl": "https://sundownaudio.com/products/salt-1-1000w-class-d-amplifier",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SALT-1-1.png?v=1694536453&width=600",
             "specs": {
@@ -24883,7 +24931,7 @@
             "id": "sundown-salt-1-5",
             "brand": "Sundown Audio",
             "model": "SALT-1.5",
-            "priceCents": 55199,
+            "priceCents": 68999,
             "sourceUrl": "https://sundownaudio.com/products/salt-1-5-1000w-class-d-amplifier",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/Salt1.5.png?v=1694536755&width=600",
             "specs": {
@@ -24916,7 +24964,7 @@
             "id": "sundown-salt-2",
             "brand": "Sundown Audio",
             "model": "SALT-2",
-            "priceCents": 71999,
+            "priceCents": 89999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-salt-2-2000w-competition-car-audio-class-d-amplifier-amp",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/salt-2-2000w-class-d-amplifier-890226.png?v=1689636908&width=600",
             "specs": {
@@ -24949,7 +24997,7 @@
             "id": "sundown-salt-3",
             "brand": "Sundown Audio",
             "model": "SALT-3",
-            "priceCents": 95999,
+            "priceCents": 119999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-salt-3-3000w-competition-car-audio-class-d-amplifier-amp",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/salt-3-3000w-class-d-amplifier-281382.png?v=1689636961&width=600",
             "specs": {
@@ -24982,7 +25030,7 @@
             "id": "sundown-salt-500-4",
             "brand": "Sundown Audio",
             "model": "SALT-500.4",
-            "priceCents": 83999,
+            "priceCents": 104999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-salt-500-4-4-channel-500x4-car-audio-amplifier-amp",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/salt-5004-4-channel-500x4-amplifier-524266.png?v=1689636953&width=600",
             "specs": {
@@ -25007,7 +25055,7 @@
             "id": "sundown-salt-6",
             "brand": "Sundown Audio",
             "model": "SALT-6",
-            "priceCents": 151999,
+            "priceCents": 189999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-salt-6-6000w-competition-car-audio-class-d-amplifier-amp",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/salt-6-6000w-competition-class-d-amplifier-581236.png?v=1689636956&width=600",
             "specs": {
@@ -25040,7 +25088,7 @@
             "id": "sundown-salt-8",
             "brand": "Sundown Audio",
             "model": "SALT-8",
-            "priceCents": 175999,
+            "priceCents": 219999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-salt-8-8000w-competition-car-audio-class-d-amplifier-amp",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/salt-8-8000w-competition-class-d-amplifier-552940.png?v=1689636967&width=600",
             "specs": {
@@ -25073,7 +25121,7 @@
             "id": "sundown-sfb-1000-4",
             "brand": "Sundown Audio",
             "model": "SFB-1000.4",
-            "priceCents": 47999,
+            "priceCents": 59999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sfb-1000-4-4-channel-1000x4-car-audio-amplifier-amp",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sundown-audio-sfb-10004-4-channel-1000x4-car-audio-amplifieramp-876495.png?v=1689636954&width=600",
             "specs": {
@@ -25106,7 +25154,7 @@
             "id": "sundown-sfb-1000d-v2",
             "brand": "Sundown Audio",
             "model": "SFB-1000D",
-            "priceCents": 20799,
+            "priceCents": 25999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sfb-1000d-1000w-full-range-car-audio-amplifier-amp",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sundown-audio-sfb-1000d-1000w-full-range-car-audio-amplifieramp-237087.png?v=1689636953&width=600",
             "specs": {
@@ -25135,7 +25183,7 @@
             "id": "sundown-sfb-500-4",
             "brand": "Sundown Audio",
             "model": "SFB-500.4",
-            "priceCents": 33599,
+            "priceCents": 41999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sfb-500-4-4-channel-500x4-car-audio-amplifier-amp",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sundown-audio-sfb-5004-4-channel-500x4-car-audio-amplifieramp-585541.png?v=1689636977&width=600",
             "specs": {
@@ -25164,7 +25212,7 @@
             "id": "sundown-sfb-600d",
             "brand": "Sundown Audio",
             "model": "SFB-600D",
-            "priceCents": 15199,
+            "priceCents": 18999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sfb-600d-600w-full-range-car-audio-amplifier-amp",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sundown-audio-sfb-600d-600w-full-range-car-audio-amplifieramp-312027.png?v=1689636973&width=600",
             "specs": {
@@ -25193,7 +25241,7 @@
             "id": "sundown-sia-8000d",
             "brand": "Sundown Audio",
             "model": "SIA-8000D",
-            "priceCents": 79999,
+            "priceCents": 99999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sia-8000d-smart-8000w-wide-range-car-audio-class-d-amplifier-amp",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/SIA-8-Group.png?v=1712605274&width=600",
             "specs": {
@@ -25226,7 +25274,7 @@
             "id": "sundown-team-10k",
             "brand": "Sundown Audio",
             "model": "TEAM-10K",
-            "priceCents": 215999,
+            "priceCents": 269999,
             "sourceUrl": "https://sundownaudio.com/products/team-10k",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/1745272130548-3.png?v=1750126620&width=600",
             "specs": {
@@ -72709,28 +72757,6 @@
             "cartId": "41923905781834"
         },
         {
-            "id": "soundskins-dual-10-sealed-behind-the-seat-ford-f-150-supercrew-2015-standard-terminal-cup",
-            "brand": "SoundSkins",
-            "model": "Dual 10\" Sealed Behind The Seat Ford F-150 SuperCrew 2015+ / Standard Terminal Cup",
-            "priceCents": 40900,
-            "sourceUrl": "https://soundskinsglobal.com/products/soundskins-enclosures-ford-f-150-crew-cab-2015-dual-10-behind-the-seat-premium-usa-made-subwoofer-box-with-bed-liner-spray-finish",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/2594/3626/files/Photoroom_025_20250310_171726_b65c2e31-3246-4431-bbd6-4d722e41fe2d.png?v=1743553600&width=600",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 10,
-                "subCount": 2,
-                "boxType": "Sealed",
-                "netCuFt": 0.7,
-                "mountingDepthInches": 3.5,
-                "widthInches": 50.0,
-                "heightInches": 14.0,
-                "depthInches": 3.75,
-                "material": "MDF",
-                "vehicle": "Ford F-150 SuperCrew 2015+"
-            },
-            "cartId": "44058518388810"
-        },
-        {
             "id": "soundskins-dual-10-sealed-behind-the-seat-ford-super-duty-f-250-f-350-f-450-2017-none",
             "brand": "SoundSkins",
             "model": "Dual 10\" Sealed Behind The Seat Ford Super Duty F-250 / F-350 / F-450 2017+ / None",
@@ -75074,7 +75100,7 @@
             "id": "tru-spec-elite-prefab-dual-8-subwoofer-enclosure-sundown-x",
             "brand": "Tru Spec",
             "model": "ELITE Prefab Dual 8\" Subwoofer Enclosure Sundown X",
-            "priceCents": 25199,
+            "priceCents": 27999,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-elite-prefab-dual-8-subwoofer-enclosure-sundown-x",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/1722355054935__46755.jpg?v=1736440072&width=600",
             "specs": {
@@ -75096,7 +75122,7 @@
             "id": "tru-spec-elite-prefab-dual-kicker-solo-x-12-l7x-sub-up-port-back-subwoofer-enclosure",
             "brand": "Tru Spec",
             "model": "Elite Prefab Dual Kicker Solo X 12\" L7X Sub Up Port Back Subwoofer Enclosure",
-            "priceCents": 64799,
+            "priceCents": 71999,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-elite-prefab-dual-kicker-solo-x-12-l7x-sub-up-port-back-subwoofer-enclosure",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/168728468402264564__47570.png?v=1736438400&width=600",
             "specs": {
@@ -75122,7 +75148,7 @@
             "id": "tru-spec-elite-prefab-kicker-solo-x-12-l7x-sub-up-port-back-subwoofer-enclosure",
             "brand": "Tru Spec",
             "model": "Elite Prefab Kicker Solo X 12\" L7X Sub Up Port Back Subwoofer Enclosure",
-            "priceCents": 35999,
+            "priceCents": 39999,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-elite-prefab-kicker-solo-x-12-l7x-sub-up-port-back-subwoofer-enclosure",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/354266933_586365066957359_7738813313124927311_n__88554.jpg?v=1739493510&width=600",
             "specs": {
@@ -75148,7 +75174,7 @@
             "id": "tru-spec-elite-prefab-kicker-solo-x-12-l7x-subwoofer-enclosure",
             "brand": "Tru Spec",
             "model": "Elite Prefab Kicker Solo X 12\" L7X Subwoofer Enclosure",
-            "priceCents": 34199,
+            "priceCents": 37999,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-elite-prefab-kicker-solo-x-12-l7x-subwoofer-enclosure",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/168252772431759582__23119.png?v=1736438306&width=600",
             "specs": {
@@ -75174,7 +75200,7 @@
             "id": "tru-spec-elite-prefab-single-15-subwoofer-enclosure-sundown-u-15",
             "brand": "Tru Spec",
             "model": "Elite Prefab Single 15\" Subwoofer Enclosure Sundown U 15\"",
-            "priceCents": 35999,
+            "priceCents": 39999,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-elite-prefab-single-15-subwoofer-enclosure-sundown-u-15",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/167484971306652547__99050.jpg?v=1736437485&width=600",
             "specs": {
@@ -75196,7 +75222,7 @@
             "id": "tru-spec-elite-single-12-xxl-sundown-m-x-zv6-zv7-nsv6",
             "brand": "Tru Spec",
             "model": "Elite Single 12\" XXL: Sundown M, X, Zv6, Zv7, NSv6",
-            "priceCents": 35999,
+            "priceCents": 39999,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-elite-singler-12-xxl-sundown-x-zv6-nsv6",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/1694110468232__77492.jpg?v=1736438502&width=600",
             "specs": {
@@ -75218,7 +75244,7 @@
             "id": "tru-spec-elite-sundown-z8-dual-8-subwoofer-enclosure",
             "brand": "Tru Spec",
             "model": "Elite Sundown Z8 Dual 8\" Subwoofer Enclosure",
-            "priceCents": 26999,
+            "priceCents": 29999,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-elite-sundown-z8-dual-8-subwoofer-enclosure",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/82166.png?v=1757966027&width=600",
             "specs": {
@@ -75236,7 +75262,7 @@
             "id": "tru-spec-prefab-dual-10-sub-up-port-back-subwoofer-enclosure",
             "brand": "Tru Spec",
             "model": "Prefab dual 10\" Sub Up Port Back Subwoofer Enclosure",
-            "priceCents": 21149,
+            "priceCents": 23499,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-prefab-dual-10-sub-up-port-back-subwoofer-enclosure",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/165661063238641058__83062.jpg?v=1736437040&width=600",
             "specs": {
@@ -75257,7 +75283,7 @@
             "id": "tru-spec-prefab-dual-10-subwoofer-enclosure-sundown-sa-10v2",
             "brand": "Tru Spec",
             "model": "Prefab Dual 10\" Subwoofer Enclosure Sundown SA 10v2",
-            "priceCents": 16649,
+            "priceCents": 18499,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-prefab-dual-10-subwoofer-enclosure-sundown-sa-10v2",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/163640067940028229__14482.jpg?v=1736436694&width=600",
             "specs": {
@@ -75278,7 +75304,7 @@
             "id": "tru-spec-prefab-dual-12-sub-up-port-back-subwoofer-enclosure",
             "brand": "Tru Spec",
             "model": "Prefab Dual 12\" Sub Up Port Back Subwoofer Enclosure",
-            "priceCents": 26999,
+            "priceCents": 29999,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-prefab-dual-12-sub-up-port-back-subwoofer-enclosure",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/Phonto40295__00257.jpg?v=1736437000&width=600",
             "specs": {
@@ -75299,7 +75325,7 @@
             "id": "tru-spec-prefab-dual-12-subwoofer-enclosure-sundown-sa-12v2",
             "brand": "Tru Spec",
             "model": "Prefab Dual 12\" Subwoofer Enclosure Sundown SA 12v2",
-            "priceCents": 21149,
+            "priceCents": 23499,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-prefab-dual-12-subwoofer-enclosure-sundown-sa-12v2",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/1636650364557__02667.jpg?v=1736436699&width=600",
             "specs": {
@@ -75321,7 +75347,7 @@
             "id": "tru-spec-prefab-dual-8-subwoofer-enclosure-sundown-sa",
             "brand": "Tru Spec",
             "model": "Prefab Dual 8\" Subwoofer Enclosure Sundown SA",
-            "priceCents": 14399,
+            "priceCents": 15999,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-prefab-dual-8-subwoofer-enclosure-sundown-sa",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/1635965976563__27241.jpg?v=1736436691&width=600",
             "specs": {
@@ -75340,7 +75366,7 @@
             "id": "tru-spec-prefab-quad-8-subwoofer-enclosure-subs-up-port-back",
             "brand": "Tru Spec",
             "model": "Prefab Quad 8\" Subwoofer Enclosure Subs Up Port Back",
-            "priceCents": 26999,
+            "priceCents": 29999,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-prefab-quad-8-subwoofer-enclosure-subs-up-port-back",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/165516273805740114__64039.jpg?v=1736436987&width=600",
             "specs": {
@@ -75361,7 +75387,7 @@
             "id": "tru-spec-prefab-single-10-subwoofer-enclosure-sundown-sa-10v2",
             "brand": "Tru Spec",
             "model": "Prefab Single 10\" Subwoofer Enclosure Sundown SA 10v2",
-            "priceCents": 14399,
+            "priceCents": 15999,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-prefab-single-10-subwoofer-enclosure-sundown-sa-10v2",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/Phonto35033__59789.jpg?v=1736436588&width=600",
             "specs": {
@@ -75383,7 +75409,7 @@
             "id": "tru-spec-prefab-single-12-high-output-xxl-sub-up-port-back-subwoofer-enclosure",
             "brand": "Tru Spec",
             "model": "Prefab Single 12\" High Output XXL Sub Up Port Back Subwoofer Enclosure",
-            "priceCents": 21149,
+            "priceCents": 23499,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-prefab-single-12-high-output-xxl-sub-up-port-back-subwoofer-enclosure",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/165661233971241065__30881.jpg?v=1736437044&width=600",
             "specs": {
@@ -75404,7 +75430,7 @@
             "id": "tru-spec-prefab-single-12-subwoofer-enclosure-sundown-sa-12v2",
             "brand": "Tru Spec",
             "model": "Prefab Single 12\" Subwoofer Enclosure Sundown SA 12v2",
-            "priceCents": 15749,
+            "priceCents": 17499,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-prefab-single-12-subwoofer-enclosure-sundown-sa-12v2",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/Phonto27929__38443.jpg?v=1736436591&width=600",
             "specs": {
@@ -75426,7 +75452,7 @@
             "id": "tru-spec-prefab-single-15-sub-up-port-back-subwoofer-enclosure",
             "brand": "Tru Spec",
             "model": "Prefab Single 15\" Sub Up Port Back Subwoofer Enclosure",
-            "priceCents": 26999,
+            "priceCents": 29999,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-prefab-single-15-sub-up-port-back-subwoofer-enclosure",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/Phonto40278__43496.jpg?v=1736436996&width=600",
             "specs": {
@@ -75447,7 +75473,7 @@
             "id": "tru-spec-prefab-single-15-subwoofer-enclosure-sundown-sa-15v2",
             "brand": "Tru Spec",
             "model": "Prefab Single 15\" Subwoofer Enclosure Sundown SA 15v2",
-            "priceCents": 19799,
+            "priceCents": 21999,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-prefab-single-15-subwoofer-enclosure-sundown-sa-15v2",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/163828888436128914__76581.jpg?v=1736436726&width=600",
             "specs": {
@@ -75469,7 +75495,7 @@
             "id": "tru-spec-prefab-single-8-subwoofer-enclosure-sundown-sa",
             "brand": "Tru Spec",
             "model": "Prefab Single 8\" Subwoofer Enclosure Sundown SA",
-            "priceCents": 11699,
+            "priceCents": 12999,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-prefab-single-8-subwoofer-enclosure-sundown-sa",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/Phonto27060__86387.jpg?v=1736436583&width=600",
             "specs": {
@@ -75491,7 +75517,7 @@
             "id": "tru-spec-prefab-three-10-sub-up-port-back-subwoofer-enclosure",
             "brand": "Tru Spec",
             "model": "Prefab Three 10\" Sub Up Port Back Subwoofer Enclosure",
-            "priceCents": 26999,
+            "priceCents": 29999,
             "sourceUrl": "https://gpcaraudio.com/products/tru-spec-prefab-three-10-sub-up-port-back-subwoofer-enclosure",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0717/6994/8415/files/165660749904341049__61617.jpg?v=1736437032&width=600",
             "specs": {
@@ -76000,7 +76026,7 @@
             "id": "xs-power-d3400",
             "brand": "XS Power",
             "model": "D3400",
-            "priceCents": 34999,
+            "priceCents": 41999,
             "sourceUrl": "https://proaudiocenter.com/products/d3400-xs-power-battery-12v-agm-d-series-bci-group-34-2500w-4000w",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71CvGkBMYQS._AC_SL1440.jpg?v=1707854795&width=600",
             "specs": {
@@ -76030,7 +76056,7 @@
             "id": "xs-power-d4800",
             "brand": "XS Power",
             "model": "D4800",
-            "priceCents": 34999,
+            "priceCents": 39999,
             "sourceUrl": "https://proaudiocenter.com/products/d4800-xs-power-battery-12v-agm-d-series-bci-group-48-2000w-3300w",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/D4800-turn_jpg.webp?v=1726249527&width=600",
             "specs": {
@@ -76059,7 +76085,7 @@
             "id": "xs-power-li-ps925xr",
             "brand": "XS Power",
             "model": "Li-PS925XR",
-            "priceCents": 31499,
+            "priceCents": 34999,
             "sourceUrl": "https://4xspower.com/products/li-ps925xr",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0857/5339/7524/files/XS-Power-Li-PS925XR-580-586-Brass-Posts.png?v=1785793301&width=600",
             "specs": {
@@ -76088,7 +76114,7 @@
             "id": "xs-power-xmax-22",
             "brand": "XS Power",
             "model": "xMAX 22",
-            "priceCents": 38699,
+            "priceCents": 42999,
             "sourceUrl": "https://4xspower.com/products/xmax-22",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0857/5339/7524/files/XS-Power-xMAX-22-580-586-Brass-Posts.png?v=1785806961&width=600",
             "specs": {
@@ -76103,7 +76129,7 @@
             "id": "xs-power-xp600",
             "brand": "XS Power",
             "model": "XP600",
-            "priceCents": 8696,
+            "priceCents": 8999,
             "sourceUrl": "https://proaudiocenter.com/products/xp600-xs-power-12v-agm-supplemental-battery-20ah-600a-max",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/61KPwfPrNOL._AC_SL1500.jpg?v=1762897779&width=600",
             "specs": {
@@ -76115,7 +76141,7 @@
             "offers": [
                 {
                     "sourceUrl": "https://4xspower.com/products/xp600",
-                    "priceCents": 8999,
+                    "priceCents": 9999,
                     "cartId": "51672777130260"
                 }
             ]
@@ -76124,7 +76150,7 @@
             "id": "xs-power-xp750",
             "brand": "XS Power",
             "model": "XP750",
-            "priceCents": 11699,
+            "priceCents": 11999,
             "sourceUrl": "https://proaudiocenter.com/products/xp750-xs-power-12v-agm-supplemental-battery-22ah-750a-max",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/5D0989DF-4246-470A-99DC-8A93CDF7B233_1_201_a.jpg?v=1709253296&width=600",
             "specs": {
@@ -76138,7 +76164,7 @@
             "id": "xs-power-xp950",
             "brand": "XS Power",
             "model": "XP950",
-            "priceCents": 15749,
+            "priceCents": 17499,
             "sourceUrl": "https://proaudiocenter.com/products/xp950-xs-power-12v-agm-secondary-battery-powercell-35ah-950a-max-bci-group-u1r",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/XP950-turn_jpg.webp?v=1726521006&width=600",
             "specs": {
@@ -90467,88 +90493,13 @@
                 "fits": [
                     {
                         "make": "GMC",
-                        "model": "S-15",
-                        "detail": "1988-1995 4.3L"
-                    },
-                    {
-                        "make": "Chevrolet",
-                        "model": "Camaro",
-                        "detail": "1988-1992 5.0L"
-                    },
-                    {
-                        "make": "Pontiac",
-                        "model": "Firebird",
-                        "detail": "1988-1992 5.0L"
-                    },
-                    {
-                        "make": "Chevrolet",
-                        "model": "Tahoe",
-                        "detail": "1987-1995 All Gas Engines (No 2.7L & 7.4L)"
-                    },
-                    {
-                        "make": "Chevrolet",
-                        "model": "S-10",
-                        "detail": "1988-1995 4.3L"
-                    },
-                    {
-                        "make": "Chevrolet",
-                        "model": "Astro Van",
-                        "detail": "1987-1995 4.3L"
-                    },
-                    {
-                        "make": "GMC",
                         "model": "Safari",
                         "detail": "1990-1993 4.3L"
-                    },
-                    {
-                        "make": "GMC",
-                        "model": "Sierra",
-                        "detail": "1987-1995 4.3L"
-                    },
-                    {
-                        "make": "GMC",
-                        "model": "Yukon",
-                        "detail": "1987-1995 All Gas Engines (No 2.7L & 7.4L)"
-                    },
-                    {
-                        "make": "GMC",
-                        "model": "Suburban",
-                        "detail": "1987-1995 All Gas Engines (No 2.7L & 7.4L)"
                     },
                     {
                         "make": "Chevrolet",
                         "model": "Full Size Truck",
                         "detail": "1987-1995 V6 - V8 Gas Engines (No 2.7L & 7.4L)"
-                    },
-                    {
-                        "make": "GMC",
-                        "model": "Sierra",
-                        "detail": "1987-1995 5.0L"
-                    },
-                    {
-                        "make": "GMC",
-                        "model": "Sierra",
-                        "detail": "1987-1995 5.7L"
-                    },
-                    {
-                        "make": "Pontiac",
-                        "model": "Firebird",
-                        "detail": "1988-1992 5.7L"
-                    },
-                    {
-                        "make": "Chevrolet",
-                        "model": "Camaro",
-                        "detail": "1988-1992 5.7L"
-                    },
-                    {
-                        "make": "Chevrolet",
-                        "model": "Full Size Blazer",
-                        "detail": "1987-1995 All Gas Engines (No 7.4L)"
-                    },
-                    {
-                        "make": "Chevrolet",
-                        "model": "Suburban",
-                        "detail": "1987-1995 All Gas Engines (No 2.7L & 7.4L)"
                     }
                 ]
             }
@@ -96476,30 +96427,6 @@
             }
         },
         {
-            "id": "mechman-billet-240a-racing-alternator-88-95-gm-truck-mount",
-            "brand": "Mechman",
-            "model": "Billet 240A racing alternator 88-95 GM truck mount",
-            "priceCents": 55000,
-            "sourceUrl": "https://www.mechman.com/billet-240a-racing-alternator-88-95-gm-truck-mount-polished/",
-            "imageUrl": "https://cdn11.bigcommerce.com/s-yu3g4/images/stencil/305x395/products/6511/16462/Billet-240A-racing-alternator-88-95-GM-truck-mount-Polished-B81657240P-_14193__48484.1768993002.jpg?c=2",
-            "specs": {
-                "type": "alternator",
-                "amps": 240,
-                "fits": [
-                    {
-                        "make": "GMC",
-                        "model": "Safari",
-                        "detail": "1990-1993 4.3L"
-                    },
-                    {
-                        "make": "Chevrolet",
-                        "model": "Full Size Truck",
-                        "detail": "1987-1995 V6 - V8 Gas Engines (No 2.7L & 7.4L)"
-                    }
-                ]
-            }
-        },
-        {
             "id": "mechman-billet-320-amp-racing-alternator-gm-truck-ls-engine-swap",
             "brand": "Mechman",
             "model": "Billet 320 Amp Racing Alternator GM Truck LS Engine Swap",
@@ -99006,8 +98933,8 @@
             "brand": "KnuKonceptz",
             "model": "Kord Ultra Flex 14 AWG",
             "priceCents": 50,
-            "sourceUrl": "https://www.knukonceptz.com/product/kord-10-12-14-16-gauge-oxygen-free-copper-home-car-audio-speaker-wire/?attribute_pa_gauge=14&attribute_pa_color=blue&attribute_pa_length-feet=by-the-foot",
-            "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2022/09/KRD10BL.jpg",
+            "sourceUrl": "https://www.knukonceptz.com/product/kord-10-12-14-16-gauge-oxygen-free-copper-home-car-audio-speaker-wire/?attribute_pa_gauge=14&attribute_pa_color=red-black&attribute_pa_length-feet=by-the-foot",
+            "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2022/03/KRD10RBK.jpg",
             "specs": {
                 "type": "wire",
                 "gauge": 14,
@@ -99019,8 +98946,8 @@
             "brand": "KnuKonceptz",
             "model": "Kord Ultra Flex 16 AWG",
             "priceCents": 33,
-            "sourceUrl": "https://www.knukonceptz.com/product/kord-10-12-14-16-gauge-oxygen-free-copper-home-car-audio-speaker-wire/?attribute_pa_gauge=16&attribute_pa_color=blue&attribute_pa_length-feet=by-the-foot",
-            "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2022/09/KRD10BL.jpg",
+            "sourceUrl": "https://www.knukonceptz.com/product/kord-10-12-14-16-gauge-oxygen-free-copper-home-car-audio-speaker-wire/?attribute_pa_gauge=16&attribute_pa_color=red-black&attribute_pa_length-feet=by-the-foot",
+            "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2022/03/KRD10RBK.jpg",
             "specs": {
                 "type": "wire",
                 "gauge": 16,
