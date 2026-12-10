@@ -1,5 +1,5 @@
 {
-    "updatedOn": "2026-12-08",
+    "updatedOn": "2026-12-10",
     "products": [
         {
             "id": "alpine-hds-990",
@@ -504,27 +504,6 @@
             "cartId": "51275100291240"
         },
         {
-            "id": "jvc-kw-m795bw",
-            "brand": "JVC",
-            "model": "KW-M795BW",
-            "priceCents": 49900,
-            "sourceUrl": "https://proaudiocenter.com/products/kw-m795bw-jvc-digital-multimedia-receiver-6-92-double-din-touchscreen-head-unit-with-wireless-carplay-and-android-auto-am-fm-bluetooth-idatalink-maestro-siriusxm-ready-usb-port-car-radio",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/g105KWM795B-o_other5.jpg?v=1761945735&width=600",
-            "specs": {
-                "type": "headUnit",
-                "dinSize": "DoubleDin",
-                "preoutPairs": 3,
-                "preoutVolts": 3.0,
-                "features": [
-                    "CarPlay",
-                    "WirelessCarPlay",
-                    "AndroidAuto",
-                    "Bluetooth"
-                ]
-            },
-            "cartId": "54339729686696"
-        },
-        {
             "id": "jvc-kw-m875bw",
             "brand": "JVC",
             "model": "KW-M875BW",
@@ -790,10 +769,10 @@
         {
             "id": "kenwood-dmx958xr",
             "brand": "Kenwood",
-            "model": "DMX958XR",
+            "model": "Excelon DMX958XR",
             "priceCents": 109900,
-            "sourceUrl": "https://www.worldwidestereo.com/products/kenwood-dmx958xr-excelon-6-8-digital-multimedia-bluetooth-touchscreen-receiver-with-android-auto-apple-car-play-hd-radio",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/179077_WWS1.jpg?v=1762447681&width=600",
+            "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_88351_Kenwood_DMX958XR.aspx",
+            "imageUrl": "https://www.onlinecarstereo.com/CarAudio/assets/ProductImages/Kenwood_DMX958XR.jpg",
             "specs": {
                 "type": "headUnit",
                 "dinSize": "DoubleDin",
@@ -804,17 +783,11 @@
                     "CarPlay",
                     "WirelessCarPlay",
                     "AndroidAuto",
+                    "WirelessAndroidAuto",
                     "Bluetooth"
                 ]
             },
-            "cartId": "46685473800503",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.onlinecarstereo.com/CarAudio/p_88351_Kenwood_DMX958XR.aspx",
-                    "priceCents": 109900,
-                    "cartId": "88351"
-                }
-            ]
+            "cartId": "88351"
         },
         {
             "id": "kenwood-dnr1007xr",
@@ -1639,8 +1612,8 @@
                 ]
             },
             "rating": {
-                "stars": 3.7,
-                "count": 94
+                "stars": 3.0,
+                "count": 2
             },
             "cartId": "43808328810549"
         },
@@ -2121,7 +2094,7 @@
             "id": "alpine-brv-s40c",
             "brand": "Alpine",
             "model": "BRV-S40C",
-            "priceCents": 29995,
+            "priceCents": 23183,
             "sourceUrl": "https://www.worldwidestereo.com/products/alpine-brv-s40c-4-rdquo-bassrev-component-2-way-speaker-set",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Alpine-BRV-S40C-4-Component-Speaker-Bi-Amp-System-Image-01.jpg?v=1760968500&width=600",
             "specs": {
@@ -6408,40 +6381,6 @@
             "tier": "Budget SQ"
         },
         {
-            "id": "infinity-ref507f",
-            "brand": "Infinity",
-            "model": "REF507F",
-            "priceCents": 8245,
-            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-ref507f-5-25-inch-2-way-car-speakers-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF507F-5-25-Inch-2-Way-Car-Speakers-Pair-Image-01.jpg?v=1770055183&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "5.25",
-                "kind": "Coaxial",
-                "rmsWatts": 45,
-                "ohms": 3.0
-            },
-            "cartId": "50895719268663",
-            "tier": "Budget SQ"
-        },
-        {
-            "id": "infinity-ref607fsl",
-            "brand": "Infinity",
-            "model": "REF607FSL",
-            "priceCents": 8245,
-            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-ref607fsl-shallow-mount-6-5-inch-2-way-coaxial-car-speakers-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF607FSL-Shallow-Mount-6-5-Inch-2-Way-Coaxial-Car-Speakers-Pair-Image-03.jpg?v=1754074774&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Coaxial",
-                "rmsWatts": 55,
-                "ohms": 3.0
-            },
-            "cartId": "50899097157943",
-            "tier": "Budget SQ"
-        },
-        {
             "id": "jbl-club-34f",
             "brand": "JBL",
             "model": "Club 34F",
@@ -6524,23 +6463,6 @@
                 "ohms": 3.0
             },
             "cartId": "50906380337463",
-            "tier": "Budget SQ"
-        },
-        {
-            "id": "jbl-club-64csq",
-            "brand": "JBL",
-            "model": "Club 64CSQ",
-            "priceCents": 20245,
-            "sourceUrl": "https://www.worldwidestereo.com/products/jbl-club-64csq-6-5-inch-component-car-speaker-system",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Club-64CSQ-6-5-Inch-Component-Car-Speaker-System-Image-01.jpg?v=1762447673&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Component",
-                "rmsWatts": 95,
-                "ohms": 2.7
-            },
-            "cartId": "50906381222199",
             "tier": "Budget SQ"
         },
         {
@@ -11501,6 +11423,25 @@
             "tier": "Budget SPL"
         },
         {
+            "id": "american-bass-elite-12-d4",
+            "brand": "American Bass",
+            "model": "Elite 12 D4",
+            "priceCents": 19145,
+            "sourceUrl": "https://americanbassusa.com/products/elite-1244-subwoofer",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/products/elite-12-subwoofer-882653.jpg?v=1754197067&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 12,
+                "rmsWatts": 1200,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 4.0,
+                "mountingDepthInches": 6.77,
+                "portedCuFt": 2.5
+            },
+            "cartId": "48440117264607",
+            "tier": "Mid-level SPL"
+        },
+        {
             "id": "american-bass-elite-15-d4",
             "brand": "American Bass",
             "model": "Elite 15 D4",
@@ -12226,7 +12167,7 @@
             "id": "american-bass-vfl-8-d2",
             "brand": "American Bass",
             "model": "VFL 8 D2",
-            "priceCents": 19712,
+            "priceCents": 14137,
             "sourceUrl": "https://americanbassusa.com/products/vfl-comp-8d4-v2-subwoofer?variant=44754734121183",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/products/vfl-8-subwoofer-849596.jpg?v=1754197339&width=600",
             "specs": {
@@ -12245,7 +12186,7 @@
             "id": "american-bass-vfl-8-d4",
             "brand": "American Bass",
             "model": "VFL 8 D4",
-            "priceCents": 19712,
+            "priceCents": 14137,
             "sourceUrl": "https://americanbassusa.com/products/vfl-comp-8d4-v2-subwoofer?variant=44754734153951",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/products/vfl-8-subwoofer-849596.jpg?v=1754197339&width=600",
             "specs": {
@@ -15540,6 +15481,23 @@
             "tier": "Mid-level SPL"
         },
         {
+            "id": "kicker-44l7s104",
+            "brand": "Kicker",
+            "model": "44L7S104",
+            "priceCents": 23996,
+            "sourceUrl": "https://proaudiocenter.com/products/44l7s104-kicker-10-l7s-solo-baric-square-subwoofer-sub-600w-rms-4-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/517hPrCBfjL._AC_SL1382.jpg?v=1703790744&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 10,
+                "rmsWatts": 600,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 4.0
+            },
+            "cartId": "46192306061480",
+            "tier": "Mid-level SPL"
+        },
+        {
             "id": "kicker-44l7s122",
             "brand": "Kicker",
             "model": "44L7S122",
@@ -15554,6 +15512,23 @@
                 "ohmsPerCoil": 2.0
             },
             "cartId": "51547856601256",
+            "tier": "Mid-level SPL"
+        },
+        {
+            "id": "kicker-44l7s124",
+            "brand": "Kicker",
+            "model": "44L7S124",
+            "priceCents": 30396,
+            "sourceUrl": "https://proaudiocenter.com/products/44l7s124-kicker-12-l7s-solo-baric-square-subwoofer-sub-750w-rms-4-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/51RsM1ZGAnL._AC_SL1382.jpg?v=1733352620&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 12,
+                "rmsWatts": 750,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 4.0
+            },
+            "cartId": "50668154847400",
             "tier": "Mid-level SPL"
         },
         {
@@ -16323,23 +16298,6 @@
                 "portedCuFt": 3.0
             },
             "cartId": "92630",
-            "tier": "Budget SPL"
-        },
-        {
-            "id": "kicker-50cwcd84",
-            "brand": "Kicker",
-            "model": "50CWCD84",
-            "priceCents": 7996,
-            "sourceUrl": "https://proaudiocenter.com/products/50cwcd84-kicker-8-compc-subwoofer-sub-200w-rms-4-ohm-dvc",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/50cwcd84-kicker-8-compc-subwoofer-sub-200w-rms-4-ohm-dvc-pro-audio-center-1.jpg?v=1702667270&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 8,
-                "rmsWatts": 200,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 4.0
-            },
-            "cartId": "46011311063208",
             "tier": "Budget SPL"
         },
         {
@@ -18986,6 +18944,23 @@
                 "count": 6
             },
             "cartId": "45386574037302",
+            "tier": "Mid-level SPL"
+        },
+        {
+            "id": "sundown-sa-classic-12-d2",
+            "brand": "Sundown Audio",
+            "model": "SA-Classic 12\" D2",
+            "priceCents": 35999,
+            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sa-series-classic-12-750w-black-motor-car-audio-subwoofer-sub?variant=45386574135606",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sa-classic-12-750w-black-motor-subwoofer-674716.png?v=1689636887&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 12,
+                "rmsWatts": 1000,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 2.0
+            },
+            "cartId": "45386574135606",
             "tier": "Mid-level SPL"
         },
         {
@@ -24264,8 +24239,8 @@
                 "fuseAmps": 200
             },
             "rating": {
-                "stars": 4.6121,
-                "count": 2604
+                "stars": 4.6107,
+                "count": 2605
             },
             "tier": "Budget SPL"
         },
@@ -24392,8 +24367,8 @@
                 "fuseAmps": 80
             },
             "rating": {
-                "stars": 4.6755,
-                "count": 1328
+                "stars": 4.6749,
+                "count": 1329
             },
             "tier": "Budget SPL"
         },
@@ -25964,6 +25939,22 @@
                 "remoteTurnOn": true
             },
             "cartId": "42131424641084"
+        },
+        {
+            "id": "audiocontrol-lc2i",
+            "brand": "AudioControl",
+            "model": "LC2i",
+            "priceCents": 9900,
+            "sourceUrl": "https://www.audiocontrol.com/products/lc2i-2-channel-line-output-converter-accubass",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0581/2240/3900/files/LC2iRC_Hero.png?v=1777406218&width=600",
+            "specs": {
+                "type": "lineOutputConverter",
+                "channels": 2,
+                "active": true,
+                "maxInputWatts": 400,
+                "remoteTurnOn": true
+            },
+            "cartId": "42131438665788"
         },
         {
             "id": "audiocontrol-lc2i-pro",
@@ -98794,6 +98785,20 @@
             }
         },
         {
+            "id": "knukonceptz-karma-ss-14-awg",
+            "brand": "KnuKonceptz",
+            "model": "Karma SS 14 AWG",
+            "priceCents": 65,
+            "sourceUrl": "https://www.knukonceptz.com/product/karma-twisted-8-10-12-14-16-gauge-tinned-copper-speaker-wire/?attribute_pa_gauge=14&attribute_pa_length-feet=by-the-foot",
+            "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2022/03/KAR12SS.jpg",
+            "specs": {
+                "type": "wire",
+                "gauge": 14,
+                "use": "Speaker",
+                "tinned": true
+            }
+        },
+        {
             "id": "knukonceptz-karma-ss-16-awg",
             "brand": "KnuKonceptz",
             "model": "Karma SS 16 AWG",
@@ -98881,7 +98886,7 @@
             "brand": "KnuKonceptz",
             "model": "Kolossus Kandy 4 AWG",
             "priceCents": 280,
-            "sourceUrl": "https://www.knukonceptz.com/product/kolossus-neon-tinned-oxygen-free-copper-ofc-0-4-8-gauge-car-automotive-battery-power-ground-wire/?attribute_pa_gauge=4&attribute_pa_color=purple&attribute_pa_length-feet=by-the-foot",
+            "sourceUrl": "https://www.knukonceptz.com/product/kolossus-neon-tinned-oxygen-free-copper-ofc-0-4-8-gauge-car-automotive-battery-power-ground-wire/?attribute_pa_gauge=4&attribute_pa_color=green&attribute_pa_length-feet=by-the-foot",
             "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2022/03/Kandy.jpg",
             "specs": {
                 "type": "wire",
