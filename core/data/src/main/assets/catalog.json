@@ -1,5 +1,5 @@
 {
-    "updatedOn": "2026-12-10",
+    "updatedOn": "2026-12-11",
     "products": [
         {
             "id": "alpine-hds-990",
@@ -206,46 +206,6 @@
                 ]
             },
             "cartId": "68443870953793"
-        },
-        {
-            "id": "alpine-ilx-w670s",
-            "brand": "Alpine",
-            "model": "iLX-W670S",
-            "priceCents": 34995,
-            "sourceUrl": "https://www.cartoys.com/products/alpine-ilx-w670s-digital-media-receiver-copy",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/alpine-ilx-w670-7-media-receiver-apple-carplay-and-android-auto-530140.jpg?v=1737398659&width=600",
-            "specs": {
-                "type": "headUnit",
-                "dinSize": "DoubleDin",
-                "preoutPairs": 3,
-                "preoutVolts": 4.0,
-                "rmsWattsPerChannel": 50,
-                "features": [
-                    "CarPlay",
-                    "AndroidAuto",
-                    "Bluetooth"
-                ]
-            },
-            "cartId": "50655646777665"
-        },
-        {
-            "id": "alpine-ilx-w770",
-            "brand": "Alpine",
-            "model": "ILX-W770",
-            "priceCents": 49995,
-            "sourceUrl": "https://www.cartoys.com/products/alpine-ilx-w770",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/alpine-ilx-w770-digital-media-receiver-716373.jpg?v=1750308328&width=600",
-            "specs": {
-                "type": "headUnit",
-                "dinSize": "DoubleDin",
-                "preoutPairs": 3,
-                "preoutVolts": 4.0,
-                "features": [
-                    "CarPlay",
-                    "AndroidAuto"
-                ]
-            },
-            "cartId": "50259567378753"
         },
         {
             "id": "alpine-ilx-w770-m",
@@ -853,25 +813,6 @@
                 ]
             },
             "cartId": "46686974247223"
-        },
-        {
-            "id": "kenwood-dpx395mbt",
-            "brand": "Kenwood",
-            "model": "DPX395MBT",
-            "priceCents": 17900,
-            "sourceUrl": "https://www.worldwidestereo.com/products/kenwood-dpx395mbt-excelon-digital-media-receiver-with-bluetooth-and-amazon-alexa-built-in",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/178414_WWS1.jpg?v=1760030641&width=600",
-            "specs": {
-                "type": "headUnit",
-                "dinSize": "DoubleDin",
-                "preoutPairs": 3,
-                "preoutVolts": 5.0,
-                "rmsWattsPerChannel": 22,
-                "features": [
-                    "Bluetooth"
-                ]
-            },
-            "cartId": "47082936631607"
         },
         {
             "id": "kenwood-dpx505bt",
@@ -1736,7 +1677,7 @@
             "id": "pioneer-dmh-wt8000nex",
             "brand": "Pioneer",
             "model": "DMH-WT8000NEX",
-            "priceCents": 109999,
+            "priceCents": 129999,
             "sourceUrl": "https://www.cartoys.com/products/pioneer-dmh-wt8000nex",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/pioneer-dmh-wt8000nex-101-media-player-with-dolby-atmos-2488327.webp?v=1777398977&width=600",
             "specs": {
@@ -2094,7 +2035,7 @@
             "id": "alpine-brv-s40c",
             "brand": "Alpine",
             "model": "BRV-S40C",
-            "priceCents": 23183,
+            "priceCents": 23661,
             "sourceUrl": "https://www.worldwidestereo.com/products/alpine-brv-s40c-4-rdquo-bassrev-component-2-way-speaker-set",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Alpine-BRV-S40C-4-Component-Speaker-Bi-Amp-System-Image-01.jpg?v=1760968500&width=600",
             "specs": {
@@ -2159,23 +2100,6 @@
             "tier": "Budget SQ"
         },
         {
-            "id": "alpine-dm-65",
-            "brand": "Alpine",
-            "model": "DM-65",
-            "priceCents": 8995,
-            "sourceUrl": "https://www.worldwidestereo.com/products/alpine-dm-65-6-5-2-way-coaxial-speakers-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/DM65-G.jpg?v=1767727741&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Coaxial",
-                "rmsWatts": 50,
-                "ohms": 4.0
-            },
-            "cartId": "50214511870263",
-            "tier": "Budget SQ"
-        },
-        {
             "id": "alpine-dm-65-g",
             "brand": "Alpine",
             "model": "DM-65-G",
@@ -2197,8 +2121,8 @@
             "brand": "Alpine",
             "model": "DM-65C-G",
             "priceCents": 10995,
-            "sourceUrl": "https://www.worldwidestereo.com/products/alpine-dm-65c-g-6-5-2-way-component-speaker-set",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/DMC65.jpg?v=1767727251&width=600",
+            "sourceUrl": "https://proaudiocenter.com/products/dm-65c-g-alpine-dm-series-6-5-6-1-2-inch-2-way-component-speaker-set-w-tweeters-50w-rms-car-audio-4-ohm-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/61sOXU5REdL._AC_SL1500.jpg?v=1738795410&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "6.5",
@@ -2206,14 +2130,7 @@
                 "rmsWatts": 50,
                 "ohms": 4.0
             },
-            "cartId": "50214238978359",
-            "offers": [
-                {
-                    "sourceUrl": "https://proaudiocenter.com/products/dm-65c-g-alpine-dm-series-6-5-6-1-2-inch-2-way-component-speaker-set-w-tweeters-50w-rms-car-audio-4-ohm-pair",
-                    "priceCents": 10995,
-                    "cartId": "51371877204136"
-                }
-            ],
+            "cartId": "51371877204136",
             "tier": "Budget SQ"
         },
         {
@@ -6211,40 +6128,6 @@
             "tier": "Mid-level SQ"
         },
         {
-            "id": "infinity-kappa-603cf",
-            "brand": "Infinity",
-            "model": "Kappa 603CF",
-            "priceCents": 33745,
-            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-kappa-603cf-6-1-2-165mm-two-way-component-speaker-system",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/001_993a6eb1-f292-4d07-b6ee-1ed6e1575350.jpg?v=1773408121&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Component",
-                "rmsWatts": 110,
-                "ohms": 3.0
-            },
-            "cartId": "48142448820535",
-            "tier": "Mid-level SQ"
-        },
-        {
-            "id": "infinity-kappa-63xf",
-            "brand": "Infinity",
-            "model": "Kappa 63XF",
-            "priceCents": 18745,
-            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-kappa-63xf-6-1-2-165mm-two-way-car-speaker-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/001_67e3bdf9-1e94-4b6a-be36-423e974da0f0.jpg?v=1762447706&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Coaxial",
-                "rmsWatts": 85,
-                "ohms": 3.0
-            },
-            "cartId": "47652821631287",
-            "tier": "Mid-level SQ"
-        },
-        {
             "id": "infinity-kappa-693m",
             "brand": "Infinity",
             "model": "Kappa 693M",
@@ -6534,23 +6417,6 @@
             "tier": "Budget SPL"
         },
         {
-            "id": "jbl-stage3",
-            "brand": "JBL",
-            "model": "Stage3",
-            "priceCents": 9995,
-            "sourceUrl": "https://www.worldwidestereo.com/products/jbl-stage3-68-6-5-rdquo-2-way-coaxial-speakers-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-STAGE368-6-5-2-Way-Coaxial-Speakers-Pair-Image-01.jpg?v=1783517838&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Coaxial",
-                "rmsWatts": 70,
-                "ohms": 4.0
-            },
-            "cartId": "52636900262199",
-            "tier": "Budget SQ"
-        },
-        {
             "id": "jbl-stage3-38f",
             "brand": "JBL",
             "model": "Stage3 38F",
@@ -6582,23 +6448,6 @@
                 "ohms": 4.0
             },
             "cartId": "52636900196663",
-            "tier": "Budget SQ"
-        },
-        {
-            "id": "jbl-stage3-58f",
-            "brand": "JBL",
-            "model": "Stage3 58F",
-            "priceCents": 6995,
-            "sourceUrl": "https://www.worldwidestereo.com/products/jbl-stage3-58f-5-25-rdquo-2-way-coaxial-speakers-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-STAGE358F-5-25-2-Way-Coaxial-Speakers-Pair-Image-01.jpg?v=1783517837&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "5.25",
-                "kind": "Coaxial",
-                "rmsWatts": 60,
-                "ohms": 4.0
-            },
-            "cartId": "52636900229431",
             "tier": "Budget SQ"
         },
         {
@@ -7391,6 +7240,23 @@
                 "ohms": 4.0
             },
             "cartId": "46367742591144",
+            "tier": "Mid-level SQ"
+        },
+        {
+            "id": "kicker-51kss369",
+            "brand": "Kicker",
+            "model": "51KSS369",
+            "priceCents": 39999,
+            "sourceUrl": "https://proaudiocenter.com/products/51kss369-kicker-ks-series-6x9-inch-3-way-component-speakers-set-w-2-75-midrange-speaker-and-1-inch-tweeters-100w-rms-car-audio-4-ohm-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71bRUidmJ1L._AC_SL1500.jpg?v=1705095856&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6x9",
+                "kind": "Component",
+                "rmsWatts": 100,
+                "ohms": 4.0
+            },
+            "cartId": "46367804883112",
             "tier": "Mid-level SQ"
         },
         {
@@ -8393,29 +8259,6 @@
                 "count": 1
             },
             "cartId": "43808333791285",
-            "tier": "Budget SQ"
-        },
-        {
-            "id": "pioneer-ts-a1681f",
-            "brand": "Pioneer",
-            "model": "TS-A1681F",
-            "priceCents": 11000,
-            "sourceUrl": "https://usa.pioneer/products/ts-a1681f",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/ce5b951b1c7876c2e63c0c57c8d5bad271aa7471.jpg?v=1778089474&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Coaxial",
-                "rmsWatts": 80,
-                "ohms": 4.0,
-                "sensitivityDb": 91.0,
-                "mountingDepthInches": 2.375
-            },
-            "rating": {
-                "stars": 5.0,
-                "count": 1
-            },
-            "cartId": "43678431510581",
             "tier": "Budget SQ"
         },
         {
@@ -11667,44 +11510,6 @@
                 "portedCuFt": 3.824
             },
             "cartId": "44834994290911",
-            "tier": "Mid-level SPL"
-        },
-        {
-            "id": "american-bass-godzilla-8-d2",
-            "brand": "American Bass",
-            "model": "Godzilla 8 D2",
-            "priceCents": 27987,
-            "sourceUrl": "https://americanbassusa.com/products/godzilla-8-subwoofer?variant=46725348491487",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/files/godzilla-8-subwoofer-330778.png?v=1762443166&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 8,
-                "rmsWatts": 1200,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 2.0,
-                "mountingDepthInches": 6.46,
-                "portedCuFt": 1.3
-            },
-            "cartId": "46725348491487",
-            "tier": "Mid-level SPL"
-        },
-        {
-            "id": "american-bass-godzilla-8-d4",
-            "brand": "American Bass",
-            "model": "Godzilla 8 D4",
-            "priceCents": 27987,
-            "sourceUrl": "https://americanbassusa.com/products/godzilla-8-subwoofer?variant=46725348524255",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/files/godzilla-8-subwoofer-330778.png?v=1762443166&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 8,
-                "rmsWatts": 1200,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 4.0,
-                "mountingDepthInches": 6.46,
-                "portedCuFt": 1.3
-            },
-            "cartId": "46725348524255",
             "tier": "Mid-level SPL"
         },
         {
@@ -15019,24 +14824,6 @@
             "tier": "Budget SPL"
         },
         {
-            "id": "ds18-psw10-2d",
-            "brand": "DS18",
-            "model": "PSW10.2D",
-            "priceCents": 17995,
-            "sourceUrl": "https://ds18.com/products/ds18-psw10-2d-10-water-resistant-shallow-subwoofer-500-watts-rms-2-ohm-dvc",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/PSW10.2D-2000x2000.jpg?v=1742316071&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 10,
-                "rmsWatts": 500,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 2.0,
-                "mountingDepthInches": 3.0
-            },
-            "cartId": "40419577823293",
-            "tier": "Budget SPL"
-        },
-        {
             "id": "ds18-psw10-4s",
             "brand": "DS18",
             "model": "PSW10.4S",
@@ -15444,6 +15231,23 @@
                 "ohmsPerCoil": 4.0
             },
             "cartId": "53117027582120",
+            "tier": "Budget SPL"
+        },
+        {
+            "id": "kicker-43c124",
+            "brand": "Kicker",
+            "model": "43C124",
+            "priceCents": 10988,
+            "sourceUrl": "https://proaudiocenter.com/products/43c124-kicker-12-comp-subwoofer-sub-150w-rms-4-ohm-svc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71F3zFMaitL._AC_SL1500.jpg?v=1738177745&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 12,
+                "rmsWatts": 150,
+                "voiceCoils": 1,
+                "ohmsPerCoil": 4.0
+            },
+            "cartId": "51285202763944",
             "tier": "Budget SPL"
         },
         {
@@ -16763,6 +16567,23 @@
             "tier": "Budget SPL"
         },
         {
+            "id": "nvx-nsw84v3",
+            "brand": "NVX",
+            "model": "NSW84v3",
+            "priceCents": 7999,
+            "sourceUrl": "https://nvx.com/products/nsw84-version-3-nsw84v3-800w-peak-400w-rms-n-series-v3-8-dual-4-ohm-subwoofer",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0646/2577/0712/files/NSW84v3.jpg?v=1754659628&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 8,
+                "rmsWatts": 400,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 4.0
+            },
+            "cartId": "48258820112600",
+            "tier": "Budget SPL"
+        },
+        {
             "id": "nvx-smw10d4",
             "brand": "NVX",
             "model": "SMW10D4",
@@ -17086,6 +16907,23 @@
             "tier": "Competition SPL"
         },
         {
+            "id": "nvx-ysw104",
+            "brand": "NVX",
+            "model": "YSW104",
+            "priceCents": 12999,
+            "sourceUrl": "https://nvx.com/products/ysw104-1600w-peak-800w-rms-y-series-10-dual-4-ohm-subwoofer",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0646/2577/0712/files/YSW104.jpg?v=1754659621&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 10,
+                "rmsWatts": 800,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 4.0
+            },
+            "cartId": "48260328095960",
+            "tier": "Budget SPL"
+        },
+        {
             "id": "nvx-ysw122",
             "brand": "NVX",
             "model": "YSW122",
@@ -17100,6 +16938,23 @@
                 "ohmsPerCoil": 2.0
             },
             "cartId": "48261112561880",
+            "tier": "Budget SPL"
+        },
+        {
+            "id": "nvx-ysw124",
+            "brand": "NVX",
+            "model": "YSW124",
+            "priceCents": 13999,
+            "sourceUrl": "https://nvx.com/products/ysw124-1600w-peak-800w-rms-y-series-12-dual-4-ohm-subwoofer",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0646/2577/0712/files/YSW124.jpg?v=1754659614&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 12,
+                "rmsWatts": 800,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 4.0
+            },
+            "cartId": "48261351407832",
             "tier": "Budget SPL"
         },
         {
@@ -18947,23 +18802,6 @@
             "tier": "Mid-level SPL"
         },
         {
-            "id": "sundown-sa-classic-12-d2",
-            "brand": "Sundown Audio",
-            "model": "SA-Classic 12\" D2",
-            "priceCents": 35999,
-            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sa-series-classic-12-750w-black-motor-car-audio-subwoofer-sub?variant=45386574135606",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sa-classic-12-750w-black-motor-subwoofer-674716.png?v=1689636887&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 12,
-                "rmsWatts": 1000,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 2.0
-            },
-            "cartId": "45386574135606",
-            "tier": "Mid-level SPL"
-        },
-        {
             "id": "sundown-sa-classic-15-d2",
             "brand": "Sundown Audio",
             "model": "SA-Classic 15\" D2",
@@ -20423,32 +20261,6 @@
             "tier": "Budget SPL"
         },
         {
-            "id": "audison-forza-af-m4d",
-            "brand": "Audison",
-            "model": "Forza AF M4D",
-            "priceCents": 99999,
-            "sourceUrl": "https://www.cartoys.com/products/audison-af-m4d-4-channel-amplifier",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/audison-forza-af-m4d-4-channel-class-d-amplifier-1040w-rms-2623544.jpg?v=1796066166&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 4,
-                "ampClass": "D",
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 160
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 260
-                    }
-                ],
-                "fuseAmps": 60
-            },
-            "cartId": "68452084711745",
-            "tier": "High-end SQ"
-        },
-        {
             "id": "audison-sr-4-500-2",
             "brand": "Audison",
             "model": "SR 4.500.2",
@@ -20473,32 +20285,6 @@
             },
             "cartId": "68452078944577",
             "tier": "Mid-level SQ"
-        },
-        {
-            "id": "audison-voce-av-due",
-            "brand": "Audison",
-            "model": "Voce AV due",
-            "priceCents": 189999,
-            "sourceUrl": "https://www.cartoys.com/products/audison-av-due-2-channel-amplifier",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/audison-voce-av-due-2-channel-class-ab-amplifier-450w-x-2-rms-6629217.png?v=1796066119&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 2,
-                "ampClass": "AB",
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 260
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 450
-                    }
-                ],
-                "fuseAmps": 60
-            },
-            "cartId": "68452087923009",
-            "tier": "High-end SQ"
         },
         {
             "id": "ctsounds-atv2-125-4d",
@@ -22481,31 +22267,6 @@
             "tier": "Budget SQ"
         },
         {
-            "id": "jl-audio-rd1000-1",
-            "brand": "JL Audio",
-            "model": "RD1000/1",
-            "priceCents": 55999,
-            "sourceUrl": "https://www.cartoys.com/products/jl-audio-rd1000-1-mono-subwoofer-amplifier",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/jl-audio-rd10001-mono-subwoofer-amplifier-1000w-x-1-rms-at-2-ohms-5610000.jpg?v=1796389571&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 1,
-                "ampClass": "D",
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 600
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 1000
-                    }
-                ]
-            },
-            "cartId": "68452059906369",
-            "tier": "Mid-level SQ"
-        },
-        {
             "id": "jl-audio-rd1500-1",
             "brand": "JL Audio",
             "model": "RD1500/1",
@@ -22563,38 +22324,6 @@
                 "count": 5
             },
             "cartId": "45871",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.cartoys.com/products/jl-audio-rd400-4-4-channel-amplifier",
-                    "priceCents": 35999,
-                    "cartId": "68452060430657"
-                }
-            ],
-            "tier": "Mid-level SQ"
-        },
-        {
-            "id": "jl-audio-rd500-1",
-            "brand": "JL Audio",
-            "model": "RD500/1",
-            "priceCents": 39999,
-            "sourceUrl": "https://www.cartoys.com/products/jl-audio-rd500-1-mono-subwoofer-amplifier",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/jl-audio-rd5001-mono-subwoofer-amplifier-500w-rms-x-1-1184563.jpg?v=1796389571&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 1,
-                "ampClass": "D",
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 250
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 500
-                    }
-                ]
-            },
-            "cartId": "68452060135745",
             "tier": "Mid-level SQ"
         },
         {
@@ -23609,36 +23338,6 @@
             "tier": "Mid-level SQ"
         },
         {
-            "id": "rockford-fosgate-p500x1bd",
-            "brand": "Rockford Fosgate",
-            "model": "P500X1bd",
-            "priceCents": 42999,
-            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-p500x1bd-mono-subwoofer-amplifier",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-punch-p500x1bd-mono-subwoofer-amplifier-500w-rms-5064957.png?v=1796389578&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 1,
-                "ampClass": null,
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 150
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 300
-                    },
-                    {
-                        "ohms": 1.0,
-                        "rmsWatts": 500
-                    }
-                ],
-                "fuseAmps": 80
-            },
-            "cartId": "68452097818945",
-            "tier": "Mid-level SQ"
-        },
-        {
             "id": "rockford-fosgate-p600x4",
             "brand": "Rockford Fosgate",
             "model": "P600X4",
@@ -23725,36 +23424,6 @@
             "tier": "Budget SQ"
         },
         {
-            "id": "rockford-fosgate-r2-1200x1",
-            "brand": "Rockford Fosgate",
-            "model": "R2-1200X1",
-            "priceCents": 44999,
-            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-r2-1200x1-mono-subwoofer-amplifier",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-prime-r2-1200x1-mono-subwoofer-amplifier-1200w-rms-9068741.png?v=1796389578&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 1,
-                "ampClass": "D",
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 400
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 800
-                    },
-                    {
-                        "ohms": 1.0,
-                        "rmsWatts": 1200
-                    }
-                ],
-                "fuseAmps": 200
-            },
-            "cartId": "68452097360193",
-            "tier": "Budget SQ"
-        },
-        {
             "id": "rockford-fosgate-r2-200x2",
             "brand": "Rockford Fosgate",
             "model": "R2-200X2",
@@ -23808,32 +23477,6 @@
                 "fuseAmps": 50
             },
             "cartId": "68452097655105",
-            "tier": "Budget SQ"
-        },
-        {
-            "id": "rockford-fosgate-r2-300x4",
-            "brand": "Rockford Fosgate",
-            "model": "R2-300X4",
-            "priceCents": 30999,
-            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-r2-300x4-4-channel-amplifier",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-prime-r2-300x4-4-channel-amplifier-300w-rms-4174572.png?v=1796066111&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 4,
-                "ampClass": "D",
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 50
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 75
-                    }
-                ],
-                "fuseAmps": 60
-            },
-            "cartId": "68452096901441",
             "tier": "Budget SQ"
         },
         {
@@ -23945,36 +23588,6 @@
             "tier": "Budget SQ"
         },
         {
-            "id": "rockford-fosgate-t1000-1bdcp",
-            "brand": "Rockford Fosgate",
-            "model": "T1000-1bdCP",
-            "priceCents": 65999,
-            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-t1000-1bdcp-mono-subwoofer-amplifier",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-power-t1000-1bdcp-mono-subwoofer-amplifier-1000w-rms-9400411.png?v=1796389578&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 1,
-                "ampClass": null,
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 700
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 1000
-                    },
-                    {
-                        "ohms": 1.0,
-                        "rmsWatts": 1000
-                    }
-                ],
-                "fuseAmps": 150
-            },
-            "cartId": "68452092674369",
-            "tier": "High-end SQ"
-        },
-        {
             "id": "rockford-fosgate-t1000-4ad",
             "brand": "Rockford Fosgate",
             "model": "T1000-4ad",
@@ -24061,32 +23674,6 @@
             "tier": "High-end SQ"
         },
         {
-            "id": "rockford-fosgate-t600-4",
-            "brand": "Rockford Fosgate",
-            "model": "T600-4",
-            "priceCents": 65999,
-            "sourceUrl": "https://www.cartoys.com/products/rockford-fosgate-t600-4-4-channel-amplifier",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/rockford-fosgate-power-t600-4-4-channel-amplifier-600w-rms-1520608.png?v=1796066114&width=600",
-            "specs": {
-                "type": "amplifier",
-                "channels": 4,
-                "ampClass": "AB",
-                "ratings": [
-                    {
-                        "ohms": 4.0,
-                        "rmsWatts": 100
-                    },
-                    {
-                        "ohms": 2.0,
-                        "rmsWatts": 150
-                    }
-                ],
-                "fuseAmps": 80
-            },
-            "cartId": "68452093002049",
-            "tier": "High-end SQ"
-        },
-        {
             "id": "rockford-fosgate-t750x1bd",
             "brand": "Rockford Fosgate",
             "model": "T750X1bd",
@@ -24144,8 +23731,8 @@
                 "fuseAmps": 100
             },
             "rating": {
-                "stars": 4.6579,
-                "count": 2777
+                "stars": 4.658,
+                "count": 2778
             },
             "tier": "Budget SPL"
         },
@@ -24239,8 +23826,8 @@
                 "fuseAmps": 200
             },
             "rating": {
-                "stars": 4.6107,
-                "count": 2605
+                "stars": 4.6109,
+                "count": 2606
             },
             "tier": "Budget SPL"
         },
@@ -24305,8 +23892,8 @@
                 "fuseAmps": 350
             },
             "rating": {
-                "stars": 4.7477,
-                "count": 321
+                "stars": 4.7484,
+                "count": 322
             },
             "tier": "Budget SPL"
         },
@@ -25283,81 +24870,6 @@
             "cartId": "45058974810433"
         },
         {
-            "id": "audison-bit-nove-drc",
-            "brand": "Audison",
-            "model": "bit Nove DRC",
-            "priceCents": 67999,
-            "sourceUrl": "https://www.cartoys.com/products/audison-bit-nove-drc-digital-signal-processor-dsp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/audison-bit-nove-drc-9-channel-digital-signal-processor-with-drc-remote-7274419.jpg?v=1796066118&width=600",
-            "specs": {
-                "type": "dsp",
-                "inputs": 6,
-                "outputs": 9,
-                "speakerLevelInputs": true
-            },
-            "cartId": "68452087628097"
-        },
-        {
-            "id": "audison-bit-one-1",
-            "brand": "Audison",
-            "model": "bit One.1",
-            "priceCents": 81999,
-            "sourceUrl": "https://www.cartoys.com/products/audison-bit-one-1-digital-signal-processor-dsp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/audison-bit-one1-8-channel-digital-signal-processor-8296448.jpg?v=1796066120&width=600",
-            "specs": {
-                "type": "dsp",
-                "inputs": 8,
-                "outputs": 8,
-                "speakerLevelInputs": true
-            },
-            "cartId": "68452087497025"
-        },
-        {
-            "id": "audison-bit-one-hd-virtuoso",
-            "brand": "Audison",
-            "model": "bit One HD Virtuoso",
-            "priceCents": 209999,
-            "sourceUrl": "https://www.cartoys.com/products/audison-bit-one-hd-virtuoso-digital-signal-processor-dsp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/audison-bit-one-hd-virtuoso-13-channel-hi-res-digital-signal-processor-3933838.jpg?v=1796066119&width=600",
-            "specs": {
-                "type": "dsp",
-                "inputs": 12,
-                "outputs": 13,
-                "speakerLevelInputs": true
-            },
-            "cartId": "68452088906049"
-        },
-        {
-            "id": "audison-bit-ten",
-            "brand": "Audison",
-            "model": "bit Ten",
-            "priceCents": 52999,
-            "sourceUrl": "https://www.cartoys.com/products/audison-bit-ten-digital-signal-processor-dsp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/audison-bit-ten-5-channel-digital-signal-processor-2323585.jpg?v=1796066119&width=600",
-            "specs": {
-                "type": "dsp",
-                "inputs": 4,
-                "outputs": 5,
-                "speakerLevelInputs": true
-            },
-            "cartId": "68452086055233"
-        },
-        {
-            "id": "audison-bit-ten-d",
-            "brand": "Audison",
-            "model": "bit Ten D",
-            "priceCents": 54999,
-            "sourceUrl": "https://www.cartoys.com/products/audison-bit-ten-d-digital-signal-processor-dsp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/audison-bit-ten-d-4-in5-out-digital-signal-processor-with-optical-input-5852983.jpg?v=1796066118&width=600",
-            "specs": {
-                "type": "dsp",
-                "inputs": 4,
-                "outputs": 5,
-                "speakerLevelInputs": true
-            },
-            "cartId": "68452086382913"
-        },
-        {
             "id": "down4sound-ezy-dsp612",
             "brand": "Down4Sound",
             "model": "EZY-DSP612+",
@@ -25466,85 +24978,6 @@
             "cartId": "42666418077757"
         },
         {
-            "id": "goldhorn-dsp-10",
-            "brand": "Goldhorn",
-            "model": "DSP 10",
-            "priceCents": 37900,
-            "sourceUrl": "https://www.cartoys.com/products/goldhorn-dsp-10-digital-signal-processor-dsp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/goldhorn-dsp-10-10-channel-digital-signal-processor-6577432.webp?v=1796066172&width=600",
-            "specs": {
-                "type": "dsp",
-                "inputs": 8,
-                "outputs": 10,
-                "speakerLevelInputs": true,
-                "bluetooth": true
-            },
-            "cartId": "68452081500481"
-        },
-        {
-            "id": "goldhorn-dsp-16-ultra",
-            "brand": "Goldhorn",
-            "model": "DSP 16 Ultra",
-            "priceCents": 799999,
-            "sourceUrl": "https://www.cartoys.com/products/goldhorn-dsp-16-ultra-digital-signal-processor-dsp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/goldhorn-dsp-16-ultra-16-channel-digital-signal-processor-9419326.webp?v=1796066173&width=600",
-            "specs": {
-                "type": "dsp",
-                "inputs": 16,
-                "outputs": 16,
-                "speakerLevelInputs": true,
-                "bluetooth": true
-            },
-            "cartId": "68452081926465"
-        },
-        {
-            "id": "goldhorn-p2-dsp-pro-v2-0",
-            "brand": "Goldhorn",
-            "model": "P2 DSP Pro V2.0",
-            "priceCents": 339999,
-            "sourceUrl": "https://www.cartoys.com/products/goldhorn-p2-dsp-pro-v2-0-digital-signal-processor-dsp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/goldhorn-p2-dsp-pro-v20-hi-res-dsd-player-12-channel-dsp-8653240.png?v=1796066172&width=600",
-            "specs": {
-                "type": "dsp",
-                "inputs": 8,
-                "outputs": 12,
-                "speakerLevelInputs": true,
-                "bluetooth": true
-            },
-            "cartId": "68452082155841"
-        },
-        {
-            "id": "goldhorn-p5-dsp-ultra",
-            "brand": "Goldhorn",
-            "model": "P5 DSP Ultra",
-            "priceCents": 999999,
-            "sourceUrl": "https://www.cartoys.com/products/goldhorn-p5-dsp-ultra-digital-signal-processor-dsp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/goldhorn-p5-dsp-ultra-16-channel-dsp-with-built-in-hi-res-player-3421336.webp?v=1796066171&width=600",
-            "specs": {
-                "type": "dsp",
-                "inputs": 16,
-                "outputs": 16,
-                "speakerLevelInputs": true,
-                "bluetooth": true
-            },
-            "cartId": "68452082254145"
-        },
-        {
-            "id": "hertz-h8-dsp",
-            "brand": "Hertz",
-            "model": "H8 DSP",
-            "priceCents": 51999,
-            "sourceUrl": "https://www.cartoys.com/products/hertz-h8-dsp-digital-signal-processor-dsp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/hertz-h8-dsp-8-channel-digital-signal-processor-1758198.png?v=1796066348&width=600",
-            "specs": {
-                "type": "dsp",
-                "inputs": 4,
-                "outputs": 8,
-                "speakerLevelInputs": true
-            },
-            "cartId": "68452060823873"
-        },
-        {
             "id": "massive-audio-dsp48",
             "brand": "Massive Audio",
             "model": "DSP48",
@@ -25576,21 +25009,6 @@
             "cartId": "49415872905384"
         },
         {
-            "id": "mosconi-aero-6-8-dsp",
-            "brand": "Mosconi",
-            "model": "AERO 6|8 DSP",
-            "priceCents": 129999,
-            "sourceUrl": "https://www.cartoys.com/products/mosconi-aero-6-8-dsp-digital-signal-processor-dsp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/mosconi-aero-68-dsp-6-input-8-output-digital-signal-processor-6357016.jpg?v=1796066171&width=600",
-            "specs": {
-                "type": "dsp",
-                "inputs": 6,
-                "outputs": 8,
-                "speakerLevelInputs": true
-            },
-            "cartId": "68452084449601"
-        },
-        {
             "id": "mosconi-aero-8-12-dsp",
             "brand": "Mosconi",
             "model": "AERO 8|12 DSP",
@@ -25613,22 +25031,6 @@
             ]
         },
         {
-            "id": "mosconi-atomo-4-6-dsp",
-            "brand": "Mosconi",
-            "model": "ATOMO 4|6 DSP",
-            "priceCents": 54999,
-            "sourceUrl": "https://www.cartoys.com/products/mosconi-atomo-4-6-dsp-digital-signal-processor-dsp",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/mosconi-atomo-46-dsp-digital-signal-processor-4-input6-output-5128346.jpg?v=1796066290&width=600",
-            "specs": {
-                "type": "dsp",
-                "inputs": 4,
-                "outputs": 6,
-                "speakerLevelInputs": true,
-                "bluetooth": true
-            },
-            "cartId": "68452077535553"
-        },
-        {
             "id": "mosconi-atomo-4-8-dsp",
             "brand": "Mosconi",
             "model": "ATOMO 4|8 DSP",
@@ -25642,14 +25044,7 @@
                 "speakerLevelInputs": true,
                 "bluetooth": true
             },
-            "cartId": "52034181693608",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.cartoys.com/products/mosconi-atomo-4-8-dsp-digital-signal-processor-dsp",
-                    "priceCents": 97900,
-                    "cartId": "68452079173953"
-                }
-            ]
+            "cartId": "52034181693608"
         },
         {
             "id": "mosconi-gladen-dsp-8to12-aerospace",
@@ -25684,26 +25079,6 @@
                 "count": 32
             },
             "cartId": "52522"
-        },
-        {
-            "id": "prv-dsp-2-4x-bt",
-            "brand": "PRV Audio",
-            "model": "DSP 2.4X BT",
-            "priceCents": 7991,
-            "sourceUrl": "https://prvaudio.com/products/dsp-2-4x-bt-car-audio-bluetooth-dsp-4-channel-digital-sound-processor/",
-            "imageUrl": "https://prvaudio.com/wp-content/uploads/2025/11/DSP-2.4X-BT-Main-Highlight-with-the-app.jpg",
-            "specs": {
-                "type": "dsp",
-                "inputs": 2,
-                "outputs": 4,
-                "speakerLevelInputs": true,
-                "bluetooth": true
-            },
-            "rating": {
-                "stars": 5.0,
-                "count": 2
-            },
-            "cartId": "160946"
         },
         {
             "id": "prv-dsp-2-4x-team",
@@ -26003,38 +25378,6 @@
             ]
         },
         {
-            "id": "audiocontrol-lc6i",
-            "brand": "AudioControl",
-            "model": "LC6i",
-            "priceCents": 18500,
-            "sourceUrl": "https://www.cartoys.com/products/audiocontrol-lc6i-line-output-converter",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/audiocontrol-lc6i-6-channel-line-output-converter-4767819.jpg?v=1796066351&width=600",
-            "specs": {
-                "type": "lineOutputConverter",
-                "channels": 6,
-                "active": true,
-                "maxInputWatts": 400,
-                "remoteTurnOn": true
-            },
-            "cartId": "68452034969921"
-        },
-        {
-            "id": "audiocontrol-lc7i",
-            "brand": "AudioControl",
-            "model": "LC7i",
-            "priceCents": 12900,
-            "sourceUrl": "https://www.audiocontrol.com/products/lc7i-6-channel-line-output-converter-accubass",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0581/2240/3900/files/LC7i_01.png?v=1759788662&width=600",
-            "specs": {
-                "type": "lineOutputConverter",
-                "channels": 6,
-                "active": true,
-                "maxInputWatts": 400,
-                "remoteTurnOn": true
-            },
-            "cartId": "42131446300732"
-        },
-        {
             "id": "audiocontrol-lc7i-pro",
             "brand": "AudioControl",
             "model": "LC7i PRO",
@@ -26304,14 +25647,7 @@
                 "active": null,
                 "maxInputWatts": 55
             },
-            "cartId": "45765455347880",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.cartoys.com/products/kicker-46kisloc-line-output-converter",
-                    "priceCents": 2999,
-                    "cartId": "68452074062145"
-                }
-            ]
+            "cartId": "45765455347880"
         },
         {
             "id": "kicker-46kisloc2",
@@ -26633,21 +25969,6 @@
                 "remoteTurnOn": true
             },
             "cartId": "43077442830552"
-        },
-        {
-            "id": "pac-locpro-lp5-4",
-            "brand": "PAC",
-            "model": "LocPRO LP5-4",
-            "priceCents": 5000,
-            "sourceUrl": "https://www.cartoys.com/products/pac-lp5-4-line-output-converter",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/pac-locpro-lp5-4-4-channel-line-output-converter-6659638.jpg?v=1796066350&width=600",
-            "specs": {
-                "type": "lineOutputConverter",
-                "channels": 4,
-                "active": false,
-                "maxInputWatts": 55
-            },
-            "cartId": "68452040114497"
         },
         {
             "id": "pac-lp3-2",
@@ -37731,33 +37052,6 @@
                 "count": 5
             },
             "cartId": "20232"
-        },
-        {
-            "id": "down4sound-diy-flatpack-1-12bp",
-            "brand": "Down4Sound",
-            "model": "DIY-FLATPACK-1-12BP",
-            "priceCents": 13999,
-            "sourceUrl": "https://www.down4soundshop.com/down4sound-pro-fab-birch-flat-pack-12-1-12-sub-box-diy-12-inch-ported-subwoofer-enclosure-box/",
-            "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/20237/57412/down4sound-pro-fab-birch-flat-pack-12-or-1-12-sub-box-or-diy-12-inch-ported-subwoofer-enclosure-box__97696.1777182044.jpg?c=2",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 12,
-                "subCount": 1,
-                "boxType": "Ported",
-                "netCuFt": 2.0,
-                "tuningHz": 32.0,
-                "portAreaSqIn": 25.6,
-                "mountingDepthInches": 12.5,
-                "widthInches": 22.5,
-                "heightInches": 15.0,
-                "depthInches": 17.0,
-                "material": "Birch"
-            },
-            "rating": {
-                "stars": 4.0,
-                "count": 8
-            },
-            "cartId": "20237"
         },
         {
             "id": "down4sound-diy-flatpack-2-12bp",
@@ -60445,7 +59739,7 @@
             "model": "Kicker Solo-Baric L7X 15 Dual Ported 15\" Professional Series",
             "priceCents": 169999,
             "sourceUrl": "https://audiointensity.com/products/proline-x-professional-series-enclosure-for-dual-kicker-solo-x-15",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-professional-series-loaded-subwoofer-box-dual-kicker-solox-15-inchenclosed-subwooferproline-x-407321.webp?v=1761970505&width=600",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/kicker-solo-baric-l7x-15-dual-box-square.jpg?v=1796943494&width=600",
             "specs": {
                 "type": "enclosure",
                 "subSizeInches": 15,
@@ -72391,8 +71685,8 @@
                 "material": "MDF"
             },
             "rating": {
-                "stars": 4.7739,
-                "count": 1641
+                "stars": 4.7741,
+                "count": 1642
             }
         },
         {
@@ -76042,35 +75336,6 @@
                 "groupSize": "34R"
             },
             "cartId": "51849069854888"
-        },
-        {
-            "id": "xs-power-d4800",
-            "brand": "XS Power",
-            "model": "D4800",
-            "priceCents": 39999,
-            "sourceUrl": "https://proaudiocenter.com/products/d4800-xs-power-battery-12v-agm-d-series-bci-group-48-2000w-3300w",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/D4800-turn_jpg.webp?v=1726249527&width=600",
-            "specs": {
-                "type": "battery",
-                "chemistry": "AGM",
-                "ampHours": 72,
-                "groupSize": "48"
-            },
-            "cartId": "49683740360872"
-        },
-        {
-            "id": "xs-power-d925",
-            "brand": "XS Power",
-            "model": "D925",
-            "priceCents": 22999,
-            "sourceUrl": "https://proaudiocenter.com/products/d925-xs-power-battery-12v-agm-d-series-1000w-2000w-range",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/7B10B41B-72FA-4F3D-85FE-BCDBEA146724_1_201_a.jpg?v=1707435277&width=600",
-            "specs": {
-                "type": "battery",
-                "chemistry": "AGM",
-                "ampHours": 32
-            },
-            "cartId": "46715484733608"
         },
         {
             "id": "xs-power-li-ps925xr",
@@ -99133,8 +98398,8 @@
                 "groundCableFeet": 4
             },
             "rating": {
-                "stars": 4.4233,
-                "count": 189
+                "stars": 4.4263,
+                "count": 190
             }
         },
         {
