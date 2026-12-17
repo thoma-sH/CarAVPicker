@@ -1,5 +1,5 @@
 {
-    "updatedOn": "2026-12-11",
+    "updatedOn": "2026-12-17",
     "products": [
         {
             "id": "alpine-hds-990",
@@ -50,50 +50,22 @@
         {
             "id": "alpine-ilx-507",
             "brand": "Alpine",
-            "model": "ILX-507",
-            "priceCents": 77995,
-            "sourceUrl": "https://www.cartoys.com/products/alpine-ilx-507",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/alpine-ilx-507-7-media-receiver-with-apple-carplay-and-android-auto-325453.jpg?v=1734629750&width=600",
+            "model": "iLX-507",
+            "priceCents": 89995,
+            "sourceUrl": "https://www.worldwidestereo.com/products/alpine-ilx-507-7-hi-res-digital-multimedia-receiver",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/2_23d86346-1070-4195-8190-a60bb13088ac.jpg?v=1769728668&width=600",
             "specs": {
                 "type": "headUnit",
                 "dinSize": "DoubleDin",
                 "preoutPairs": 3,
                 "preoutVolts": 4.0,
-                "rmsWattsPerChannel": 18,
                 "features": [
                     "CarPlay",
                     "AndroidAuto",
                     "Bluetooth"
                 ]
             },
-            "cartId": "51017547809089",
-            "offers": [
-                {
-                    "sourceUrl": "https://www.worldwidestereo.com/products/alpine-ilx-507-7-hi-res-digital-multimedia-receiver",
-                    "priceCents": 89995,
-                    "cartId": "49771841618231"
-                }
-            ]
-        },
-        {
-            "id": "alpine-ilx-f411",
-            "brand": "Alpine",
-            "model": "iLX-F411",
-            "priceCents": 114999,
-            "sourceUrl": "https://www.cartoys.com/products/alpine-ilxf411",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/alpine-ilx-f411-1-din-11-halo11-extra-large-digital-media-receiver-car-stereo-462466.jpg?v=1724534997&width=600",
-            "specs": {
-                "type": "headUnit",
-                "dinSize": "SingleDin",
-                "preoutPairs": 3,
-                "preoutVolts": 4.0,
-                "features": [
-                    "CarPlay",
-                    "AndroidAuto",
-                    "Bluetooth"
-                ]
-            },
-            "cartId": "51017546432833"
+            "cartId": "49771841618231"
         },
         {
             "id": "alpine-ilx-f509",
@@ -121,7 +93,7 @@
             "id": "alpine-ilx-f509-halo9",
             "brand": "Alpine",
             "model": "iLX-F509 Halo9",
-            "priceCents": 164995,
+            "priceCents": 136294,
             "sourceUrl": "https://www.worldwidestereo.com/products/alpine-ilx-f509-halo9-9-hi-res-digital-multimedia-receiver",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/4_59aaf830-469d-4d39-bcb3-ea4f5cbb043d.jpg?v=1771369308&width=600",
             "specs": {
@@ -140,72 +112,50 @@
         {
             "id": "alpine-ilx-f511",
             "brand": "Alpine",
-            "model": "ILX-F511",
-            "priceCents": 169995,
-            "sourceUrl": "https://www.cartoys.com/products/alpine-ilx-f411",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/alpine-ilx-f511-halo-11-media-receiver-with-apple-carplay-and-android-auto-380086.jpg?v=1724535000&width=600",
+            "model": "iLX-F511",
+            "priceCents": 189995,
+            "sourceUrl": "https://proaudiocenter.com/products/ilx-f511-alpine-halo11-multimedia-receiver-11-floating-hd-touchscreen-display-hi-res-audio-head-unit-with-wireless-carplay-and-wireless-android-auto-hdmi-idatalink-maestro",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71unDb1yEZL._AC_SL1500.jpg?v=1706312908&width=600",
             "specs": {
                 "type": "headUnit",
                 "dinSize": "SingleDin",
                 "preoutPairs": 3,
                 "preoutVolts": 4.0,
-                "rmsWattsPerChannel": 18,
                 "features": [
                     "CarPlay",
+                    "WirelessCarPlay",
                     "AndroidAuto",
+                    "WirelessAndroidAuto",
                     "Bluetooth"
                 ]
             },
-            "cartId": "51017546367297",
-            "offers": [
-                {
-                    "sourceUrl": "https://proaudiocenter.com/products/ilx-f511-alpine-halo11-multimedia-receiver-11-floating-hd-touchscreen-display-hi-res-audio-head-unit-with-wireless-carplay-and-wireless-android-auto-hdmi-idatalink-maestro",
-                    "priceCents": 189995,
-                    "cartId": "46546052219048"
-                }
-            ]
-        },
-        {
-            "id": "alpine-ilx-w650",
-            "brand": "Alpine",
-            "model": "iLX-W650",
-            "priceCents": 15298,
-            "sourceUrl": "https://www.cartoys.com/products/alpine-ilx-w650",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/products/alpine-ilx-w650-7-media-receiver-with-apple-carplay-and-android-auto-7713914.jpg?v=1762543452&width=600",
-            "specs": {
-                "type": "headUnit",
-                "dinSize": "DoubleDin",
-                "preoutPairs": 3,
-                "preoutVolts": 4.0,
-                "features": [
-                    "CarPlay",
-                    "AndroidAuto",
-                    "Bluetooth"
-                ]
-            },
-            "cartId": "51017545810241"
+            "cartId": "46546052219048"
         },
         {
             "id": "alpine-ilx-w670-m",
             "brand": "Alpine",
             "model": "iLX-W670-M",
-            "priceCents": 39995,
-            "sourceUrl": "https://www.cartoys.com/products/alpine-ilx-w670-m-6-75-shallow-receiver-with-apple-carplay-android-auto",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/alpine-ilx-w670-m-675-shallow-receiver-with-apple-carplay-android-auto-6146485.jpg?v=1795980487&width=600",
+            "priceCents": 37995,
+            "sourceUrl": "https://proaudiocenter.com/products/ilx-w670-m-alpine-7-digital-multimedia-receiver-with-swc-adapter-shallow-chassis-double-din-touchscreen-head-unit-with-carplay-and-android-auto-idatalink-maestro-compatible",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71sepqHj6ML._AC_SL1500.jpg?v=1706141001&width=600",
             "specs": {
                 "type": "headUnit",
                 "dinSize": "DoubleDin",
-                "preoutPairs": 1,
-                "preoutVolts": 4.0,
-                "rmsWattsPerChannel": 16,
+                "preoutPairs": 3,
                 "features": [
                     "CarPlay",
-                    "WirelessCarPlay",
                     "AndroidAuto",
                     "Bluetooth"
                 ]
             },
-            "cartId": "68443870953793"
+            "cartId": "54721278279848",
+            "offers": [
+                {
+                    "sourceUrl": "https://www.cartoys.com/products/alpine-ilx-w670-m-6-75-shallow-receiver-with-apple-carplay-android-auto",
+                    "priceCents": 39995,
+                    "cartId": "68443870953793"
+                }
+            ]
         },
         {
             "id": "alpine-ilx-w770-m",
@@ -464,6 +414,27 @@
             "cartId": "51275100291240"
         },
         {
+            "id": "jvc-kw-m795bw",
+            "brand": "JVC",
+            "model": "KW-M795BW",
+            "priceCents": 49900,
+            "sourceUrl": "https://proaudiocenter.com/products/kw-m795bw-jvc-digital-multimedia-receiver-6-92-double-din-touchscreen-head-unit-with-wireless-carplay-and-android-auto-am-fm-bluetooth-idatalink-maestro-siriusxm-ready-usb-port-car-radio",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/g105KWM795B-o_other5.jpg?v=1761945735&width=600",
+            "specs": {
+                "type": "headUnit",
+                "dinSize": "DoubleDin",
+                "preoutPairs": 3,
+                "preoutVolts": 3.0,
+                "features": [
+                    "CarPlay",
+                    "WirelessCarPlay",
+                    "AndroidAuto",
+                    "Bluetooth"
+                ]
+            },
+            "cartId": "54339729686696"
+        },
+        {
             "id": "jvc-kw-m875bw",
             "brand": "JVC",
             "model": "KW-M875BW",
@@ -622,26 +593,24 @@
             "cartId": "50750033166647"
         },
         {
-            "id": "kenwood-dmx1058xr",
+            "id": "kenwood-ddx5707s",
             "brand": "Kenwood",
-            "model": "DMX1058XR",
-            "priceCents": 144900,
-            "sourceUrl": "https://www.worldwidestereo.com/products/kenwood-dmx1058xr-excelon-reference-10-1-inch-touchscreen-digital-multimedia-receiver",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Kenwood-DMX1058XR-eXcelon-10-1-Touchscreen-Digital-Multimedia-Receiver-Image-01.jpg?v=1763491133&width=600",
+            "model": "DDX5707S",
+            "priceCents": 49900,
+            "sourceUrl": "https://www.worldwidestereo.com/products/kenwood-ddx5707s-double-din-dvd-car-stereo-with-apple-carplay-and-android-auto-6-8-inch-touchscreen-bluetooth-backup-camera-input-subwoofer-out-usb-port-a-v-input-fm-am-car-radio",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/175327_WWS1.jpg?v=1770683631&width=600",
             "specs": {
                 "type": "headUnit",
-                "dinSize": "SingleDin",
+                "dinSize": "DoubleDin",
                 "preoutPairs": 3,
-                "preoutVolts": 5.0,
+                "preoutVolts": 2.0,
                 "features": [
                     "CarPlay",
-                    "WirelessCarPlay",
                     "AndroidAuto",
-                    "WirelessAndroidAuto",
                     "Bluetooth"
                 ]
             },
-            "cartId": "50750033330487"
+            "cartId": "46684668330295"
         },
         {
             "id": "kenwood-dmx40s",
@@ -750,27 +719,6 @@
             "cartId": "88351"
         },
         {
-            "id": "kenwood-dnr1007xr",
-            "brand": "Kenwood",
-            "model": "DNR1007XR",
-            "priceCents": 189900,
-            "sourceUrl": "https://www.cartoys.com/products/kenwood-dnr1007xr",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/kenwood-excelon-reference-dnr1007xr-navigation-101-xl-2din-car-stereo-receiver-386722.jpg?v=1750444655&width=600",
-            "specs": {
-                "type": "headUnit",
-                "dinSize": "DoubleDin",
-                "preoutPairs": 3,
-                "preoutVolts": 5.0,
-                "features": [
-                    "CarPlay",
-                    "WirelessCarPlay",
-                    "AndroidAuto",
-                    "Bluetooth"
-                ]
-            },
-            "cartId": "45058980708673"
-        },
-        {
             "id": "kenwood-dnr476s",
             "brand": "Kenwood",
             "model": "DNR476S",
@@ -813,6 +761,25 @@
                 ]
             },
             "cartId": "46686974247223"
+        },
+        {
+            "id": "kenwood-dpx395mbt",
+            "brand": "Kenwood",
+            "model": "DPX395MBT",
+            "priceCents": 17900,
+            "sourceUrl": "https://www.worldwidestereo.com/products/kenwood-dpx395mbt-excelon-digital-media-receiver-with-bluetooth-and-amazon-alexa-built-in",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/178414_WWS1.jpg?v=1760030641&width=600",
+            "specs": {
+                "type": "headUnit",
+                "dinSize": "DoubleDin",
+                "preoutPairs": 3,
+                "preoutVolts": 5.0,
+                "rmsWattsPerChannel": 22,
+                "features": [
+                    "Bluetooth"
+                ]
+            },
+            "cartId": "47082936631607"
         },
         {
             "id": "kenwood-dpx505bt",
@@ -1469,9 +1436,9 @@
             "id": "pioneer-dmh-w3000nex",
             "brand": "Pioneer",
             "model": "DMH-W3000NEX",
-            "priceCents": 41999,
-            "sourceUrl": "https://www.cartoys.com/products/pioneer-dmh-w3000nex",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/pioneer-dmh-w3000nex-68-media-receiver-with-wireless-apple-carplay-and-android-auto-377253.png?v=1724536430&width=600",
+            "priceCents": 48000,
+            "sourceUrl": "https://usa.pioneer/products/dmh-w3000nex",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/7a42765462ddccdd8bd12f65e281ceb62346dc82.jpg?v=1778089917&width=600",
             "specs": {
                 "type": "headUnit",
                 "dinSize": "DoubleDin",
@@ -1486,26 +1453,19 @@
                     "Bluetooth"
                 ]
             },
-            "cartId": "49235253461313",
-            "offers": [
-                {
-                    "sourceUrl": "https://usa.pioneer/products/dmh-w3000nex",
-                    "priceCents": 48000,
-                    "rating": {
-                        "stars": 4.0,
-                        "count": 6
-                    },
-                    "cartId": "43828284620853"
-                }
-            ]
+            "rating": {
+                "stars": 4.0,
+                "count": 6
+            },
+            "cartId": "43828284620853"
         },
         {
             "id": "pioneer-dmh-w3050nex",
             "brand": "Pioneer",
             "model": "DMH-W3050NEX",
-            "priceCents": 42999,
-            "sourceUrl": "https://www.cartoys.com/products/pioneer-dmh-w3050nex",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/pioneer-dmh-w3050nex-68-media-receiver-with-wireless-android-auto-and-apple-carplay-997541.png?v=1726523567&width=600",
+            "priceCents": 53000,
+            "sourceUrl": "https://usa.pioneer/products/dmh-w3050nex",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/3d39fe4097c7c6bc651f9ca48e057c0566441ecc.jpg?v=1778089862&width=600",
             "specs": {
                 "type": "headUnit",
                 "dinSize": "DoubleDin",
@@ -1514,22 +1474,17 @@
                 "rmsWattsPerChannel": 14,
                 "features": [
                     "CarPlay",
+                    "WirelessCarPlay",
                     "AndroidAuto",
+                    "WirelessAndroidAuto",
                     "Bluetooth"
                 ]
             },
-            "cartId": "49352307147073",
-            "offers": [
-                {
-                    "sourceUrl": "https://usa.pioneer/products/dmh-w3050nex",
-                    "priceCents": 53000,
-                    "rating": {
-                        "stars": 4.2,
-                        "count": 5
-                    },
-                    "cartId": "43828284686389"
-                }
-            ]
+            "rating": {
+                "stars": 4.2,
+                "count": 5
+            },
+            "cartId": "43828284686389"
         },
         {
             "id": "pioneer-dmh-w4660nex",
@@ -1677,7 +1632,7 @@
             "id": "pioneer-dmh-wt8000nex",
             "brand": "Pioneer",
             "model": "DMH-WT8000NEX",
-            "priceCents": 129999,
+            "priceCents": 109999,
             "sourceUrl": "https://www.cartoys.com/products/pioneer-dmh-wt8000nex",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0724/5692/9601/files/pioneer-dmh-wt8000nex-101-media-player-with-dolby-atmos-2488327.webp?v=1777398977&width=600",
             "specs": {
@@ -1803,7 +1758,7 @@
             },
             "rating": {
                 "stars": 5.0,
-                "count": 1
+                "count": 2
             },
             "cartId": "55786526900593"
         },
@@ -1831,8 +1786,8 @@
                     "sourceUrl": "https://usa.pioneer/products/mvh-s322bt",
                     "priceCents": 13000,
                     "rating": {
-                        "stars": 3.8,
-                        "count": 5
+                        "stars": 4.0,
+                        "count": 6
                     },
                     "cartId": "43730066767925"
                 }
@@ -2035,7 +1990,7 @@
             "id": "alpine-brv-s40c",
             "brand": "Alpine",
             "model": "BRV-S40C",
-            "priceCents": 23661,
+            "priceCents": 23422,
             "sourceUrl": "https://www.worldwidestereo.com/products/alpine-brv-s40c-4-rdquo-bassrev-component-2-way-speaker-set",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Alpine-BRV-S40C-4-Component-Speaker-Bi-Amp-System-Image-01.jpg?v=1760968500&width=600",
             "specs": {
@@ -2069,7 +2024,7 @@
             "id": "alpine-brv-s65c",
             "brand": "Alpine",
             "model": "BRV-S65C",
-            "priceCents": 34995,
+            "priceCents": 29003,
             "sourceUrl": "https://www.worldwidestereo.com/products/alpine-brv-s65c-6-5-bassrev-component-2-way-speaker-set",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Alpine-BRV-S65C-6-5-BassRev-Component-2-Way-Speaker-Set-Image-02.jpg?v=1760714732&width=600",
             "specs": {
@@ -2097,6 +2052,23 @@
                 "ohms": 4.0
             },
             "cartId": "51231576752439",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "alpine-dm-65",
+            "brand": "Alpine",
+            "model": "DM-65",
+            "priceCents": 8995,
+            "sourceUrl": "https://www.worldwidestereo.com/products/alpine-dm-65-6-5-2-way-coaxial-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/DM65-G.jpg?v=1767727741&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 50,
+                "ohms": 4.0
+            },
+            "cartId": "50214511870263",
             "tier": "Budget SQ"
         },
         {
@@ -2219,6 +2191,23 @@
             "tier": "High-end SQ"
         },
         {
+            "id": "alpine-r2-s65",
+            "brand": "Alpine",
+            "model": "R2-S65",
+            "priceCents": 32995,
+            "sourceUrl": "https://proaudiocenter.com/products/r2-s65-alpine-r-series-6-5-6-1-2-inch-high-resolution-coaxial-2-way-speakers-100w-rms-4-ohm-car-audio-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71pSMZi6T3L._AC_SL1500.jpg?v=1705105298&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 100,
+                "ohms": 4.0
+            },
+            "cartId": "46369084178600",
+            "tier": "Mid-level SQ"
+        },
+        {
             "id": "alpine-r2-s652",
             "brand": "Alpine",
             "model": "R2-S652",
@@ -2256,7 +2245,7 @@
             "id": "alpine-r2-s65c",
             "brand": "Alpine",
             "model": "R2-S65C",
-            "priceCents": 39995,
+            "priceCents": 29795,
             "sourceUrl": "https://www.worldwidestereo.com/products/alpine-r2-s653-r-series-6-5-component-speaker-set",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/7_e8b55b9b-f9ba-44bf-8df6-16491e343ee8.jpg?v=1766443134&width=600",
             "specs": {
@@ -2437,23 +2426,6 @@
             "tier": "Budget SQ"
         },
         {
-            "id": "alpine-s2-s69c",
-            "brand": "Alpine",
-            "model": "S2-S69C",
-            "priceCents": 23995,
-            "sourceUrl": "https://proaudiocenter.com/products/s2-s69c-alpine-s-series-6x9-inch-component-speakers-set-85w-rms-4-ohm-car-audio-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/61DFcK4gh5L._AC_SL1500.jpg?v=1773944143&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6x9",
-                "kind": "Component",
-                "rmsWatts": 85,
-                "ohms": 4.0
-            },
-            "cartId": "55348213317800",
-            "tier": "Budget SQ"
-        },
-        {
             "id": "alpine-s2-s80c",
             "brand": "Alpine",
             "model": "S2-S80C",
@@ -2526,26 +2498,6 @@
                 "soldSingly": true
             },
             "cartId": "48675145318623",
-            "tier": "Budget SPL"
-        },
-        {
-            "id": "american-bass-godfather-6-5-midrange",
-            "brand": "American Bass",
-            "model": "Godfather 6.5 Midrange",
-            "priceCents": 4876,
-            "sourceUrl": "https://americanbassusa.com/products/godfather-6-5-midrange-speaker",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/products/godfather-65-midrange-speaker-932020.jpg?v=1754197106&width=600",
-            "specs": {
-                "type": "speaker",
-                "size": "6.5",
-                "kind": "Midrange",
-                "rmsWatts": 300,
-                "ohms": 4.0,
-                "sensitivityDb": 96.0,
-                "mountingDepthInches": 3.03,
-                "soldSingly": true
-            },
-            "cartId": "48675128443103",
             "tier": "Budget SPL"
         },
         {
@@ -6128,6 +6080,23 @@
             "tier": "Mid-level SQ"
         },
         {
+            "id": "infinity-kappa-53xf",
+            "brand": "Infinity",
+            "model": "Kappa 53XF",
+            "priceCents": 14995,
+            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-kappa-53xf-5-1-4-133mm-two-way-car-speaker-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/001_eff7cc01-3d4f-45f0-a1d4-753a8948306d.jpg?v=1770053639&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "5.25",
+                "kind": "Coaxial",
+                "rmsWatts": 60,
+                "ohms": 3.0
+            },
+            "cartId": "50887985922359",
+            "tier": "Mid-level SQ"
+        },
+        {
             "id": "infinity-kappa-693m",
             "brand": "Infinity",
             "model": "Kappa 693M",
@@ -6162,20 +6131,37 @@
             "tier": "Budget SQ"
         },
         {
-            "id": "infinity-primus-603cf",
+            "id": "infinity-primus-603f",
             "brand": "Infinity",
-            "model": "Primus 603CF",
-            "priceCents": 12995,
-            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-primus-603cf-6-5-inch-2-way-car-speaker-system",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-PR603CF-6-5-Inch-2-Way-Component-System-Pair-Image-03.jpg?v=1753797206&width=600",
+            "model": "Primus 603F",
+            "priceCents": 7995,
+            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-primus-603f-6-5-inch-2-way-car-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-PR603F-6-5-Inch-2-Way-Multi-element-Speakers-Pair-Image-01.jpg?v=1783956082&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "6.5",
                 "kind": "Coaxial",
-                "rmsWatts": 60,
+                "rmsWatts": 50,
                 "ohms": 3.0
             },
-            "cartId": "50888457879863",
+            "cartId": "52657917264183",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "infinity-primus-683f",
+            "brand": "Infinity",
+            "model": "Primus 683F",
+            "priceCents": 8995,
+            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-pr683f-6x8-inch-2-way-custom-fit-car-speakerst-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-PR683F-6x8-Inch-2-Way-Custom-Fit-Car-Speakerst-Pair-Image-05.jpg?v=1754683677&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 55,
+                "ohms": 3.0
+            },
+            "cartId": "50898840879415",
             "tier": "Budget SQ"
         },
         {
@@ -6261,6 +6247,74 @@
                 "ohms": 3.0
             },
             "cartId": "50898881806647",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "infinity-ref607fsl",
+            "brand": "Infinity",
+            "model": "REF607FSL",
+            "priceCents": 8245,
+            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-ref607fsl-shallow-mount-6-5-inch-2-way-coaxial-car-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF607FSL-Shallow-Mount-6-5-Inch-2-Way-Coaxial-Car-Speakers-Pair-Image-03.jpg?v=1754074774&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 55,
+                "ohms": 3.0
+            },
+            "cartId": "50899097157943",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "infinity-ref687f-6x8",
+            "brand": "Infinity",
+            "model": "REF687F 6x8",
+            "priceCents": 9745,
+            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-ref687f-6x8-inch-2-way-car-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF687F-6x8-Inch-2-Way-Car-Speakers-Pair-Image-01.jpg?v=1762447738&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6x8",
+                "kind": "Coaxial",
+                "rmsWatts": 60,
+                "ohms": 3.0
+            },
+            "cartId": "50899097223479",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "infinity-ref697cf-6x9",
+            "brand": "Infinity",
+            "model": "REF697CF 6x9",
+            "priceCents": 20995,
+            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-ref697cf-6x9-inch-2-way-car-speaker-system",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF697CF-6x9-Inch-2-Way-Car-Speaker-System-Image-01.jpg?v=1762447738&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6x9",
+                "kind": "Coaxial",
+                "rmsWatts": 250,
+                "ohms": 3.0
+            },
+            "cartId": "50899147817271",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "infinity-ref697mf-6x9",
+            "brand": "Infinity",
+            "model": "REF697MF 6x9",
+            "priceCents": 12745,
+            "sourceUrl": "https://www.worldwidestereo.com/products/infinity-ref697mf-6x9-inch-3-way-car-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Infinity-REF697MF-6x9-Inch-3-Way-Car-Speakers-Pair-Image-03.jpg?v=1762447738&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6x9",
+                "kind": "Coaxial",
+                "rmsWatts": 100,
+                "ohms": 3.0
+            },
+            "cartId": "50899291406647",
             "tier": "Budget SQ"
         },
         {
@@ -6417,6 +6471,23 @@
             "tier": "Budget SPL"
         },
         {
+            "id": "jbl-stadium-962m",
+            "brand": "JBL",
+            "model": "Stadium 962M",
+            "priceCents": 22495,
+            "sourceUrl": "https://www.worldwidestereo.com/products/jbl-stadium-962m-6-x-9-168mm-x-240mm-three-way-car-speaker-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/001_7cd9a49a-abbb-4c27-9b10-91b8a091ea41.jpg?v=1762447753&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6x9",
+                "kind": "Coaxial",
+                "rmsWatts": 120,
+                "ohms": 3.0
+            },
+            "cartId": "50822705873207",
+            "tier": "Mid-level SQ"
+        },
+        {
             "id": "jbl-stage3-38f",
             "brand": "JBL",
             "model": "Stage3 38F",
@@ -6448,6 +6519,23 @@
                 "ohms": 4.0
             },
             "cartId": "52636900196663",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "jbl-stage3-648f",
+            "brand": "JBL",
+            "model": "Stage3 648F",
+            "priceCents": 6995,
+            "sourceUrl": "https://www.worldwidestereo.com/products/jbl-stage3-648f-4-rdquo-x-6-rdquo-2-way-coaxial-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-STAGE3648F-4-x-6-2-Way-Coaxial-Speakers-Pair-Image-01.jpg?v=1783451946&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "4x6",
+                "kind": "Coaxial",
+                "rmsWatts": 60,
+                "ohms": 4.0
+            },
+            "cartId": "52630441951543",
             "tier": "Budget SQ"
         },
         {
@@ -6669,6 +6757,23 @@
                 "ohms": 2.0
             },
             "cartId": "51442944377143",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "kenwood-xr-1701",
+            "brand": "Kenwood",
+            "model": "XR-1701",
+            "priceCents": 17900,
+            "sourceUrl": "https://www.worldwidestereo.com/products/kenwood-xr-1701-6-5-2-way-coaxial-speakers-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/1_fea21efe-7a76-4355-a458-bc5705f5502b.jpg?v=1762447771&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 100,
+                "ohms": 3.0
+            },
+            "cartId": "50237942923575",
             "tier": "Budget SQ"
         },
         {
@@ -7093,8 +7198,8 @@
             "brand": "Kicker",
             "model": "51KSC504",
             "priceCents": 10396,
-            "sourceUrl": "https://www.worldwidestereo.com/products/kicker-51ksc504-5-25-ks-series-coaxial-speakers-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/6_12320bd2-dc1c-4dbb-9fac-bedb62c747a2.jpg?v=1760030982&width=600",
+            "sourceUrl": "https://proaudiocenter.com/products/51ksc504-kicker-ks-series-5-25-5-1-4-inch-coaxial-2-way-speakers-75w-rms-4-ohm-car-audio-pair",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/47ksc504-kicker-ks-series-5-25-5-14-inch-coaxial-2-way-speakers-75w-rms-4-ohm-car-audio-pair-pro-audio-center-1_97060636-989b-4ea1-a641-196c2b53eff3.jpg?v=1706308225&width=600",
             "specs": {
                 "type": "speaker",
                 "size": "5.25",
@@ -7102,14 +7207,7 @@
                 "rmsWatts": 75,
                 "ohms": 4.0
             },
-            "cartId": "47958242132279",
-            "offers": [
-                {
-                    "sourceUrl": "https://proaudiocenter.com/products/51ksc504-kicker-ks-series-5-25-5-1-4-inch-coaxial-2-way-speakers-75w-rms-4-ohm-car-audio-pair",
-                    "priceCents": 10396,
-                    "cartId": "46545374249128"
-                }
-            ],
+            "cartId": "46545374249128",
             "tier": "Mid-level SQ"
         },
         {
@@ -8259,6 +8357,29 @@
                 "count": 1
             },
             "cartId": "43808333791285",
+            "tier": "Budget SQ"
+        },
+        {
+            "id": "pioneer-ts-a1681f",
+            "brand": "Pioneer",
+            "model": "TS-A1681F",
+            "priceCents": 11000,
+            "sourceUrl": "https://usa.pioneer/products/ts-a1681f",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/ce5b951b1c7876c2e63c0c57c8d5bad271aa7471.jpg?v=1778089474&width=600",
+            "specs": {
+                "type": "speaker",
+                "size": "6.5",
+                "kind": "Coaxial",
+                "rmsWatts": 80,
+                "ohms": 4.0,
+                "sensitivityDb": 91.0,
+                "mountingDepthInches": 2.375
+            },
+            "rating": {
+                "stars": 5.0,
+                "count": 1
+            },
+            "cartId": "43678431510581",
             "tier": "Budget SQ"
         },
         {
@@ -9746,7 +9867,7 @@
             "id": "sundown-lcmr-8-8-ohm",
             "brand": "Sundown Audio",
             "model": "LCMR-8 8 Ohm",
-            "priceCents": 6999,
+            "priceCents": 2499,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-lcmr-8?variant=45388093915446",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/lcmr-8-100-watt-pro-audio-midrange-speaker-777052.png?v=1689636893&width=600",
             "specs": {
@@ -10356,24 +10477,6 @@
             "tier": "Budget SQ"
         },
         {
-            "id": "jbl-club-194t",
-            "brand": "JBL",
-            "model": "Club 194T",
-            "priceCents": 7495,
-            "sourceUrl": "https://www.worldwidestereo.com/products/jbl-club-194t-0-75-inch-edge-driven-dome-car-tweeters-pair",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Club-194T-0-75-Inch-Edge-Driven-Dome-Car-Tweeters-Pair-Image-04.jpg?v=1754569737&width=600",
-            "specs": {
-                "type": "tweeter",
-                "kind": "Dome",
-                "sizeInches": 0.75,
-                "rmsWatts": 50,
-                "ohms": 3.0,
-                "soldSingly": false
-            },
-            "cartId": "50906379714871",
-            "tier": "Budget SQ"
-        },
-        {
             "id": "kicker-49st3tw",
             "brand": "Kicker",
             "model": "49ST3TW",
@@ -10579,8 +10682,8 @@
                 "soldSingly": true
             },
             "rating": {
-                "stars": 4.67,
-                "count": 3
+                "stars": 4.75,
+                "count": 4
             },
             "cartId": "77712",
             "tier": "Mid-level SPL"
@@ -10787,7 +10890,7 @@
             },
             "rating": {
                 "stars": 5.0,
-                "count": 23
+                "count": 24
             },
             "cartId": "48913",
             "tier": "Mid-level SPL"
@@ -10809,8 +10912,8 @@
                 "soldSingly": true
             },
             "rating": {
-                "stars": 4.9,
-                "count": 63
+                "stars": 4.91,
+                "count": 64
             },
             "cartId": "18411",
             "tier": "Mid-level SPL"
@@ -10875,7 +10978,7 @@
             },
             "rating": {
                 "stars": 4.89,
-                "count": 120
+                "count": 122
             },
             "cartId": "9820",
             "tier": "Competition SPL"
@@ -10921,7 +11024,7 @@
             },
             "rating": {
                 "stars": 4.98,
-                "count": 59
+                "count": 61
             },
             "cartId": "9826",
             "tier": "Competition SPL"
@@ -10943,8 +11046,8 @@
                 "soldSingly": true
             },
             "rating": {
-                "stars": 4.83,
-                "count": 6
+                "stars": 4.86,
+                "count": 7
             },
             "cartId": "48902",
             "tier": "Competition SPL"
@@ -10989,7 +11092,7 @@
             "id": "sundown-gt-r1-8-ohm",
             "brand": "Sundown Audio",
             "model": "GT-R1 8 Ohm",
-            "priceCents": 3999,
+            "priceCents": 1999,
             "sourceUrl": "https://sundownaudio.com/products/sundown-audio-gt-r1?variant=45388101157174",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/gt-r1-100-watt-great-super-tweeter-385986.png?v=1689636886&width=600",
             "specs": {
@@ -11513,25 +11616,6 @@
             "tier": "Mid-level SPL"
         },
         {
-            "id": "american-bass-hawk-12-d4",
-            "brand": "American Bass",
-            "model": "HAWK 12 D4",
-            "priceCents": 28106,
-            "sourceUrl": "https://americanbassusa.com/products/hawk-12-subwoofer",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/products/hawk-12-subwoofer-458974.jpg?v=1754197149&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 12,
-                "rmsWatts": 1500,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 4.0,
-                "mountingDepthInches": 7.68,
-                "portedCuFt": 2.2
-            },
-            "cartId": "48440191647967",
-            "tier": "Mid-level SPL"
-        },
-        {
             "id": "american-bass-hawk-15-d4",
             "brand": "American Bass",
             "model": "HAWK 15 D4",
@@ -11549,25 +11633,6 @@
             },
             "cartId": "48440193745119",
             "tier": "Mid-level SPL"
-        },
-        {
-            "id": "american-bass-hawk-slim-10-d2",
-            "brand": "American Bass",
-            "model": "HAWK Slim 10 D2",
-            "priceCents": 19033,
-            "sourceUrl": "https://americanbassusa.com/products/hawk-slim-10-subwoofer?variant=46271571001567",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/products/hawk-slim-10-subwoofer-817084.jpg?v=1754197147&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 10,
-                "rmsWatts": 700,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 2.0,
-                "mountingDepthInches": 7.2,
-                "portedCuFt": 0.6
-            },
-            "cartId": "46271571001567",
-            "tier": "Budget SPL"
         },
         {
             "id": "american-bass-hawk-slim-10-d4",
@@ -11874,25 +11939,6 @@
             "tier": "Budget SPL"
         },
         {
-            "id": "american-bass-titan-10-d4",
-            "brand": "American Bass",
-            "model": "TITAN 10 D4",
-            "priceCents": 16067,
-            "sourceUrl": "https://americanbassusa.com/products/titan-1044-subwoofer",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/files/titan-10-subwoofer-501444.jpg?v=1754197570&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 10,
-                "rmsWatts": 800,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 4.0,
-                "mountingDepthInches": 6.34,
-                "portedCuFt": 1.25
-            },
-            "cartId": "48556807553247",
-            "tier": "Budget SPL"
-        },
-        {
             "id": "american-bass-titanium-10-d4",
             "brand": "American Bass",
             "model": "Titanium 10 D4",
@@ -12156,6 +12202,25 @@
             "tier": "Budget SPL"
         },
         {
+            "id": "american-bass-xd-8-d4",
+            "brand": "American Bass",
+            "model": "XD 8 D4",
+            "priceCents": 9593,
+            "sourceUrl": "https://americanbassusa.com/products/xd-844-subwoofer",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/products/xd-8-subwoofer-884574.jpg?v=1754197392&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 8,
+                "rmsWatts": 450,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 4.0,
+                "mountingDepthInches": 5.16,
+                "portedCuFt": 0.75
+            },
+            "cartId": "48568528339167",
+            "tier": "Budget SPL"
+        },
+        {
             "id": "american-bass-xfl-10-d4",
             "brand": "American Bass",
             "model": "XFL 10 D4",
@@ -12175,6 +12240,25 @@
             "tier": "Mid-level SPL"
         },
         {
+            "id": "american-bass-xfl-12-d2",
+            "brand": "American Bass",
+            "model": "XFL 12 D2",
+            "priceCents": 35717,
+            "sourceUrl": "https://americanbassusa.com/products/xfl-12-subwoofer?variant=43853199671519",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/files/xfl-12-subwoofer-705049.png?v=1762440572&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 12,
+                "rmsWatts": 1500,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 2.0,
+                "mountingDepthInches": 8.35,
+                "portedCuFt": 2.0
+            },
+            "cartId": "43853199671519",
+            "tier": "Mid-level SPL"
+        },
+        {
             "id": "american-bass-xfl-12-d4",
             "brand": "American Bass",
             "model": "XFL 12 D4",
@@ -12191,6 +12275,25 @@
                 "portedCuFt": 2.0
             },
             "cartId": "43853199704287",
+            "tier": "Mid-level SPL"
+        },
+        {
+            "id": "american-bass-xfl-15-d2",
+            "brand": "American Bass",
+            "model": "XFL 15 D2",
+            "priceCents": 39473,
+            "sourceUrl": "https://americanbassusa.com/products/xfl-15-subwoofer?variant=43853383729375",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/files/xfl-15-subwoofer-5220771.jpg?v=1760789180&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 15,
+                "rmsWatts": 1500,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 2.0,
+                "mountingDepthInches": 9.33,
+                "portedCuFt": 2.75
+            },
+            "cartId": "43853383729375",
             "tier": "Mid-level SPL"
         },
         {
@@ -14930,24 +15033,6 @@
             "tier": "Budget SPL"
         },
         {
-            "id": "ds18-zr12-2d",
-            "brand": "DS18",
-            "model": "ZR12.2D",
-            "priceCents": 19995,
-            "sourceUrl": "https://ds18.com/products/ds18-zr12-2d-zr-12-subwoofer-with-1500-watts-2-ohm-dvc",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/ZR12.2D-RIGHT-2000x2000.jpg?v=1742316838&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 12,
-                "rmsWatts": 750,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 2.0,
-                "mountingDepthInches": 6.6
-            },
-            "cartId": "39387704590397",
-            "tier": "Budget SPL"
-        },
-        {
             "id": "ds18-zr12-4d",
             "brand": "DS18",
             "model": "ZR12.4D",
@@ -15557,23 +15642,6 @@
             "tier": "Mid-level SPL"
         },
         {
-            "id": "kicker-46l7t84",
-            "brand": "Kicker",
-            "model": "46L7T84",
-            "priceCents": 17596,
-            "sourceUrl": "https://proaudiocenter.com/products/46l7t84-kicker-8-l7t-thin-solo-baric-square-subwoofer-sub-350w-rms-4-ohm-dvc",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/71z6t-bg-KL._AC_SL1500.jpg?v=1751318655&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 8,
-                "rmsWatts": 350,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 4.0
-            },
-            "cartId": "53114657243304",
-            "tier": "Mid-level SPL"
-        },
-        {
             "id": "kicker-48cwr102",
             "brand": "Kicker",
             "model": "48CWR102",
@@ -15622,23 +15690,6 @@
                 "ohmsPerCoil": 2.0
             },
             "cartId": "45869339672744",
-            "tier": "Budget SPL"
-        },
-        {
-            "id": "kicker-48cwr124",
-            "brand": "Kicker",
-            "model": "48CWR124",
-            "priceCents": 15196,
-            "sourceUrl": "https://proaudiocenter.com/products/48cwr124-kicker-12-compr-subwoofer-sub-500w-rms-4-ohm-dvc",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/48cwr124-kicker-12-compr-subwoofer-sub-500w-rms-4-ohm-dvc-pro-audio-center-1.jpg?v=1702667147&width=600",
-            "specs": {
-                "type": "subwoofer",
-                "sizeInches": 12,
-                "rmsWatts": 500,
-                "voiceCoils": 2,
-                "ohmsPerCoil": 4.0
-            },
-            "cartId": "45869259948200",
             "tier": "Budget SPL"
         },
         {
@@ -16102,6 +16153,23 @@
                 "portedCuFt": 3.0
             },
             "cartId": "92630",
+            "tier": "Budget SPL"
+        },
+        {
+            "id": "kicker-50cwcd84",
+            "brand": "Kicker",
+            "model": "50CWCD84",
+            "priceCents": 7996,
+            "sourceUrl": "https://proaudiocenter.com/products/50cwcd84-kicker-8-compc-subwoofer-sub-200w-rms-4-ohm-dvc",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/50cwcd84-kicker-8-compc-subwoofer-sub-200w-rms-4-ohm-dvc-pro-audio-center-1.jpg?v=1702667270&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 8,
+                "rmsWatts": 200,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 4.0
+            },
+            "cartId": "46011311063208",
             "tier": "Budget SPL"
         },
         {
@@ -17327,6 +17395,26 @@
             "tier": "Budget SQ"
         },
         {
+            "id": "pioneer-ts-w32s4",
+            "brand": "Pioneer",
+            "model": "TS-W32S4",
+            "priceCents": 11000,
+            "sourceUrl": "https://usa.pioneer/products/ts-w32s4-12-champion-series-subwoofer-1500w-max-400w-rms",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0618/9278/8277/files/TS-W32S4_Left_Angle_Subwoofer.jpg?v=1793645009&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 12,
+                "rmsWatts": 400,
+                "voiceCoils": 1,
+                "ohmsPerCoil": 4.0,
+                "mountingDepthInches": 5.75,
+                "sealedCuFt": 1.25,
+                "portedCuFt": 1.5
+            },
+            "cartId": "67675078951281",
+            "tier": "Budget SQ"
+        },
+        {
             "id": "rockford-fosgate-p2d2-10",
             "brand": "Rockford Fosgate",
             "model": "P2D2-10",
@@ -18406,6 +18494,40 @@
             "tier": "Budget SPL"
         },
         {
+            "id": "sundown-e-series-v4-10-d2",
+            "brand": "Sundown Audio",
+            "model": "E-Series V.4 10\" D2",
+            "priceCents": 23999,
+            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-series-v-4-10-500w-car-audio-subwoofer-sub?variant=45386391093558",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/e-series-v4-10-500w-subwoofer-125052.png?v=1689636897&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 10,
+                "rmsWatts": 750,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 2.0
+            },
+            "cartId": "45386391093558",
+            "tier": "Budget SPL"
+        },
+        {
+            "id": "sundown-e-series-v4-10-d4",
+            "brand": "Sundown Audio",
+            "model": "E-Series V.4 10\" D4",
+            "priceCents": 23999,
+            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-e-series-v-4-10-500w-car-audio-subwoofer-sub?variant=45386391060790",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/e-series-v4-10-500w-subwoofer-125052.png?v=1689636897&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 10,
+                "rmsWatts": 750,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 4.0
+            },
+            "cartId": "45386391060790",
+            "tier": "Budget SPL"
+        },
+        {
             "id": "sundown-e-series-v4-12-d2",
             "brand": "Sundown Audio",
             "model": "E-Series V.4 12\" D2",
@@ -18592,6 +18714,26 @@
             "tier": "Competition SPL"
         },
         {
+            "id": "sundown-m-series-m15-d2",
+            "brand": "Sundown Audio",
+            "model": "M-Series M15 D2",
+            "priceCents": 69999,
+            "sourceUrl": "https://sundownaudio.com/products/m-series-m12-1750w-subwoofer?variant=51753828843830",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/m_cover_15.png?v=1743533867&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 15,
+                "rmsWatts": 2000,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 2.0,
+                "mountingDepthInches": 12.06,
+                "sealedCuFt": 3.5,
+                "portedCuFt": 4.25
+            },
+            "cartId": "51753828843830",
+            "tier": "Competition SPL"
+        },
+        {
             "id": "sundown-m-series-m18-d1",
             "brand": "Sundown Audio",
             "model": "M-Series M18 D1",
@@ -18667,6 +18809,25 @@
                 "portedCuFt": 1.5
             },
             "cartId": "47449577554230",
+            "tier": "Competition SPL"
+        },
+        {
+            "id": "sundown-nightshade-ns-series-ns6-12-d1",
+            "brand": "Sundown Audio",
+            "model": "Nightshade NS-Series NS6 12\" D1",
+            "priceCents": 109999,
+            "sourceUrl": "https://sundownaudio.com/products/nightshade-ns-series-ns6-12-3500w-subwoofer-ns-v-6?variant=47449621561654",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/NSv6-12-000.png?v=1699929563&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 12,
+                "rmsWatts": 3500,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 1.0,
+                "mountingDepthInches": 12.75,
+                "portedCuFt": 2.5
+            },
+            "cartId": "47449621561654",
             "tier": "Competition SPL"
         },
         {
@@ -18971,24 +19132,37 @@
             "tier": "Mid-level SPL"
         },
         {
-            "id": "sundown-u-12-v1-d2",
+            "id": "sundown-sml-series-12-d2",
             "brand": "Sundown Audio",
-            "model": "U-Series v.1 12\" D2",
-            "priceCents": 34999,
-            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-u-v-1-series-12?variant=53149989503286",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/U-12-000.png?v=1695062061&width=600",
+            "model": "SML-Series 12\" D2",
+            "priceCents": 26999,
+            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sml-series-12-500w-shallow-mount-car-audio-subwoofer-sub?variant=45386492313910",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sml-series-12-500w-shallow-mount-subwoofer-438056.png?v=1689636954&width=600",
             "specs": {
                 "type": "subwoofer",
                 "sizeInches": 12,
-                "rmsWatts": 1500,
+                "rmsWatts": 600,
                 "voiceCoils": 2,
                 "ohmsPerCoil": 2.0
             },
-            "rating": {
-                "stars": 5.0,
-                "count": 1
+            "cartId": "45386492313910",
+            "tier": "Mid-level SPL"
+        },
+        {
+            "id": "sundown-sml-series-12-d4",
+            "brand": "Sundown Audio",
+            "model": "SML-Series 12\" D4",
+            "priceCents": 26999,
+            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-sml-series-12-500w-shallow-mount-car-audio-subwoofer-sub?variant=45386492281142",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/sml-series-12-500w-shallow-mount-subwoofer-438056.png?v=1689636954&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 12,
+                "rmsWatts": 600,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 4.0
             },
-            "cartId": "53149989503286",
+            "cartId": "45386492281142",
             "tier": "Mid-level SPL"
         },
         {
@@ -19096,6 +19270,23 @@
             "tier": "Mid-level SPL"
         },
         {
+            "id": "sundown-z-series-z8-d2",
+            "brand": "Sundown Audio",
+            "model": "Z-Series Z8\" D2",
+            "priceCents": 69999,
+            "sourceUrl": "https://sundownaudio.com/products/z-series-z8-4000w-subwoofer-z-8?variant=52207583723830",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/files/z8-main-image.png?v=1749584697&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 8,
+                "rmsWatts": 2000,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 2.0
+            },
+            "cartId": "52207583723830",
+            "tier": "Competition SPL"
+        },
+        {
             "id": "sundown-z-series-zv6-10-d1",
             "brand": "Sundown Audio",
             "model": "Z-Series ZV6 10\" D1",
@@ -19135,6 +19326,74 @@
                 "count": 1
             },
             "cartId": "45388023464246",
+            "tier": "Competition SPL"
+        },
+        {
+            "id": "sundown-z-series-zv6-12-d1",
+            "brand": "Sundown Audio",
+            "model": "Z-Series ZV6 12\" D1",
+            "priceCents": 102999,
+            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-z-series-zv6-12-2500w-car-audio-subwoofer-sub-z-v-6?variant=45388023628086",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/z-series-zv6-12-2500w-subwoofer-z-v6-280268.png?v=1689637011&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 12,
+                "rmsWatts": 3250,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 1.0
+            },
+            "cartId": "45388023628086",
+            "tier": "Competition SPL"
+        },
+        {
+            "id": "sundown-z-series-zv6-12-d2",
+            "brand": "Sundown Audio",
+            "model": "Z-Series ZV6 12\" D2",
+            "priceCents": 102999,
+            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-z-series-zv6-12-2500w-car-audio-subwoofer-sub-z-v-6?variant=45388023595318",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/z-series-zv6-12-2500w-subwoofer-z-v6-280268.png?v=1689637011&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 12,
+                "rmsWatts": 3250,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 2.0
+            },
+            "cartId": "45388023595318",
+            "tier": "Competition SPL"
+        },
+        {
+            "id": "sundown-z-series-zv6-15-d1",
+            "brand": "Sundown Audio",
+            "model": "Z-Series ZV6 15\" D1",
+            "priceCents": 109999,
+            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-z-series-zv6-15-2500w-car-audio-subwoofer-sub-z-v-6?variant=45388023824694",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/z-series-zv6-15-2500w-subwoofer-z-v6-675819.png?v=1689637014&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 15,
+                "rmsWatts": 3250,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 1.0
+            },
+            "cartId": "45388023824694",
+            "tier": "Competition SPL"
+        },
+        {
+            "id": "sundown-z-series-zv6-15-d2",
+            "brand": "Sundown Audio",
+            "model": "Z-Series ZV6 15\" D2",
+            "priceCents": 109999,
+            "sourceUrl": "https://sundownaudio.com/products/sundown-audio-z-series-zv6-15-2500w-car-audio-subwoofer-sub-z-v-6?variant=45388023791926",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0770/6669/9062/products/z-series-zv6-15-2500w-subwoofer-z-v6-675819.png?v=1689637014&width=600",
+            "specs": {
+                "type": "subwoofer",
+                "sizeInches": 15,
+                "rmsWatts": 3250,
+                "voiceCoils": 2,
+                "ohmsPerCoil": 2.0
+            },
+            "cartId": "45388023791926",
             "tier": "Competition SPL"
         },
         {
@@ -19410,6 +19669,32 @@
                 ]
             },
             "cartId": "48646190366943",
+            "tier": "Mid-level SPL"
+        },
+        {
+            "id": "american-bass-vfl-audio-stealth-4500-1",
+            "brand": "American Bass",
+            "model": "VFL Audio Stealth 4500.1",
+            "priceCents": 48685,
+            "sourceUrl": "https://americanbassusa.com/products/vfl-stealth-4500-1-amplifier",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0655/3550/8703/products/vfl-stealth-45001-amplifier-416400.jpg?v=1754197384&width=600",
+            "specs": {
+                "type": "amplifier",
+                "channels": 1,
+                "ampClass": "D",
+                "ratings": [
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 1050
+                    },
+                    {
+                        "ohms": 1.0,
+                        "rmsWatts": 1875
+                    }
+                ],
+                "fuseAmps": 150
+            },
+            "cartId": "48667629912287",
             "tier": "Mid-level SPL"
         },
         {
@@ -22621,6 +22906,10 @@
                     {
                         "ohms": 4.0,
                         "rmsWatts": 100
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 160
                     }
                 ]
             },
@@ -22700,6 +22989,10 @@
                     {
                         "ohms": 4.0,
                         "rmsWatts": 150
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 250
                     }
                 ]
             },
@@ -22779,6 +23072,10 @@
                     {
                         "ohms": 4.0,
                         "rmsWatts": 300
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 420
                     }
                 ]
             },
@@ -22829,6 +23126,10 @@
                     {
                         "ohms": 4.0,
                         "rmsWatts": 200
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 300
                     }
                 ]
             },
@@ -22850,6 +23151,10 @@
                     {
                         "ohms": 4.0,
                         "rmsWatts": 80
+                    },
+                    {
+                        "ohms": 2.0,
+                        "rmsWatts": 125
                     }
                 ]
             },
@@ -23731,8 +24036,8 @@
                 "fuseAmps": 100
             },
             "rating": {
-                "stars": 4.658,
-                "count": 2778
+                "stars": 4.6584,
+                "count": 2781
             },
             "tier": "Budget SPL"
         },
@@ -23760,8 +24065,8 @@
                 "fuseAmps": 120
             },
             "rating": {
-                "stars": 4.6682,
-                "count": 657
+                "stars": 4.6626,
+                "count": 658
             },
             "tier": "Budget SQ"
         },
@@ -23826,8 +24131,8 @@
                 "fuseAmps": 200
             },
             "rating": {
-                "stars": 4.6109,
-                "count": 2606
+                "stars": 4.6104,
+                "count": 2608
             },
             "tier": "Budget SPL"
         },
@@ -23954,8 +24259,8 @@
                 "fuseAmps": 80
             },
             "rating": {
-                "stars": 4.6749,
-                "count": 1329
+                "stars": 4.6752,
+                "count": 1330
             },
             "tier": "Budget SPL"
         },
@@ -23987,8 +24292,8 @@
                 "fuseAmps": 100
             },
             "rating": {
-                "stars": 4.2143,
-                "count": 28
+                "stars": 4.2414,
+                "count": 29
             },
             "tier": "Budget SPL"
         },
@@ -24049,8 +24354,8 @@
                 "fuseAmps": 150
             },
             "rating": {
-                "stars": 4.5208,
-                "count": 48
+                "stars": 4.46,
+                "count": 50
             },
             "tier": "Budget SPL"
         },
@@ -24908,6 +25213,21 @@
             }
         },
         {
+            "id": "down4sound-used-xp28-dsp",
+            "brand": "Down4Sound",
+            "model": "USED-XP28 DSP",
+            "priceCents": 8999,
+            "sourceUrl": "https://www.down4soundshop.com/down4sound-used-d4s-xp28-dsp-2-in-8-out/",
+            "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/27268/94662/down4sound-d4s-xp28-dsp-or-2-in8-out__77295__06428.1781341601.jpg?c=2",
+            "specs": {
+                "type": "dsp",
+                "inputs": 2,
+                "outputs": 8,
+                "speakerLevelInputs": false,
+                "bluetooth": true
+            }
+        },
+        {
             "id": "down4sound-xp28-dsp",
             "brand": "Down4Sound",
             "model": "XP28 DSP",
@@ -25062,6 +25382,22 @@
             "cartId": "45050310164801"
         },
         {
+            "id": "nvx-xdsp28",
+            "brand": "NVX",
+            "model": "XDSP28",
+            "priceCents": 10999,
+            "sourceUrl": "https://nvx.com/products/xdsp28-8-channel-x-series-15-band-parametric-eq-and-crossover-digital-signal-processor-dsp-with-lcd-display-and-built-in-bluetooth-for-music-streaming",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0646/2577/0712/files/XDSP28.jpg?v=1754659669&width=600",
+            "specs": {
+                "type": "dsp",
+                "inputs": 2,
+                "outputs": 8,
+                "speakerLevelInputs": false,
+                "bluetooth": true
+            },
+            "cartId": "44189079732440"
+        },
+        {
             "id": "prv-dsp-2-4x",
             "brand": "PRV Audio",
             "model": "DSP 2.4X",
@@ -25076,7 +25412,7 @@
             },
             "rating": {
                 "stars": 4.88,
-                "count": 32
+                "count": 33
             },
             "cartId": "52522"
         },
@@ -25266,15 +25602,15 @@
             "brand": "Taramps",
             "model": "PRO 2.8S",
             "priceCents": 8300,
-            "sourceUrl": "https://www.tarampsusa.com/products/taramps-pro-2-8s-audio-processor?variant=51322174832943",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0817/2938/8847/files/dsp-2.8s-1.jpg?v=1747061975&width=600",
+            "sourceUrl": "https://www.tarampsusa.com/products/taramps-pro-2-8s-audio-processor?variant=58380491096367",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0817/2938/8847/files/dsp-2.8s-1_2.jpg?v=1787849100&width=600",
             "specs": {
                 "type": "dsp",
                 "inputs": 2,
                 "outputs": 8,
                 "speakerLevelInputs": false
             },
-            "cartId": "51322174832943"
+            "cartId": "58380491096367"
         },
         {
             "id": "audiocontrol-epicenter-micro",
@@ -25376,6 +25712,22 @@
                     "cartId": "51550835278145"
                 }
             ]
+        },
+        {
+            "id": "audiocontrol-lc7i",
+            "brand": "AudioControl",
+            "model": "LC7i",
+            "priceCents": 12900,
+            "sourceUrl": "https://www.audiocontrol.com/products/lc7i-6-channel-line-output-converter-accubass",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0581/2240/3900/files/LC7i_01.png?v=1759788662&width=600",
+            "specs": {
+                "type": "lineOutputConverter",
+                "channels": 6,
+                "active": true,
+                "maxInputWatts": 400,
+                "remoteTurnOn": true
+            },
+            "cartId": "42131446300732"
         },
         {
             "id": "audiocontrol-lc7i-pro",
@@ -26069,7 +26421,7 @@
             "id": "scosche-025loc2sl-wp",
             "brand": "Scosche",
             "model": "025LOC2SL-WP",
-            "priceCents": 2499,
+            "priceCents": 1999,
             "sourceUrl": "https://www.scosche.com/products/amplified-add-on-adapter",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0683/0443/7315/files/loc2sl_1000.jpg?v=1783673291&width=600",
             "specs": {
@@ -26085,7 +26437,7 @@
             "id": "scosche-025loc80",
             "brand": "Scosche",
             "model": "025LOC80",
-            "priceCents": 1999,
+            "priceCents": 1299,
             "sourceUrl": "https://www.scosche.com/products/lineout-convertor-adjustable-80-watt",
             "imageUrl": "https://cdn.shopify.com/s/files/1/0683/0443/7315/files/loc80_ps1.png?v=1783673250&width=600",
             "specs": {
@@ -37054,6 +37406,33 @@
             "cartId": "20232"
         },
         {
+            "id": "down4sound-diy-flatpack-1-12bp",
+            "brand": "Down4Sound",
+            "model": "DIY-FLATPACK-1-12BP",
+            "priceCents": 13999,
+            "sourceUrl": "https://www.down4soundshop.com/down4sound-pro-fab-birch-flat-pack-12-1-12-sub-box-diy-12-inch-ported-subwoofer-enclosure-box/",
+            "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/20237/57412/down4sound-pro-fab-birch-flat-pack-12-or-1-12-sub-box-or-diy-12-inch-ported-subwoofer-enclosure-box__97696.1777182044.jpg?c=2",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 12,
+                "subCount": 1,
+                "boxType": "Ported",
+                "netCuFt": 2.0,
+                "tuningHz": 32.0,
+                "portAreaSqIn": 25.6,
+                "mountingDepthInches": 12.5,
+                "widthInches": 22.5,
+                "heightInches": 15.0,
+                "depthInches": 17.0,
+                "material": "Birch"
+            },
+            "rating": {
+                "stars": 4.0,
+                "count": 8
+            },
+            "cartId": "20237"
+        },
+        {
             "id": "down4sound-diy-flatpack-2-12bp",
             "brand": "Down4Sound",
             "model": "DIY-FLATPACK-2-12BP",
@@ -37075,7 +37454,7 @@
             },
             "rating": {
                 "stars": 5.0,
-                "count": 14
+                "count": 15
             },
             "cartId": "20244"
         },
@@ -37249,6 +37628,33 @@
             }
         },
         {
+            "id": "down4sound-td4s-pfb-gm1924-488sl",
+            "brand": "Down4Sound",
+            "model": "TD4S-PFB-GM1924-488SL",
+            "priceCents": 43999,
+            "sourceUrl": "https://www.down4soundshop.com/down4sound-pro-fab-birch-4x-8-inch-ported-subwoofer-enclosure-19-gm-chevy-crew-cab-2-5-inch-seat-lift-required/",
+            "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/21728/67569/down4sound-pro-fab-birch-4x-8-inch-ported-subwoofer-enclosure-19-gmchevy-crew-cab--2.5-inch-seat-lift-required__22607.1777182128.jpg?c=2",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 8,
+                "subCount": 4,
+                "boxType": "Ported",
+                "netCuFt": 2.47,
+                "tuningHz": 32.5,
+                "portAreaSqIn": 10.98,
+                "widthInches": 52.0,
+                "heightInches": 13.0,
+                "depthInches": 14.75,
+                "material": "Birch",
+                "vehicle": "GM/Chevy crew cab"
+            },
+            "cartId": "21728",
+            "cartOptions": {
+                "attribute[345242]": "1135",
+                "attribute[345243]": "1136"
+            }
+        },
+        {
             "id": "down4sound-td4s-pfb-gm9907-488sl",
             "brand": "Down4Sound",
             "model": "TD4S-PFB-GM9907-488SL",
@@ -37273,67 +37679,6 @@
             "cartOptions": {
                 "attribute[345246]": "1135",
                 "attribute[345247]": "1136"
-            }
-        },
-        {
-            "id": "down4sound-td4s-pfb-gmt713-480sp",
-            "brand": "Down4Sound",
-            "model": "TD4S-PFB-GMT713-480SP",
-            "priceCents": 43999,
-            "sourceUrl": "https://www.down4soundshop.com/down4sound-pro-fab-birch-4x-8-inch-ported-subwoofer-enclosure-07-13-chevy-gm-crew-cab-2-5-inch-seat-lift-required/",
-            "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/21636/66846/down4sound-pro-fab-4-8-or-4-8-inch-sub-box-or-quad-8-inch-ported-subwoofer-enclosure-for-07-13-gm-crew-cab--under-seat__33448.1735063496.jpg?c=2",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 8,
-                "subCount": 4,
-                "boxType": "Ported",
-                "netCuFt": 1.795,
-                "tuningHz": 40.06,
-                "widthInches": 54.0,
-                "heightInches": 12.5,
-                "depthInches": 14.75,
-                "material": "Birch",
-                "vehicle": "2007-2013 Chevy/GM Crew Cab"
-            },
-            "rating": {
-                "stars": 5.0,
-                "count": 2
-            },
-            "cartId": "21636",
-            "cartOptions": {
-                "attribute[344828]": "1135",
-                "attribute[344829]": "1136"
-            }
-        },
-        {
-            "id": "down4sound-td4s-pfb-gmt713-880sp",
-            "brand": "Down4Sound",
-            "model": "TD4S-PFB-GMT713-880SP",
-            "priceCents": 43999,
-            "sourceUrl": "https://www.down4soundshop.com/down4sound-pro-fab-birch-2x-8-inch-ported-subwoofer-enclosure-07-13-gm-chevy-crew-cab-no-lift/",
-            "imageUrl": "https://cdn11.bigcommerce.com/s-209k8v1/images/stencil/600x600/products/21656/67116/down4sound-pro-fab-no-lift-birch-2x-8-inch-ported-subwoofer-enclosure-07-13-gmchevy-crew-cab__79401.1777182123.jpg?c=2",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 8,
-                "subCount": 2,
-                "boxType": "Ported",
-                "netCuFt": 0.98,
-                "tuningHz": 33.66,
-                "portAreaSqIn": 11.22,
-                "widthInches": 54.0,
-                "heightInches": 9.5,
-                "depthInches": 14.0,
-                "material": "Birch",
-                "vehicle": "2007-2013 GM/Chevy Crew Cab"
-            },
-            "rating": {
-                "stars": 5.0,
-                "count": 2
-            },
-            "cartId": "21656",
-            "cartOptions": {
-                "attribute[344928]": "1135",
-                "attribute[344929]": "1136"
             }
         },
         {
@@ -37932,7 +38277,7 @@
                 "depthInches": 17.375,
                 "material": "Birch"
             },
-            "cartId": "48216882774257"
+            "cartId": "67952341975281"
         },
         {
             "id": "gately-3-25cf-shorty-1-x-15",
@@ -56696,6 +57041,30 @@
             "cartId": "47357302177881"
         },
         {
+            "id": "proline-x-jl-audio-10w7ae-sealed-10-standard",
+            "brand": "Proline X",
+            "model": "JL Audio 10W7AE Sealed 10\" Standard",
+            "priceCents": 37999,
+            "sourceUrl": "https://audiointensity.com/products/performance-optimized-standard-sealed-10-enclosure-jl-audio-10w7ae",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/PO_10-S_STD_10W7AE_Render.jpg?v=1797024619&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 10,
+                "subCount": 1,
+                "boxType": "Sealed",
+                "netCuFt": 1.216,
+                "widthInches": 23.75,
+                "heightInches": 12.0,
+                "depthInches": 13.0,
+                "material": "MDF",
+                "builtFor": {
+                    "brand": "JL Audio",
+                    "model": "10W7AE"
+                }
+            },
+            "cartId": "48262732644441"
+        },
+        {
             "id": "proline-x-jl-audio-10w7ae-sealed-10-wedge",
             "brand": "Proline X",
             "model": "JL Audio 10W7AE Sealed 10\" Wedge",
@@ -59625,228 +59994,6 @@
             "cartId": "47345075781721"
         },
         {
-            "id": "proline-x-kicker-solo-baric-l7x-10-dual-ported-10-professional-series",
-            "brand": "Proline X",
-            "model": "Kicker Solo-Baric L7X 10 Dual Ported 10\" Professional Series",
-            "priceCents": 63899,
-            "sourceUrl": "https://audiointensity.com/products/proline-x-enclosure-x-series-fits-kicker-solo-x-10-subwoofer-dual",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-enclosure-x-series-fits-kicker-solo-x-8-subwoofer-dualsubwoofer-enclosuresproline-x-5634581.jpg?v=1774535928&width=600",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 10,
-                "subCount": 2,
-                "boxType": "Ported",
-                "netCuFt": 4.0,
-                "tuningHz": 31.0,
-                "builtFor": {
-                    "brand": "Kicker",
-                    "model": "Solo-Baric L7X 10"
-                }
-            },
-            "cartId": "43178306699353"
-        },
-        {
-            "id": "proline-x-kicker-solo-baric-l7x-10-ported-10-professional-series",
-            "brand": "Proline X",
-            "model": "Kicker Solo-Baric L7X 10 Ported 10\" Professional Series",
-            "priceCents": 53799,
-            "sourceUrl": "https://audiointensity.com/products/kicker-solo-x-10-subwoofer-box-professional-series-enclosure-for-compact-high-performance-bass",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-enclosure-x-series-fits-kicker-solo-x-8-subwoofersubwoofer-enclosuresproline-x-9950209.jpg?v=1774479103&width=600",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 10,
-                "subCount": 1,
-                "boxType": "Ported",
-                "netCuFt": 2.01,
-                "tuningHz": 30.0,
-                "builtFor": {
-                    "brand": "Kicker",
-                    "model": "Solo-Baric L7X 10"
-                }
-            },
-            "cartId": "43165405511769"
-        },
-        {
-            "id": "proline-x-kicker-solo-baric-l7x-12-dual-ported-12-professional-series",
-            "brand": "Proline X",
-            "model": "Kicker Solo-Baric L7X 12 Dual Ported 12\" Professional Series",
-            "priceCents": 122999,
-            "sourceUrl": "https://audiointensity.com/products/proline-x-enclosure-x-series-fits-dual-kicker-solo-x-12-subwoofer",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-enclosure-x-series-fits-dual-kicker-solo-x-12-subwoofersubwoofer-enclosuresproline-x-9144715.webp?v=1779355146&width=600",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 12,
-                "subCount": 2,
-                "boxType": "Ported",
-                "netCuFt": 6.0,
-                "tuningHz": 31.0,
-                "builtFor": {
-                    "brand": "Kicker",
-                    "model": "Solo-Baric L7X 12"
-                }
-            },
-            "cartId": "43278391345241"
-        },
-        {
-            "id": "proline-x-kicker-solo-baric-l7x-12-ported-12-professional-series",
-            "brand": "Proline X",
-            "model": "Kicker Solo-Baric L7X 12 Ported 12\" Professional Series",
-            "priceCents": 60299,
-            "sourceUrl": "https://audiointensity.com/products/proline-x-professional-series-enclosure-for-single-kickersolo-x-12",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-enclosure-x-series-fits-kicker-solo-x-8-subwoofersubwoofer-enclosuresproline-x-9950209.jpg?v=1774479103&width=600",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 12,
-                "subCount": 1,
-                "boxType": "Ported",
-                "netCuFt": 3.0,
-                "tuningHz": 38.5,
-                "builtFor": {
-                    "brand": "Kicker",
-                    "model": "Solo-Baric L7X 12"
-                }
-            },
-            "cartId": "43165514334297"
-        },
-        {
-            "id": "proline-x-kicker-solo-baric-l7x-12-triple-sealed-12-wedge-wide",
-            "brand": "Proline X",
-            "model": "Kicker Solo-Baric L7X 12 Triple Sealed 12\" Wedge Wide",
-            "priceCents": 52999,
-            "sourceUrl": "https://audiointensity.com/products/performance-optimized-wedge-wide-sealed-triple-12-enclosure-kicker-solo-baric-l7x-12",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-micro-series-dual-15-sealed-enclosure-built-for-resonix-gus-15subwoofer-enclosuresproline-x-9360178_df40b9f0-b4f0-4db3-b8f6-8b39489b020b.jpg?v=1790817859&width=600",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 12,
-                "subCount": 3,
-                "boxType": "Sealed",
-                "netCuFt": 3.47,
-                "widthInches": 44.0,
-                "heightInches": 17.0,
-                "depthInches": 17.36,
-                "material": "MDF",
-                "shape": "Wedge",
-                "builtFor": {
-                    "brand": "Kicker",
-                    "model": "Solo-Baric L7X 12"
-                }
-            },
-            "cartId": "47357323575385"
-        },
-        {
-            "id": "proline-x-kicker-solo-baric-l7x-15-dual-ported-15-professional-series",
-            "brand": "Proline X",
-            "model": "Kicker Solo-Baric L7X 15 Dual Ported 15\" Professional Series",
-            "priceCents": 169999,
-            "sourceUrl": "https://audiointensity.com/products/proline-x-professional-series-enclosure-for-dual-kicker-solo-x-15",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/kicker-solo-baric-l7x-15-dual-box-square.jpg?v=1796943494&width=600",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 15,
-                "subCount": 2,
-                "boxType": "Ported",
-                "netCuFt": 10.0,
-                "tuningHz": 30.0,
-                "builtFor": {
-                    "brand": "Kicker",
-                    "model": "Solo-Baric L7X 15"
-                }
-            },
-            "cartId": "41100851740761"
-        },
-        {
-            "id": "proline-x-kicker-solo-baric-l7x-8-dual-ported-8-professional-series",
-            "brand": "Proline X",
-            "model": "Kicker Solo-Baric L7X 8 Dual Ported 8\" Professional Series",
-            "priceCents": 47699,
-            "sourceUrl": "https://audiointensity.com/products/proline-x-enclosure-x-series-fits-kicker-solo-x-8-subwoofer-dual",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-enclosure-x-series-fits-kicker-solo-x-8-subwoofer-dualsubwoofer-enclosuresproline-x-5634581.jpg?v=1774535928&width=600",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 8,
-                "subCount": 2,
-                "boxType": "Ported",
-                "netCuFt": 1.74,
-                "tuningHz": 38.5,
-                "builtFor": {
-                    "brand": "Kicker",
-                    "model": "Solo-Baric L7X 8"
-                }
-            },
-            "cartId": "43165552214105"
-        },
-        {
-            "id": "proline-x-kicker-solo-baric-l7x-8-ported-8-professional-series",
-            "brand": "Proline X",
-            "model": "Kicker Solo-Baric L7X 8 Ported 8\" Professional Series",
-            "priceCents": 31799,
-            "sourceUrl": "https://audiointensity.com/products/kicker-solo-x-8-subwoofer-box-professional-series-enclosure",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-enclosure-x-series-fits-kicker-solo-x-8-subwoofersubwoofer-enclosuresproline-x-9950209.jpg?v=1774479103&width=600",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 8,
-                "subCount": 1,
-                "boxType": "Ported",
-                "netCuFt": 0.88,
-                "tuningHz": 35.5,
-                "builtFor": {
-                    "brand": "Kicker",
-                    "model": "Solo-Baric L7X 8"
-                }
-            },
-            "cartId": "43139267559513"
-        },
-        {
-            "id": "proline-x-kicker-solo-baric-l7x-8-quad-sealed-8-wedge-wide",
-            "brand": "Proline X",
-            "model": "Kicker Solo-Baric L7X 8 Quad Sealed 8\" Wedge Wide",
-            "priceCents": 50999,
-            "sourceUrl": "https://audiointensity.com/products/performance-optimized-wedge-wide-sealed-quad-8-enclosure-kicker-solo-baric-l7x-8",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/PO_8Q-S_W_L7X_Front.jpg?v=1791756579&width=600",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 8,
-                "subCount": 4,
-                "boxType": "Sealed",
-                "netCuFt": 3.25,
-                "widthInches": 44.0,
-                "heightInches": 13.0,
-                "depthInches": 19.87,
-                "material": "MDF",
-                "shape": "Wedge",
-                "builtFor": {
-                    "brand": "Kicker",
-                    "model": "Solo-Baric L7X 8"
-                }
-            },
-            "cartId": "47357571301465"
-        },
-        {
-            "id": "proline-x-kicker-solo-baric-l7x-8-triple-sealed-8-wedge-wide",
-            "brand": "Proline X",
-            "model": "Kicker Solo-Baric L7X 8 Triple Sealed 8\" Wedge Wide",
-            "priceCents": 46999,
-            "sourceUrl": "https://audiointensity.com/products/performance-optimized-wedge-wide-sealed-triple-8-enclosure-kicker-solo-baric-l7x-8",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-micro-series-dual-15-sealed-enclosure-built-for-resonix-gus-15subwoofer-enclosuresproline-x-9360178_351a372d-ac25-4545-9ab6-69f02dcdf10d.jpg?v=1790824204&width=600",
-            "specs": {
-                "type": "enclosure",
-                "subSizeInches": 8,
-                "subCount": 3,
-                "boxType": "Sealed",
-                "netCuFt": 2.44,
-                "widthInches": 40.0,
-                "heightInches": 13.0,
-                "depthInches": 17.68,
-                "material": "MDF",
-                "shape": "Wedge",
-                "builtFor": {
-                    "brand": "Kicker",
-                    "model": "Solo-Baric L7X 8"
-                }
-            },
-            "cartId": "47357571334233"
-        },
-        {
             "id": "proline-x-kicker-solo-x-10-sealed-10-wedge",
             "brand": "Proline X",
             "model": "Kicker Solo-X 10 Sealed 10\" Wedge",
@@ -59970,6 +60117,249 @@
                 }
             },
             "cartId": "44575778439257"
+        },
+        {
+            "id": "proline-x-kicker-solox-l7x-10-dual-ported-10-professional-series",
+            "brand": "Proline X",
+            "model": "Kicker SoloX L7X 10 Dual Ported 10\" Professional Series",
+            "priceCents": 63899,
+            "sourceUrl": "https://audiointensity.com/products/proline-x-enclosure-x-series-fits-kicker-solo-x-10-subwoofer-dual",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-enclosure-x-series-fits-kicker-solo-x-8-subwoofer-dualsubwoofer-enclosuresproline-x-5634581.jpg?v=1774535928&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 10,
+                "subCount": 2,
+                "boxType": "Ported",
+                "netCuFt": 4.0,
+                "tuningHz": 31.0,
+                "builtFor": {
+                    "brand": "Kicker",
+                    "model": "SoloX L7X 10"
+                }
+            },
+            "cartId": "43178306699353"
+        },
+        {
+            "id": "proline-x-kicker-solox-l7x-10-ported-10-professional-series",
+            "brand": "Proline X",
+            "model": "Kicker SoloX L7X 10 Ported 10\" Professional Series",
+            "priceCents": 53799,
+            "sourceUrl": "https://audiointensity.com/products/kicker-solo-x-10-subwoofer-box-professional-series-enclosure-for-compact-high-performance-bass",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-enclosure-x-series-fits-kicker-solo-x-8-subwoofersubwoofer-enclosuresproline-x-9950209.jpg?v=1774479103&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 10,
+                "subCount": 1,
+                "boxType": "Ported",
+                "netCuFt": 2.01,
+                "tuningHz": 30.0,
+                "builtFor": {
+                    "brand": "Kicker",
+                    "model": "SoloX L7X 10"
+                }
+            },
+            "cartId": "43165405511769"
+        },
+        {
+            "id": "proline-x-kicker-solox-l7x-12-dual-ported-12-professional-series",
+            "brand": "Proline X",
+            "model": "Kicker SoloX L7X 12 Dual Ported 12\" Professional Series",
+            "priceCents": 122999,
+            "sourceUrl": "https://audiointensity.com/products/proline-x-enclosure-x-series-fits-dual-kicker-solo-x-12-subwoofer",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-enclosure-x-series-fits-dual-kicker-solo-x-12-subwoofersubwoofer-enclosuresproline-x-9144715.webp?v=1779355146&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 12,
+                "subCount": 2,
+                "boxType": "Ported",
+                "netCuFt": 6.0,
+                "tuningHz": 31.0,
+                "builtFor": {
+                    "brand": "Kicker",
+                    "model": "SoloX L7X 12"
+                }
+            },
+            "cartId": "43278391345241"
+        },
+        {
+            "id": "proline-x-kicker-solox-l7x-12-ported-12-professional-series",
+            "brand": "Proline X",
+            "model": "Kicker SoloX L7X 12 Ported 12\" Professional Series",
+            "priceCents": 60299,
+            "sourceUrl": "https://audiointensity.com/products/proline-x-professional-series-enclosure-for-single-kickersolo-x-12",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-enclosure-x-series-fits-kicker-solo-x-8-subwoofersubwoofer-enclosuresproline-x-9950209.jpg?v=1774479103&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 12,
+                "subCount": 1,
+                "boxType": "Ported",
+                "netCuFt": 3.0,
+                "tuningHz": 38.5,
+                "builtFor": {
+                    "brand": "Kicker",
+                    "model": "SoloX L7X 12"
+                }
+            },
+            "cartId": "43165514334297"
+        },
+        {
+            "id": "proline-x-kicker-solox-l7x-12-triple-sealed-12-wedge-wide",
+            "brand": "Proline X",
+            "model": "Kicker SoloX L7X 12 Triple Sealed 12\" Wedge Wide",
+            "priceCents": 52999,
+            "sourceUrl": "https://audiointensity.com/products/performance-optimized-wedge-wide-sealed-triple-12-enclosure-kicker-solo-baric-l7x-12",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-micro-series-dual-15-sealed-enclosure-built-for-resonix-gus-15subwoofer-enclosuresproline-x-9360178_df40b9f0-b4f0-4db3-b8f6-8b39489b020b.jpg?v=1790817859&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 12,
+                "subCount": 3,
+                "boxType": "Sealed",
+                "netCuFt": 3.47,
+                "widthInches": 44.0,
+                "heightInches": 17.0,
+                "depthInches": 17.36,
+                "material": "MDF",
+                "shape": "Wedge",
+                "builtFor": {
+                    "brand": "Kicker",
+                    "model": "SoloX L7X 12"
+                }
+            },
+            "cartId": "47357323575385"
+        },
+        {
+            "id": "proline-x-kicker-solox-l7x-15-dual-ported-15-professional-series",
+            "brand": "Proline X",
+            "model": "Kicker SoloX L7X 15 Dual Ported 15\" Professional Series",
+            "priceCents": 169999,
+            "sourceUrl": "https://audiointensity.com/products/proline-x-professional-series-enclosure-for-dual-kicker-solo-x-15",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/kicker-solo-baric-l7x-15-dual-box-square.jpg?v=1796943494&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 15,
+                "subCount": 2,
+                "boxType": "Ported",
+                "netCuFt": 10.0,
+                "tuningHz": 30.0,
+                "builtFor": {
+                    "brand": "Kicker",
+                    "model": "SoloX L7X 15"
+                }
+            },
+            "cartId": "41100851740761"
+        },
+        {
+            "id": "proline-x-kicker-solox-l7x-15-ported-15-professional-series",
+            "brand": "Proline X",
+            "model": "Kicker SoloX L7X 15 Ported 15\" Professional Series",
+            "priceCents": 109999,
+            "sourceUrl": "https://audiointensity.com/products/kicker-solo-x-15-box-proline-x-series-professional-enclosure",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-enclosure-x-series-fits-kicker-solo-x-8-subwoofer-dualsubwoofer-enclosuresproline-x-1023143.jpg?v=1774078266&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 15,
+                "subCount": 1,
+                "boxType": "Ported",
+                "netCuFt": 5.0,
+                "tuningHz": 30.0,
+                "builtFor": {
+                    "brand": "Kicker",
+                    "model": "SoloX L7X 15"
+                }
+            },
+            "cartId": "43165241147481"
+        },
+        {
+            "id": "proline-x-kicker-solox-l7x-8-dual-ported-8-professional-series",
+            "brand": "Proline X",
+            "model": "Kicker SoloX L7X 8 Dual Ported 8\" Professional Series",
+            "priceCents": 47699,
+            "sourceUrl": "https://audiointensity.com/products/proline-x-enclosure-x-series-fits-kicker-solo-x-8-subwoofer-dual",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-enclosure-x-series-fits-kicker-solo-x-8-subwoofer-dualsubwoofer-enclosuresproline-x-5634581.jpg?v=1774535928&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 8,
+                "subCount": 2,
+                "boxType": "Ported",
+                "netCuFt": 1.74,
+                "tuningHz": 38.5,
+                "builtFor": {
+                    "brand": "Kicker",
+                    "model": "SoloX L7X 8"
+                }
+            },
+            "cartId": "43165552214105"
+        },
+        {
+            "id": "proline-x-kicker-solox-l7x-8-ported-8-professional-series",
+            "brand": "Proline X",
+            "model": "Kicker SoloX L7X 8 Ported 8\" Professional Series",
+            "priceCents": 31799,
+            "sourceUrl": "https://audiointensity.com/products/kicker-solo-x-8-subwoofer-box-professional-series-enclosure",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-enclosure-x-series-fits-kicker-solo-x-8-subwoofersubwoofer-enclosuresproline-x-9950209.jpg?v=1774479103&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 8,
+                "subCount": 1,
+                "boxType": "Ported",
+                "netCuFt": 0.88,
+                "tuningHz": 35.5,
+                "builtFor": {
+                    "brand": "Kicker",
+                    "model": "SoloX L7X 8"
+                }
+            },
+            "cartId": "43139267559513"
+        },
+        {
+            "id": "proline-x-kicker-solox-l7x-8-quad-sealed-8-wedge-wide",
+            "brand": "Proline X",
+            "model": "Kicker SoloX L7X 8 Quad Sealed 8\" Wedge Wide",
+            "priceCents": 50999,
+            "sourceUrl": "https://audiointensity.com/products/performance-optimized-wedge-wide-sealed-quad-8-enclosure-kicker-solo-baric-l7x-8",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/PO_8Q-S_W_L7X_Front.jpg?v=1791756579&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 8,
+                "subCount": 4,
+                "boxType": "Sealed",
+                "netCuFt": 3.25,
+                "widthInches": 44.0,
+                "heightInches": 13.0,
+                "depthInches": 19.87,
+                "material": "MDF",
+                "shape": "Wedge",
+                "builtFor": {
+                    "brand": "Kicker",
+                    "model": "SoloX L7X 8"
+                }
+            },
+            "cartId": "47357571301465"
+        },
+        {
+            "id": "proline-x-kicker-solox-l7x-8-triple-sealed-8-wedge-wide",
+            "brand": "Proline X",
+            "model": "Kicker SoloX L7X 8 Triple Sealed 8\" Wedge Wide",
+            "priceCents": 46999,
+            "sourceUrl": "https://audiointensity.com/products/performance-optimized-wedge-wide-sealed-triple-8-enclosure-kicker-solo-baric-l7x-8",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/proline-x-micro-series-dual-15-sealed-enclosure-built-for-resonix-gus-15subwoofer-enclosuresproline-x-9360178_351a372d-ac25-4545-9ab6-69f02dcdf10d.jpg?v=1790824204&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 8,
+                "subCount": 3,
+                "boxType": "Sealed",
+                "netCuFt": 2.44,
+                "widthInches": 40.0,
+                "heightInches": 13.0,
+                "depthInches": 17.68,
+                "material": "MDF",
+                "shape": "Wedge",
+                "builtFor": {
+                    "brand": "Kicker",
+                    "model": "SoloX L7X 8"
+                }
+            },
+            "cartId": "47357571334233"
         },
         {
             "id": "proline-x-massive-audio-h82xr-sealed-8-standard",
@@ -67464,6 +67854,50 @@
             "cartId": "44822258745433"
         },
         {
+            "id": "proline-x-rockford-fosgate-punch-p1-dual-sealed-10-down-fire",
+            "brand": "Proline X",
+            "model": "Rockford Fosgate Punch P1 Dual Sealed 10\" Down Fire",
+            "priceCents": 30999,
+            "sourceUrl": "https://audiointensity.com/products/performance-optimized-down-fire-sealed-dual-10-enclosure-rockford-fosgate-punch-p1",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/PO_10D-S_DF_P1_Front.jpg?v=1797400288&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 10,
+                "subCount": 2,
+                "boxType": "Sealed",
+                "netCuFt": 1.21,
+                "material": "MDF",
+                "shape": "DownFire",
+                "builtFor": {
+                    "brand": "Rockford Fosgate",
+                    "model": "Punch P1"
+                }
+            },
+            "cartId": "48373016887385"
+        },
+        {
+            "id": "proline-x-rockford-fosgate-punch-p1-dual-sealed-10-down-fire-wide",
+            "brand": "Proline X",
+            "model": "Rockford Fosgate Punch P1 Dual Sealed 10\" Down Fire Wide",
+            "priceCents": 39999,
+            "sourceUrl": "https://audiointensity.com/products/performance-optimized-down-fire-wide-sealed-dual-10-enclosure-rockford-fosgate-punch-p1",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0689/1389/files/PO_10D-S_DFW_P1_Front.jpg?v=1797400828&width=600",
+            "specs": {
+                "type": "enclosure",
+                "subSizeInches": 10,
+                "subCount": 2,
+                "boxType": "Sealed",
+                "netCuFt": 1.22,
+                "material": "MDF",
+                "shape": "DownFire",
+                "builtFor": {
+                    "brand": "Rockford Fosgate",
+                    "model": "Punch P1"
+                }
+            },
+            "cartId": "48373193965657"
+        },
+        {
             "id": "proline-x-rockford-fosgate-punch-p3-shallow-sealed-10-shallow-down-fire",
             "brand": "Proline X",
             "model": "Rockford Fosgate Punch P3 Shallow Sealed 10\" Shallow Down Fire",
@@ -71685,8 +72119,8 @@
                 "material": "MDF"
             },
             "rating": {
-                "stars": 4.7741,
-                "count": 1642
+                "stars": 4.7742,
+                "count": 1643
             }
         },
         {
@@ -71812,7 +72246,7 @@
                 "widthInches": 29.0,
                 "heightInches": 19.75,
                 "depthInches": 11.62,
-                "vehicle": "2023-2025 Honda Accord"
+                "vehicle": "2023-2026 Honda Accord"
             }
         },
         {
@@ -75291,21 +75725,6 @@
                 "ampHours": 55
             },
             "cartId": "46715564490920"
-        },
-        {
-            "id": "xs-power-d3100",
-            "brand": "XS Power",
-            "model": "D3100",
-            "priceCents": 49999,
-            "sourceUrl": "https://proaudiocenter.com/products/d3100-xs-power-battery-12v-agm-d-series-bci-group-31-4000w-5000w",
-            "imageUrl": "https://cdn.shopify.com/s/files/1/0631/9508/7016/files/D3100-turn_jpg.webp?v=1728664867&width=600",
-            "specs": {
-                "type": "battery",
-                "chemistry": "AGM",
-                "ampHours": 127,
-                "groupSize": "31"
-            },
-            "cartId": "50013292658856"
         },
         {
             "id": "xs-power-d3400",
@@ -87498,6 +87917,11 @@
                     },
                     {
                         "make": "Ford",
+                        "model": "F-150 Raptor",
+                        "detail": "2021-2025 3.5L"
+                    },
+                    {
+                        "make": "Ford",
                         "model": "F-150",
                         "detail": "2021-2026 3.5L (Excludes Hybrid)"
                     }
@@ -89002,6 +89426,25 @@
             }
         },
         {
+            "id": "mechman-240-amp-elite-series-alternator-for-2021-2026-ford-f-150-5-0l",
+            "brand": "Mechman",
+            "model": "240 amp Elite series alternator for 2021-2026 Ford F-150 5.0L",
+            "priceCents": 42900,
+            "sourceUrl": "https://www.mechman.com/240-amp-elite-series-alternator-for-2021-2026-ford-f-150-5-0l/",
+            "imageUrl": "https://cdn11.bigcommerce.com/s-yu3g4/images/stencil/305x395/products/7529/22175/240-amp-Elite-series-alternator-for-2021-2026-Ford-F-150-50L-12916240-Mechman_22173__53357.1796240326.png?c=2",
+            "specs": {
+                "type": "alternator",
+                "amps": 240,
+                "fits": [
+                    {
+                        "make": "Ford",
+                        "model": "F-150",
+                        "detail": "2021-2026 5.0L"
+                    }
+                ]
+            }
+        },
+        {
             "id": "mechman-240-amp-elite-series-alternator-for-ford-late-model-v6",
             "brand": "Mechman",
             "model": "240 amp Elite series alternator for Ford Late model V6",
@@ -89019,8 +89462,23 @@
                     },
                     {
                         "make": "Ford",
+                        "model": "Edge",
+                        "detail": "2010-2014 3.5L"
+                    },
+                    {
+                        "make": "Ford",
                         "model": "F-250 Super Duty",
                         "detail": "2020-2022 7.3L Gas"
+                    },
+                    {
+                        "make": "Lincoln",
+                        "model": "MKZ",
+                        "detail": "2011-2012 3.5L"
+                    },
+                    {
+                        "make": "Ford",
+                        "model": "Taurus",
+                        "detail": "2008-2012 3.5L"
                     },
                     {
                         "make": "Ford",
@@ -89039,8 +89497,18 @@
                     },
                     {
                         "make": "Ford",
+                        "model": "Fusion",
+                        "detail": "2011-2012 3.5L"
+                    },
+                    {
+                        "make": "Ford",
                         "model": "F-150",
                         "detail": "2011-2014 3.7L"
+                    },
+                    {
+                        "make": "Ford",
+                        "model": "Mustang",
+                        "detail": "2011-2017 3.7L"
                     },
                     {
                         "make": "Ford",
@@ -89048,9 +89516,19 @@
                         "detail": "2009-2019"
                     },
                     {
+                        "make": "Mercury",
+                        "model": "Sable",
+                        "detail": "2008-2009 3.5L"
+                    },
+                    {
                         "make": "Ford",
                         "model": "F-150",
                         "detail": "2011-2020 3.5L (Excludes Hybrid)"
+                    },
+                    {
+                        "make": "Lincoln",
+                        "model": "MKS",
+                        "detail": "2010 3.7L"
                     },
                     {
                         "make": "Ford",
@@ -90275,34 +90753,9 @@
                         "detail": "2019-2025 All Gas Engines (No 2.7L & 7.4L)"
                     },
                     {
-                        "make": "GMC",
-                        "model": "Sierra",
-                        "detail": "2014-2018 6.2L"
-                    },
-                    {
-                        "make": "Cadillac",
-                        "model": "Escalade",
-                        "detail": "2014-2020 6.2L"
-                    },
-                    {
-                        "make": "Chevrolet",
-                        "model": "Suburban",
-                        "detail": "2014-2020 All Gas Engines (No 2.7L & 7.4L)"
-                    },
-                    {
-                        "make": "Chevrolet",
-                        "model": "Tahoe",
-                        "detail": "2014-2020 All Gas Engines (No 2.7L & 7.4L)"
-                    },
-                    {
                         "make": "Chevrolet",
                         "model": "Tahoe",
                         "detail": "2021-2025 All Gas Engines (No 2.7L & 7.4L)"
-                    },
-                    {
-                        "make": "GMC",
-                        "model": "Yukon",
-                        "detail": "2014-2020 All Gas Engines (No 2.7L & 7.4L)"
                     },
                     {
                         "make": "Chevrolet",
@@ -90313,11 +90766,6 @@
                         "make": "Chevrolet",
                         "model": "Suburban",
                         "detail": "2021-2025 All Gas Engines (No 2.7L & 7.4L)"
-                    },
-                    {
-                        "make": "Chevrolet",
-                        "model": "Silverado",
-                        "detail": "2014-2018 All Gas Engines (No 2.7L & 7.4L)"
                     },
                     {
                         "make": "GMC",
@@ -90340,11 +90788,6 @@
                         "detail": "2016-2019 6.2L"
                     },
                     {
-                        "make": "Chevrolet",
-                        "model": "Full Size Truck",
-                        "detail": "2014-2018 V6 - V8 Gas Engines (No 2.7L & 7.4L)"
-                    },
-                    {
                         "make": "GMC",
                         "model": "Sierra",
                         "detail": "2014-2018 4.3L"
@@ -90364,24 +90807,9 @@
                 "amps": 250,
                 "fits": [
                     {
-                        "make": "GMC",
-                        "model": "Yukon",
-                        "detail": "2005-2013 All Gas Engines (No 2.7L & 7.4L)"
-                    },
-                    {
-                        "make": "Chevrolet",
-                        "model": "Full Size Truck",
-                        "detail": "2005-2013 V6 - V8 Gas Engines (No 2.7L & 7.4L)"
-                    },
-                    {
                         "make": "Hummer",
                         "model": "H3",
                         "detail": "2008-2010 5.3L"
-                    },
-                    {
-                        "make": "Chevrolet",
-                        "model": "Suburban",
-                        "detail": "2005-2013 All Gas Engines (No 2.7L & 7.4L)"
                     },
                     {
                         "make": "GMC",
@@ -90392,11 +90820,6 @@
                         "make": "GMC",
                         "model": "Envoy",
                         "detail": "2007-2008 5.3L"
-                    },
-                    {
-                        "make": "GMC",
-                        "model": "Sierra",
-                        "detail": "2006-2019 6.0L"
                     },
                     {
                         "make": "Chevrolet",
@@ -90415,11 +90838,6 @@
                     },
                     {
                         "make": "Chevrolet",
-                        "model": "Tahoe",
-                        "detail": "2005-2013 All Gas Engines (No 2.7L & 7.4L)"
-                    },
-                    {
-                        "make": "Chevrolet",
                         "model": "Colorado",
                         "detail": "2009-2012 5.3L"
                     },
@@ -90427,16 +90845,6 @@
                         "make": "Cadillac",
                         "model": "Escalade",
                         "detail": "2005 5.3L"
-                    },
-                    {
-                        "make": "Cadillac",
-                        "model": "Escalade",
-                        "detail": "2007-2013 6.2L"
-                    },
-                    {
-                        "make": "Cadillac",
-                        "model": "Escalade",
-                        "detail": "2005-2009 6.0L"
                     },
                     {
                         "make": "GMC",
@@ -90482,11 +90890,6 @@
                         "make": "Chevrolet",
                         "model": "Express Van",
                         "detail": "2005-2016 With 2 Pin Plug"
-                    },
-                    {
-                        "make": "GMC",
-                        "model": "Sierra",
-                        "detail": "2009-2013 6.2L"
                     },
                     {
                         "make": "Chevrolet",
@@ -90973,6 +91376,11 @@
                         "make": "Ford",
                         "model": "F-150",
                         "detail": "2021-2023 3.3L"
+                    },
+                    {
+                        "make": "Ford",
+                        "model": "F-150 Raptor",
+                        "detail": "2021-2025 3.5L"
                     },
                     {
                         "make": "Ford",
@@ -92590,6 +92998,25 @@
             }
         },
         {
+            "id": "mechman-320-amp-elite-series-alternator-for-2021-2026-ford-f-150-5-0l",
+            "brand": "Mechman",
+            "model": "320 amp Elite series alternator for 2021-2026 Ford F-150 5.0L",
+            "priceCents": 51900,
+            "sourceUrl": "https://www.mechman.com/320-amp-elite-series-alternator-for-2021-2026-ford-f-150-5-0l/",
+            "imageUrl": "https://cdn11.bigcommerce.com/s-yu3g4/images/stencil/305x395/products/7530/22182/320-amp-Elite-series-alternator-for-2021-2026-Ford-F-150-50L-12916320-Mechman_22177__11947.1796240449.png?c=2",
+            "specs": {
+                "type": "alternator",
+                "amps": 320,
+                "fits": [
+                    {
+                        "make": "Ford",
+                        "model": "F-150",
+                        "detail": "2021-2026 5.0L"
+                    }
+                ]
+            }
+        },
+        {
             "id": "mechman-320-amp-elite-series-alternator-for-ford-5-0-truck-late",
             "brand": "Mechman",
             "model": "320 amp Elite series alternator for Ford 5.0 Truck Late",
@@ -92645,8 +93072,23 @@
                     },
                     {
                         "make": "Ford",
+                        "model": "Edge",
+                        "detail": "2010-2014 3.5L"
+                    },
+                    {
+                        "make": "Ford",
                         "model": "F-250 Super Duty",
                         "detail": "2020-2022 7.3L Gas"
+                    },
+                    {
+                        "make": "Lincoln",
+                        "model": "MKZ",
+                        "detail": "2011-2012 3.5L"
+                    },
+                    {
+                        "make": "Ford",
+                        "model": "Taurus",
+                        "detail": "2008-2012 3.5L"
                     },
                     {
                         "make": "Ford",
@@ -92665,8 +93107,18 @@
                     },
                     {
                         "make": "Ford",
+                        "model": "Fusion",
+                        "detail": "2011-2012 3.5L"
+                    },
+                    {
+                        "make": "Ford",
                         "model": "F-150",
                         "detail": "2011-2014 3.7L"
+                    },
+                    {
+                        "make": "Ford",
+                        "model": "Mustang",
+                        "detail": "2011-2017 3.7L"
                     },
                     {
                         "make": "Ford",
@@ -92674,9 +93126,19 @@
                         "detail": "2009-2019"
                     },
                     {
+                        "make": "Mercury",
+                        "model": "Sable",
+                        "detail": "2008-2009 3.5L"
+                    },
+                    {
                         "make": "Ford",
                         "model": "F-150",
                         "detail": "2011-2020 3.5L (Excludes Hybrid)"
+                    },
+                    {
+                        "make": "Lincoln",
+                        "model": "MKS",
+                        "detail": "2010 3.7L"
                     },
                     {
                         "make": "Ford",
@@ -93353,6 +93815,11 @@
                     },
                     {
                         "make": "Ford",
+                        "model": "F-150 Raptor",
+                        "detail": "2021-2025 3.5L"
+                    },
+                    {
+                        "make": "Ford",
                         "model": "F-150",
                         "detail": "2021-2026 3.5L (Excludes Hybrid)"
                     }
@@ -93598,6 +94065,25 @@
             }
         },
         {
+            "id": "mechman-370-amp-elite-series-alternator-for-2021-2026-ford-f-150-5-0l",
+            "brand": "Mechman",
+            "model": "370 amp Elite series alternator for 2021-2026 Ford F-150 5.0L",
+            "priceCents": 59900,
+            "sourceUrl": "https://www.mechman.com/370-amp-elite-series-alternator-for-2021-2026-ford-f-150-5-0l/",
+            "imageUrl": "https://cdn11.bigcommerce.com/s-yu3g4/images/stencil/305x395/products/7528/22168/370-amp-Elite-series-alternator-for-2021-2026-Ford-F-150-50L-12916370-Mechman_22165__32031.1796235966.png?c=2",
+            "specs": {
+                "type": "alternator",
+                "amps": 370,
+                "fits": [
+                    {
+                        "make": "Ford",
+                        "model": "F-150",
+                        "detail": "2021-2026 5.0L"
+                    }
+                ]
+            }
+        },
+        {
             "id": "mechman-370-amp-elite-series-alternator-for-88-95-gm-truck",
             "brand": "Mechman",
             "model": "370 amp Elite series alternator for 88-95 GM Truck ( )",
@@ -93810,8 +94296,23 @@
                     },
                     {
                         "make": "Ford",
+                        "model": "Edge",
+                        "detail": "2010-2014 3.5L"
+                    },
+                    {
+                        "make": "Ford",
                         "model": "F-250 Super Duty",
                         "detail": "2020-2022 7.3L Gas"
+                    },
+                    {
+                        "make": "Lincoln",
+                        "model": "MKZ",
+                        "detail": "2011-2012 3.5L"
+                    },
+                    {
+                        "make": "Ford",
+                        "model": "Taurus",
+                        "detail": "2008-2012 3.5L"
                     },
                     {
                         "make": "Ford",
@@ -93830,8 +94331,18 @@
                     },
                     {
                         "make": "Ford",
+                        "model": "Fusion",
+                        "detail": "2011-2012 3.5L"
+                    },
+                    {
+                        "make": "Ford",
                         "model": "F-150",
                         "detail": "2011-2014 3.7L"
+                    },
+                    {
+                        "make": "Ford",
+                        "model": "Mustang",
+                        "detail": "2011-2017 3.7L"
                     },
                     {
                         "make": "Ford",
@@ -93839,9 +94350,19 @@
                         "detail": "2009-2019"
                     },
                     {
+                        "make": "Mercury",
+                        "model": "Sable",
+                        "detail": "2008-2009 3.5L"
+                    },
+                    {
                         "make": "Ford",
                         "model": "F-150",
                         "detail": "2011-2020 3.5L (Excludes Hybrid)"
+                    },
+                    {
+                        "make": "Lincoln",
+                        "model": "MKS",
+                        "detail": "2010 3.7L"
                     },
                     {
                         "make": "Ford",
@@ -97797,6 +98318,21 @@
             "cartId": "32865217019965"
         },
         {
+            "id": "ds18-ry-kit8-hd",
+            "brand": "DS18",
+            "model": "RY-KIT8.HD",
+            "priceCents": 8495,
+            "sourceUrl": "https://ds18.com/products/ds18-ry-kit8-hd-8-ga-amplifier-ofc-installation-kit-for-harley-davidson",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/0018/0142/0861/products/RY-KIT8.HD-2000x2000.jpg?v=1742316056&width=600",
+            "specs": {
+                "type": "wiringKit",
+                "powerGauge": 8,
+                "material": "OFC",
+                "fuseAmps": 30
+            },
+            "cartId": "40427351343165"
+        },
+        {
             "id": "knukonceptz-kolossus-4-gauge-4-channel",
             "brand": "KnuKonceptz",
             "model": "Kolossus 4 Gauge 4 Channel",
@@ -97864,7 +98400,7 @@
             "id": "skar-skar8manl-ofc",
             "brand": "Skar Audio",
             "model": "SKAR8MANL-OFC",
-            "priceCents": 4249,
+            "priceCents": 4674,
             "sourceUrl": "https://www.skaraudio.com/products/skar8manl-ofc-8-gauge-ofc-amplifier-wiring-kit",
             "imageUrl": "https://skar-audio-product-images.s3.amazonaws.com/products/amplifier-wiring-kits/SKAR8MANL-OFC/webp/SKAR8MANL-OFC-1.webp",
             "specs": {
@@ -98022,12 +98558,12 @@
             }
         },
         {
-            "id": "knukonceptz-karma-ss-10-awg",
+            "id": "knukonceptz-karma-10-awg",
             "brand": "KnuKonceptz",
-            "model": "Karma SS 10 AWG",
+            "model": "Karma 10 AWG",
             "priceCents": 179,
-            "sourceUrl": "https://www.knukonceptz.com/product/karma-twisted-8-10-12-14-16-gauge-tinned-copper-speaker-wire/?attribute_pa_gauge=10&attribute_pa_length-feet=by-the-foot",
-            "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2022/03/KAR12SS.jpg",
+            "sourceUrl": "https://www.knukonceptz.com/product/karma-twisted-8-10-12-14-16-gauge-tinned-copper-speaker-wire/?attribute_pa_gauge=10&attribute_pa_color=red-black&attribute_pa_length-feet=by-the-foot",
+            "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2026/12/KAS14RBK.jpg",
             "specs": {
                 "type": "wire",
                 "gauge": 10,
@@ -98036,12 +98572,12 @@
             }
         },
         {
-            "id": "knukonceptz-karma-ss-12-awg",
+            "id": "knukonceptz-karma-12-awg",
             "brand": "KnuKonceptz",
-            "model": "Karma SS 12 AWG",
+            "model": "Karma 12 AWG",
             "priceCents": 99,
-            "sourceUrl": "https://www.knukonceptz.com/product/karma-twisted-8-10-12-14-16-gauge-tinned-copper-speaker-wire/?attribute_pa_gauge=12&attribute_pa_length-feet=by-the-foot",
-            "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2022/03/KAR12SS.jpg",
+            "sourceUrl": "https://www.knukonceptz.com/product/karma-twisted-8-10-12-14-16-gauge-tinned-copper-speaker-wire/?attribute_pa_gauge=12&attribute_pa_color=red-black&attribute_pa_length-feet=by-the-foot",
+            "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2026/12/KAS14RBK.jpg",
             "specs": {
                 "type": "wire",
                 "gauge": 12,
@@ -98050,12 +98586,12 @@
             }
         },
         {
-            "id": "knukonceptz-karma-ss-14-awg",
+            "id": "knukonceptz-karma-14-awg",
             "brand": "KnuKonceptz",
-            "model": "Karma SS 14 AWG",
+            "model": "Karma 14 AWG",
             "priceCents": 65,
-            "sourceUrl": "https://www.knukonceptz.com/product/karma-twisted-8-10-12-14-16-gauge-tinned-copper-speaker-wire/?attribute_pa_gauge=14&attribute_pa_length-feet=by-the-foot",
-            "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2022/03/KAR12SS.jpg",
+            "sourceUrl": "https://www.knukonceptz.com/product/karma-twisted-8-10-12-14-16-gauge-tinned-copper-speaker-wire/?attribute_pa_gauge=14&attribute_pa_color=red-black&attribute_pa_length-feet=by-the-foot",
+            "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2026/12/KAS14RBK.jpg",
             "specs": {
                 "type": "wire",
                 "gauge": 14,
@@ -98064,12 +98600,12 @@
             }
         },
         {
-            "id": "knukonceptz-karma-ss-16-awg",
+            "id": "knukonceptz-karma-16-awg",
             "brand": "KnuKonceptz",
-            "model": "Karma SS 16 AWG",
+            "model": "Karma 16 AWG",
             "priceCents": 45,
-            "sourceUrl": "https://www.knukonceptz.com/product/karma-twisted-8-10-12-14-16-gauge-tinned-copper-speaker-wire/?attribute_pa_gauge=16&attribute_pa_length-feet=by-the-foot",
-            "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2022/03/KAR12SS.jpg",
+            "sourceUrl": "https://www.knukonceptz.com/product/karma-twisted-8-10-12-14-16-gauge-tinned-copper-speaker-wire/?attribute_pa_gauge=16&attribute_pa_color=red-black&attribute_pa_length-feet=by-the-foot",
+            "imageUrl": "https://www.knukonceptz.com/wp-content/uploads/2026/12/KAS14RBK.jpg",
             "specs": {
                 "type": "wire",
                 "gauge": 16,
@@ -98398,8 +98934,8 @@
                 "groundCableFeet": 4
             },
             "rating": {
-                "stars": 4.4263,
-                "count": 190
+                "stars": 4.4271,
+                "count": 192
             }
         },
         {
@@ -99312,25 +99848,6 @@
                 "count": 8
             },
             "cartId": "647"
-        },
-        {
-            "id": "smd-heavy-duty-quad-anl-fuse-block-copper",
-            "brand": "SMD",
-            "model": "Heavy Duty Quad ANL Fuse Block Copper",
-            "priceCents": 13969,
-            "sourceUrl": "https://skyhighcaraudio.com/smd-heavy-duty-quad-anl-fuse-block-copper/",
-            "imageUrl": "https://cdn11.bigcommerce.com/s-746gclh/images/stencil/600x600/products/650/2780/Screen_Shot_2018-05-04_at_7.46.04_AM__58563.1700237195.png?c=2",
-            "specs": {
-                "type": "fuse",
-                "kind": "Holder",
-                "style": "ANL",
-                "count": 4
-            },
-            "rating": {
-                "stars": 5.0,
-                "count": 1
-            },
-            "cartId": "650"
         },
         {
             "id": "smd-heavy-duty-quad-xl-anl-fuse-block",
